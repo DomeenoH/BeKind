@@ -80,6 +80,7 @@ import {
   Split,
   UserPlus,
   Blocks,
+  Heart,
 } from 'lucide-astro';
 
 interface Props {
@@ -171,6 +172,7 @@ const icons = {
   Split,
   UserPlus,
   Blocks,
+  Heart,
 } as const;
 
 const Icon = icons[name as keyof typeof icons] ?? Hand;

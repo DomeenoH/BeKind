@@ -1,7 +1,7 @@
 import type { Law } from './law-types';
 
 /**
- * 2026-11 第二批增补的 9 条（order 72–80）。
+ * 2026-11 第二批增补的 10 条（order 72–81）。
  *
  * 前一批在 laws-extra.ts。这里单独开一个文件，理由一样：
  * 别每次加条目都去动五千行的 laws.ts。
@@ -383,6 +383,52 @@ export const expandLaws: Law[] = [
     footerHtml: footer(
       '有人希望你别照着「大家都这样」来选，先看看自己的条件。',
       '第一性原理最早是亚里士多德讲的前提，后来马斯克在采访里拿造火箭举例，这个词才被更多人记住。日常选择大多用不上它，只有现成的做法和你的处境对不上时，才值得拆一遍。',
+    ),
+  },
+  {
+    slug: 'happy-yield',
+    order: 81,
+    category: 'relation',
+    title: '幸福者退让',
+    englishTitle: 'The Happy One Yields',
+    summary: '日子过得好的人，先离开烂人烂事。',
+    layout: 'comparison',
+    hero: {
+      titleHtml: '幸福者退让',
+      subtitleHtml: 'The Happy One Yields',
+      leadHtml: '你家里有人等你吃饭，<br>\n                    他没打算讲道理。',
+    },
+    bad: {
+      titleHtml: '❌ 这口气咽不下',
+      lines: [
+        { character: 'cider', name: '西打', time: '18:40', text: '刚才在停车场，有人抢我车位还骂我，我记下车牌了。', html: '刚才在停车场，有人抢我车位还骂我，我记下车牌了。' },
+        { character: 'domino', name: '多米诺', time: '18:41', text: '你人没事吧？', html: '你人没事吧？' },
+        { character: 'cider', name: '西打', time: '18:42', text: '没事。我咽不下这口气，明天去他小区堵他。', html: '没事。我咽不下这口气，明天去他小区堵他。' },
+        { character: 'domino', name: '多米诺', time: '18:43', text: '你明天不是带孩子去打疫苗？', html: '你明天不是带孩子去打疫苗？' },
+        { character: 'cider', name: '西打', time: '18:44', text: '打完再去。我就问他一句，凭什么。', html: '打完再去。我就问他一句，凭什么。' },
+        { character: 'domino', name: '多米诺', time: '18:45', text: '他要是不讲理呢？', html: '他要是不讲理呢？' },
+        { character: 'cider', name: '西打', time: '18:46', text: '那就吵，谁怕谁。', html: '那就吵，谁怕谁。' },
+        { name: '（第二天）', time: '10:00', text: '两个人在派出所做笔录，疫苗没打成。', html: '两个人在派出所做笔录，疫苗没打成。', tone: 'aside' },
+      ],
+      explanationHtml:
+        '<div>\n<h3 style="margin-top:0">退让不是把理让出去</h3>\n<p>「幸福者退让」这句话在网上传得很广，常被归到罗翔名下。大意是，如果你家庭幸福，在外面遇到别人刺激你、挑衅你，不要跟他纠缠，要懂得避开，因为家里有人在等你平安回来。</p>\n<p>它算的是一笔不对称的账。你手上有一份要守住的生活，对方可能什么都不顾。为一句话把两个人都推到不可收拾的地方，你输掉的更多。</p>\n</div>',
+    },
+    good: {
+      titleHtml: '✅ 先离开，再处理',
+      lines: [
+        { character: 'cider', name: '西打', time: '18:40', text: '刚才在停车场，有人抢我车位还骂我，我记下车牌了。', html: '刚才在停车场，有人抢我车位还骂我，我记下车牌了。' },
+        { character: 'domino', name: '多米诺', time: '18:41', text: '你人没事吧？', html: '你人没事吧？' },
+        { character: 'cider', name: '西打', time: '18:42', text: '没事。我换了个车位，停远了点。', html: '没事。我换了个车位，停远了点。' },
+        { character: 'domino', name: '多米诺', time: '18:43', text: '对。你车上有孩子，家里有人等你吃饭。', html: '对。你车上有孩子，家里有人等你吃饭。' },
+        { character: 'cider', name: '西打', time: '18:44', text: '车牌我发给物业了，让他们去说。', html: '车牌我发给物业了，让他们去说。' },
+        { character: 'domino', name: '多米诺', time: '18:45', text: '这就够了。', html: '这就够了。' },
+      ],
+      explanationHtml:
+        '<div>\n<h3 style="margin-top:0">先把人从现场拿出来</h3>\n<p>先离开，再决定要不要处理。你不需要亲自把对方说服，能交给别人处理的就交出去，物业、保安、平台、警察，谁有权限谁去说。</p>\n<p>这句话只用在无谓的挑衅上。对方正在伤害别人、跟着你、威胁到家人，就别退，报警，找能作证的人。</p>\n</div>',
+    },
+    footerHtml: footer(
+      '有人希望你别为一句气话，把今天要紧的事搭进去。',
+      '「幸福者退让」在网上流传很广，常被归到罗翔名下，原视频我没找到。意思相近的还有大卫·波莱《垃圾车法则》里的「命贵者退」。这一条按经验总结处理。',
     ),
   },
 ];

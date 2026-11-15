@@ -41,7 +41,7 @@ export const relatedLaws: Record<string, string[]> = {
 
   'brandolinis-law': ['sealioning', 'hitchens-razor', 'dont-feed-the-trolls'],
   'hitchens-razor': ['sealioning', 'brandolinis-law'],
-  'dont-feed-the-trolls': ['sealioning', 'brandolinis-law', 'dont-doxx'],
+  'dont-feed-the-trolls': ['sealioning', 'brandolinis-law', 'dont-doxx', 'happy-yield'],
   sealioning: ['brandolinis-law', 'hitchens-razor', 'dont-feed-the-trolls'],
 
   'dont-doxx': ['dont-feed-the-trolls', 'correct-in-private', 'assume-public'],
@@ -67,7 +67,7 @@ export const relatedLaws: Record<string, string[]> = {
   'greshams-law': ['eternal-september', 'poes-law', 'dont-feed-the-trolls'],
   'poes-law': ['greshams-law', 'dont-feed-the-trolls', 'brandolinis-law'],
   'eternal-september': ['greshams-law', 'lurk-moar', 'online-disinhibition'],
-  'online-disinhibition': ['wheatons-law', 'echo-chamber', 'poes-law'],
+  'online-disinhibition': ['wheatons-law', 'echo-chamber', 'poes-law', 'happy-yield'],
   'echo-chamber': ['false-consensus', 'confirmation-bias', 'online-disinhibition'],
   'sturgeons-law': ['brandolinis-law', 'greshams-law', 'poes-law'],
 
@@ -110,4 +110,6 @@ export const relatedLaws: Record<string, string[]> = {
 
   // 2026-11 第三批：从根本条件出发，别照抄现成答案。
   'first-principles': ['xy-problem', 'occams-razor', 'chestertons-fence'],
+  // 2026-11 第四批：别跟烂人烂事纠缠。
+  'happy-yield': ['dont-feed-the-trolls', 'online-disinhibition', 'hanlons-razor'],
 };

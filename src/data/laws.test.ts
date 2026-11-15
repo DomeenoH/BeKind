@@ -7,15 +7,15 @@ import { getLawIconName, lawIconNames } from './law-icons';
 import { getChatLinePresentations } from '../lib/chat-scene';
 
 describe('BeKind content registry', () => {
-  it('keeps all 80 routes unique and ordered', () => {
-    expect(orderedLaws).toHaveLength(80);
-    expect(new Set(orderedLaws.map((law) => law.slug)).size).toBe(80);
-    expect(orderedLaws.map((law) => law.order)).toEqual(Array.from({ length: 80 }, (_, index) => index + 1));
+  it('keeps all 81 routes unique and ordered', () => {
+    expect(orderedLaws).toHaveLength(81);
+    expect(new Set(orderedLaws.map((law) => law.slug)).size).toBe(81);
+    expect(orderedLaws.map((law) => law.order)).toEqual(Array.from({ length: 81 }, (_, index) => index + 1));
   });
 
   it('preserves the original comparison structure', () => {
     const comparisonLaws = orderedLaws.filter((law) => law.layout === 'comparison');
-    expect(comparisonLaws).toHaveLength(79);
+    expect(comparisonLaws).toHaveLength(80);
 
     comparisonLaws.forEach((law) => {
       expect(law.hero.titleHtml.length).toBeGreaterThan(0);

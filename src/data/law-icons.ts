@@ -84,6 +84,7 @@ export const lawIconNames: Record<string, string> = {
   'ask-before-introducing': 'UserPlus',
   'let-them-finish-the-good-news': 'PartyPopper',
   'first-principles': 'Blocks',
+  'happy-yield': 'Heart',
 };
 
 export function getLawIconName(slug: string): string {
