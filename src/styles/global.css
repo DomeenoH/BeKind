@@ -21,6 +21,7 @@
 
   --line: rgba(23, 23, 27, 0.12);
   --line-soft: rgba(23, 23, 27, 0.07);
+  --line-strong: rgba(23, 23, 27, 0.32);
 
   /* 语义色：只用来标记对错，不做装饰 */
   --accent: #b3412c;
@@ -47,17 +48,19 @@
   --radius-lg: 18px;
 
   --shadow-card: 0 1px 2px rgba(23, 23, 27, 0.04), 0 12px 32px -26px rgba(23, 23, 27, 0.4);
-  --shadow-lift: 0 2px 4px rgba(23, 23, 27, 0.05), 0 20px 44px -30px rgba(23, 23, 27, 0.45);
 
   /* 动效：曲线分三档，够用且不散。
      进场/退场用强 ease-out（开头快，立刻响应），
      屏幕上位移用 ease-in-out，抽屉/底部弹层用 iOS 那条曲线。 */
+  /* --ease 与 --ease-out 目前同值（0.23, 1, 0.32, 1）。两档只是语义分层，
+     不是两条曲线：将来要改必须同时改，否则全站过渡会静默分叉。 */
   --ease: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
   --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
 
   /* 时长：按钮回弹要快，浮层可以慢一点，阅读区不动 */
+  --dur-tick: 90ms;
   --dur-press: 120ms;
   --dur-fast: 160ms;
   --dur-base: 220ms;
@@ -138,9 +141,10 @@ strong {
   color: var(--ink);
 }
 
-/* 不写 border-radius：焦点环跟着元素自己的圆角走，圆形按钮才不会被切成方块 */
+/* 不写 border-radius：焦点环跟着元素自己的圆角走，圆形按钮才不会被切成方块。
+   环色用墨不语义色：语义色只标记对错，且墨环画在边框盒外侧、落点是纸底（16.5:1）。 */
 :focus-visible {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--ink);
   outline-offset: 3px;
 }
 
@@ -429,12 +433,13 @@ summary {
   border: 1px solid var(--line);
   border-radius: var(--radius);
   color: var(--ink-3);
-  transition: border-color 0.2s var(--ease), box-shadow 0.2s var(--ease);
+  transition: border-color 0.2s var(--ease);
 }
 
+/* `.search input` 把原生 outline 关掉了，这条边框是键盘用户在此控件上唯一的焦点指示：
+   原 0.4 透明度对纸底只有 2.78:1（低于 1.4.11 的 3:1），实墨 17.9:1 内外两侧都过。 */
 .search:focus-within {
-  border-color: rgba(23, 23, 27, 0.4);
-  box-shadow: 0 0 0 3px rgba(23, 23, 27, 0.05);
+  border-color: var(--ink);
 }
 
 .search input {
@@ -530,19 +535,43 @@ summary {
   border-radius: 999px;
   background: transparent;
   cursor: pointer;
-  transition: color 0.2s var(--ease), background-color 0.2s var(--ease),
-    border-color 0.2s var(--ease);
+  transition: color var(--dur-fast) var(--ease), background-color var(--dur-fast) var(--ease),
+    border-color var(--dur-fast) var(--ease), transform var(--dur-tick) var(--ease-out);
 }
 
-.situation-chip:hover {
-  color: var(--ink);
-  border-color: var(--line);
+/* 这条必须排在 .is-active 之前：两者特异性相同（各 2 个类），靠源码顺序决定胜负。
+   否则 hover 的 color: --ink 会盖掉反色的 color: --surface，选中项变成墨底墨字。 */
+@media (hover: hover) and (pointer: fine) {
+  .situation-chip:hover {
+    color: var(--ink);
+    border-color: var(--line-strong);
+  }
 }
 
 .situation-chip.is-active {
   color: var(--surface);
   background: var(--ink);
   border-color: var(--ink);
+  /* 墨块填充是「状态」不是「按压」：160ms + 强 ease-out，90ms 下首帧已走掉七成 */
+  transition-duration: var(--dur-fast);
+  transition-timing-function: var(--ease);
+}
+
+/* 与源序无关的兜底：选中项 hover 也必须保持反色 */
+.situation-chip.is-active:hover {
+  color: var(--surface);
+  border-color: var(--ink);
+}
+
+/* 状态不位移（8 颗里 1 颗低 1px 会被读成错位）；只有按压才动。 */
+.situation-chip:active {
+  transform: translateY(1px);
+  transition-duration: var(--dur-tick);
+}
+
+/* offset 2px：0 会让墨环贴着墨底胶囊画成一坨（环与填充同一色），2px 把环推到纸底 16.5:1 */
+.situation-chip:focus-visible {
+  outline-offset: 2px;
 }
 
 .search-status {
@@ -630,6 +659,20 @@ summary {
   color: var(--ink-2);
 }
 
+/* 滚动落位：只动 transform，绝不动 opacity。
+   时间轴失效时最坏是眉标偏 3px，不是空白 —— 这是对 README「不给索引卡加滚动揭示」的合法绕行。
+   只动 .section-index、不动 .section-title：眉标是 flex 子元素，动父级会让它同时吃到
+   X 和 Y 位移（斜向 4.24px），还会把 12px 的眉标-标题间距撑到 15px，读起来是「数字没对齐」。 */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .section-index {
+      animation: section-index-in linear both;
+      animation-timeline: view(block);
+      animation-range: entry 0% entry 26%;
+    }
+  }
+}
+
 /* 8. 法则卡片
    ========================================================================== */
 
@@ -655,16 +698,16 @@ summary {
   background: var(--surface);
   border: 1px solid var(--line-soft);
   border-radius: var(--radius);
-  transition: transform var(--dur-base) var(--ease-out),
-    border-color var(--dur-base) var(--ease), box-shadow var(--dur-base) var(--ease);
+  /* 基础 duration 是退场 160；:hover 覆盖为入场 220。退场必须比入场快。 */
+  transition: transform var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease);
 }
 
 /* 抬升只给真鼠标：触屏点一下会残留 hover，卡片一直悬着 */
 @media (hover: hover) and (pointer: fine) {
   .law-card:hover {
-    transform: translateY(-3px);
-    border-color: var(--line);
-    box-shadow: var(--shadow-lift);
+    transform: translateY(-2px);
+    border-color: var(--line-strong);
+    transition-duration: var(--dur-base);
   }
 
   .law-card:hover .card-icon {
@@ -672,15 +715,18 @@ summary {
     background: var(--surface);
     border-color: var(--ink);
   }
+}
 
-  .law-card:hover .card-title {
-    color: var(--ink);
-  }
+/* 键盘焦点与 hover 同形：焦点边线比 hover 更硬（ink 两级不混），另有内嵌墨环兜底 */
+.law-card:focus-visible {
+  transform: translateY(-2px);
+  border-color: var(--ink);
+  outline-offset: -3px;
 }
 
 .law-card:active {
-  transform: translateY(0) scale(0.995);
-  transition-duration: 90ms;
+  transform: translateY(1px);
+  transition-duration: var(--dur-tick);
 }
 
 /* 印章：压在右上角的纸片，静止时歪 3°，鼠标来了才摆正 */
@@ -697,8 +743,15 @@ summary {
   border: 1px solid var(--line);
   border-radius: 8px;
   transform: rotate(-3deg);
-  transition: transform var(--dur-base) var(--ease),
+  transition: transform var(--dur-fast) var(--ease),
     background var(--dur-base) var(--ease), border-color var(--dur-base) var(--ease);
+}
+
+/* 焦点态把印章摆正：这是「正在读这一条」的视觉确认，与 hover 同一套语言 */
+.law-card:focus-visible .card-icon {
+  transform: rotate(0deg);
+  background: var(--surface);
+  border-color: var(--ink);
 }
 
 .law-card .card-icon svg {
@@ -713,7 +766,6 @@ summary {
   line-height: 1.45;
   color: var(--ink);
   text-wrap: balance;
-  transition: color var(--dur-fast) var(--ease);
 }
 
 .card-summary {
@@ -1919,18 +1971,38 @@ summary {
   background: var(--surface);
   border: 1px solid var(--line-soft);
   border-radius: var(--radius);
-  transition: border-color var(--dur-fast) var(--ease), transform var(--dur-press) var(--ease-out);
+  transition: transform var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease);
 }
 
 @media (hover: hover) and (pointer: fine) {
   .pager-item:hover {
-    border-color: var(--line);
+    border-color: var(--line-strong);
     transform: translateY(-2px);
+    transition-duration: var(--dur-fast);
+  }
+
+  /* 方向性 1px：上一条往左、下一条往右，先指路再抬升 */
+  .pager-item.prev:hover {
+    transform: translate(-1px, -2px);
+  }
+
+  .pager-item.next:hover {
+    transform: translate(1px, -2px);
   }
 }
 
-.pager-item:active {
-  transform: translateY(0) scale(0.99);
+.pager-item:focus-visible {
+  transform: translateY(-2px);
+  border-color: var(--ink);
+  outline-offset: -2px;
+}
+
+/* 归 0 必须改成 +1px：151 行关掉了 iOS 原生点击高亮，:active 是触屏唯一的反馈 */
+.pager-item:active,
+.pager-item.prev:active,
+.pager-item.next:active {
+  transform: translateY(1px);
+  transition-duration: var(--dur-tick);
 }
 
 .pager-item.next {
@@ -2048,10 +2120,31 @@ summary {
   color: var(--ink);
   font-size: 0.9375rem;
   font-weight: 600;
+  transition: border-color var(--dur-fast) var(--ease);
 }
 
-.related-list a:hover {
-  color: var(--accent);
+/* 位移只给标题：a 带 1px 发丝线，整行位移会让线相对容器错位。英文名不动，它是度量信息。 */
+.related-list a > span:first-child {
+  transition: transform var(--dur-fast) var(--ease);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .related-list a:hover {
+    border-bottom-color: var(--line-strong);
+    transition-duration: var(--dur-fast);
+  }
+  .related-list a:hover > span:first-child {
+    transform: translateX(2px);
+    transition-duration: var(--dur-fast);
+  }
+}
+
+.related-list a:focus-visible {
+  border-bottom-color: var(--line-strong);
+  outline-offset: -2px; /* 3px 外扩会压进下一行内距，看起来是一条墨线飘在行间 */
+}
+.related-list a:focus-visible > span:first-child {
+  transform: translateX(2px);
 }
 
 .related-en {
@@ -2444,6 +2537,13 @@ summary {
   border-color: rgba(44, 106, 77, 0.4);
 }
 
+/* 主按钮本身是墨底：is-success 的深绿字压在墨底上只有 1.9:1，这里改成绿底白字 */
+.share-button.primary.is-success {
+  color: #fff;
+  background: var(--good);
+  border-color: var(--good);
+}
+
 .share-feedback {
   min-width: 1px;
   font-size: 0.8125rem;
@@ -2461,6 +2561,36 @@ summary {
   border-right-color: transparent;
   border-radius: 50%;
   animation: spin 0.7s linear infinite;
+}
+
+/* 复制成功后图标形变：Copy 缩着转出去、Check 放大转进来。两个图标叠在一个 16px 槽里，
+   槽宽不变，所以「复制链接 → 已复制」换字时按钮不会抖。 */
+.button-icon-stack {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 16px;
+  height: 16px;
+}
+.button-icon {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  transition: opacity var(--dur-fast) var(--ease), transform var(--dur-fast) var(--ease);
+}
+.button-icon.is-check {
+  opacity: 0;
+  transform: scale(0.55) rotate(-14deg);
+}
+[data-copy-link].is-success .button-icon.is-copy {
+  opacity: 0;
+  transform: scale(0.55) rotate(14deg);
+}
+[data-copy-link].is-success .button-icon.is-check {
+  opacity: 1;
+  transform: none;
 }
 
 @keyframes spin {
@@ -2969,6 +3099,16 @@ html.share-open body {
   }
 }
 
+/* 区块头眉标滚动落位：3px 的位移，够被读到，不够让人抬头看动画 */
+@keyframes section-index-in {
+  from {
+    transform: translateX(-3px);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
 /* 故意不给索引卡加滚动揭示：这是一页功能性的目录，卡片一进视口就该是它。
    滚动驱动的入场只在「稀有、第一次」的场景才值得，而且一旦时间轴没更新，
    代价是整页看不见 —— 收益和风险不成比例。 */
@@ -3244,6 +3384,11 @@ html.share-open body {
   .scene-body {
     grid-template-columns: 1fr;
   }
+
+  .section-index {
+    animation: none;
+    transform: none;
+  }
 }
 
 /* 22. 零散
@@ -3263,4 +3408,60 @@ html.share-open body {
 
 .cast-role-link:hover {
   border-bottom-color: var(--accent);
+}
+
+/* 23. reduced-motion 静止终态
+   ========================================================================== */
+
+/* 上面的全局块只压时长，不重置 transform：开「减少动态效果」的人 hover 卡片，
+   会看到它瞬间跳到 -2px 停住 —— 平滑位移看不到，只看到一次瞬移，比原版更糟。
+   这里逐选择器归零，颜色一律保留（颜色不属于 motion）。
+   必须留在文件最末：靠源码顺序赢过前面同特异性的规则。
+   严禁写通配 `*, *::before, *::after { transform: none }` —— 会把 .read-progress span 的
+   scaleX(0) 解锁成整条红条，也会把所有印章的静态 -3° 摆正。 */
+@media (prefers-reduced-motion: reduce) {
+  .law-card:hover,
+  .law-card:focus-visible,
+  .law-card:active {
+    transform: none;
+  }
+
+  .law-card:hover .card-icon,
+  .law-card:focus-visible .card-icon {
+    transform: rotate(-3deg);
+  }
+
+  .pager-item:hover,
+  .pager-item:focus-visible,
+  .pager-item:active,
+  .pager-item.prev:hover,
+  .pager-item.next:hover,
+  .pager-item.prev:active,
+  .pager-item.next:active {
+    transform: none;
+  }
+
+  .pager-item:hover .pager-label svg,
+  .pager-item.next:hover .pager-label svg {
+    transform: none;
+  }
+
+  .related-list a:hover > span:first-child,
+  .related-list a:focus-visible > span:first-child {
+    transform: none;
+  }
+
+  .situation-chip:active {
+    transform: none;
+  }
+
+  [data-copy-link].is-success .button-icon.is-copy,
+  .button-icon.is-check {
+    transform: none;
+  }
+
+  .section-index {
+    animation: none;
+    transform: none;
+  }
 }

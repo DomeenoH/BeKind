@@ -1,5 +1,5 @@
 ---
-import { CircleAlert, Copy, Download, ExternalLink, Image, Maximize2, Share2, X } from 'lucide-astro';
+import { Check, CircleAlert, Copy, Download, ExternalLink, Image, Maximize2, Share2, X } from 'lucide-astro';
 import type { Law } from '../data/law-types';
 import { orderedLaws } from '../data/laws';
 import { getSharePosterContent } from '../lib/share-poster';
@@ -20,8 +20,11 @@ const uid = law.slug;
 <div class="share-root" data-share-root data-poster={JSON.stringify(content)}>
   <div class="share-actions" aria-label="分享">
     <button class="share-button primary" type="button" data-copy-link>
-      <Copy size={16} stroke-width={1.75} aria-hidden="true" />
-      <span>复制链接</span>
+      <span class="button-icon-stack" aria-hidden="true">
+        <span class="button-icon is-copy"><Copy size={16} stroke-width={1.75} /></span>
+        <span class="button-icon is-check"><Check size={16} stroke-width={2} /></span>
+      </span>
+      <span class="button-label" aria-live="polite">复制链接</span>
     </button>
     <button class="share-button secondary" type="button" data-generate-poster>
       <Image size={16} stroke-width={1.75} aria-hidden="true" />
@@ -517,7 +520,9 @@ const uid = law.slug;
     generateButton.addEventListener('pointerenter', warmup, { once: true });
     generateButton.addEventListener('focus', warmup, { once: true });
 
-    copyButton.addEventListener('click', () => void copyLink());
+    copyButton.addEventListener('click', () =>
+      void copyLink(copyButton, copyButton.querySelector<HTMLElement>('.button-label')),
+    );
 
     ratioInputs.forEach((input) => {
       input.addEventListener('change', () => {
