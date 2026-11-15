@@ -3,20 +3,14 @@ import { orderedLaws } from './laws';
 import { lawCaveats } from './law-caveats';
 
 /**
- * 79 条正文的文风守卫。
+ * 80 条正文的文风守卫。
  *
  * 2026-11 第一版只圈了新增的 8 条，后来把老条目也按同一口径重写了一遍，
- * 规则就扩到全部条目。
+ * 规则就扩到全部条目。2026-11 中旬又按「日常通用情境」重写了场景。
  *
- * 豁免的是原站译文和测试里锁住的原句（代码、报错、表情回应），
- * 它们按原样保留，不参与长度和 emoji 检查。
+ * 豁免的是不参与长度和 emoji 检查的原句（表情回应这类）。
  */
 const LOCKED_LINES = new Set([
-  // stfw：带代码的提问和回答
-  '我想把 Python 字符串转小写，搜了说是用 .lower()，但我拿 "STRASSE" 和 "Straße" 比较，.lower() 之后还是不相等，是编码问题吗？',
-  "不是编码，是大小写折叠。用 .casefold()：'Straße'.casefold() 会变成 'strasse'，.lower() 不会。",
-  // make-it-easy-to-reply：三行报错原文，海报测试锁着
-  "报错原文：TypeError: Cannot read properties of undefined (reading 'id')\n触发步骤：打开订单页 → 点导出\n环境：Chrome 131 / macOS 15",
   // no-pointless-politeness：表情回应，海报测试锁着
   '👍 86 ❤️ 12',
 ]);

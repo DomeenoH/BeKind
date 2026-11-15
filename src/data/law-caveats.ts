@@ -35,7 +35,7 @@ export const lawCaveats: Record<string, LawCaveat> = {
   },
   'it-didnt-work': {
     cost: '日志一贴几百行，对方得先替你翻一遍。多数时候，截出报错那一段就够了。',
-    exception: '线上出事、数据正在丢的时候，先在群里喊人，细节等有人接手了再补。',
+    exception: '正在漏水、跳闸、有人受伤的时候，先喊人，细节等有人接手了再补。',
   },
   'wheatons-law': {
     cost: '真把这句话搬出来，多半已经吵起来了。你说「别当混蛋」，对方只听见你骂他混蛋。',
@@ -43,7 +43,7 @@ export const lawCaveats: Record<string, LawCaveat> = {
   },
   'smart-questions': {
     cost: '这条最容易被老手拿来堵新人的嘴。一个查了三天没查到的人，听完就不想问了。',
-    exception: '自己查要半天，问一句只要一分钟，比如内部系统，或者只有他知道的前因后果。直接问。',
+    exception: '自己查要半天，问一句只要一分钟，比如只有对方知道的前因后果。直接问。',
   },
   'no-pointless-politeness': {
     cost: '对方可能就靠那几句寒暄判断你有没有在生气。全砍掉，读起来像催债。',
@@ -71,7 +71,7 @@ export const lawCaveats: Record<string, LawCaveat> = {
   },
   'postels-law': {
     cost: '什么都往宽里读，明摆着的不客气也会被你当成手滑，他下次照旧。',
-    exception: '谈到责任、报价、承诺，原话怎么写就怎么算。别替对方把话圆回来。',
+    exception: '谈到钱、责任、承诺，原话怎么写就怎么算。别替对方把话圆回来。',
   },
   'three-strikes': {
     cost: '电话打过去，对方在开会没接。你留了条言，最后还是回到打字。',
@@ -79,7 +79,7 @@ export const lawCaveats: Record<string, LawCaveat> = {
   },
   bluf: {
     cost: '只给结论不给过程，别人没法判断你靠不靠谱。次数多了，你说什么都像在喊口号。',
-    exception: '坏消息、人事变动这类话，先甩结论，对方只会记住前半句。得先铺两句。',
+    exception: '坏消息这类话，先甩结论，对方只会记住前半句。得先铺两句。',
   },
   'sturgeons-law': {
     cost: '拿它当借口，会把那一成好东西一起扔掉。大部分是垃圾，挑还是得挑。',
@@ -87,7 +87,7 @@ export const lawCaveats: Record<string, LawCaveat> = {
   },
   'greshams-law': {
     cost: '你能管住自己不当标题党，管不了平台。看多了容易心灰意冷，干脆什么都不发。',
-    exception: '内部文档、几十个人的小群里，没有抢流量这回事，别什么都拿它解释。',
+    exception: '几十个人的小群里，没有抢流量这回事，别什么都拿它解释。',
   },
   'assume-public': {
     cost: '每句都按会被公开来说，朋友也只能跟你讲场面话。私聊里那点放松就没了。',
@@ -110,12 +110,12 @@ export const lawCaveats: Record<string, LawCaveat> = {
     exception: '要签字的、要照着复现的、出了事要追责的，都得看全文。摘要只能放在前面当导读。',
   },
   rtfm: {
-    cost: '文档常常是过期的。照着旧文档把事做错，比当初问一句麻烦多了。',
-    exception: '文档压根没写，或者写错了，问人没毛病。别把先查文档变成不许提问。',
+    cost: '说明书常常是过时的。照着旧版装错，比当初问一句麻烦多了。',
+    exception: '说明书压根没写，或者写错了，问人没毛病。别把先查说明书变成不许提问。',
   },
   'occams-razor': {
     cost: '简单的解释听着舒服，人很容易停在第一个说得通的版本，不再往下查。',
-    exception: '日志和时间线都指向一个更绕的原因，跟着证据走，别为了简单把证据扔了。',
+    exception: '手上的线索都指向一个更绕的原因，跟着证据走，别为了简单把证据扔了。',
   },
   'hitchens-razor': {
     cost: '拿它挡掉所有你不爱听的质疑，顺手也把你自己没验证过的直觉挡掉了。',
@@ -155,7 +155,7 @@ export const lawCaveats: Record<string, LawCaveat> = {
   },
   'medium-is-the-message': {
     cost: '什么都想打电话，别人手上的活会被你打断。挑介质也得看对方方便不方便。',
-    exception: '承诺、报价、指令这种要留痕的事，用文字，慢一点也认了。',
+    exception: '承诺、钱、约定这种要留痕的事，用文字，慢一点也认了。',
   },
   'no-is-a-complete-sentence': {
     cost: '长年只回一个「不」，关系会越来越薄。有的场合多说一句理由，对方心里会好受很多。',
@@ -175,7 +175,7 @@ export const lawCaveats: Record<string, LawCaveat> = {
   },
   'chestertons-fence': {
     cost: '这道栅栏可能真的只是历史遗留。你花一周去考证，最后发现确实该拆。',
-    exception: '跟安全、权限、计费有关的栅栏，先当它有道理。别拿「我也看不懂」当拆它的理由。',
+    exception: '跟安全、钱、责任有关的栅栏，先当它有道理。别拿「我也看不懂」当拆它的理由。',
   },
   'fundamental-attribution-error': {
     cost: '你替他想好了堵车、孩子生病，他下次照样迟到。体谅完了，事情还得有人说。',
@@ -214,7 +214,7 @@ export const lawCaveats: Record<string, LawCaveat> = {
     exception: '有人刷屏、发广告，在成片地破坏规矩，管理员就该出手。',
   },
   'goodharts-law': {
-    cost: '什么都不量化，团队就少了一把共同的尺子。出问题的时候，往往是有人拿指标去考核了。',
+    cost: '什么都不量化，很多事就只能凭感觉。出问题的时候，往往是有人拿这个数去排队、评比了。',
     exception: '指标只拿来看趋势，不跟考核挂钩，它一时半会儿不会走样。',
   },
   'dont-feed-the-trolls': {
@@ -227,7 +227,7 @@ export const lawCaveats: Record<string, LawCaveat> = {
   },
   'correct-in-private': {
     cost: '私下纠正要多绕一轮。在这之前，公开场合里那条错的信息还在往外传。',
-    exception: '错误已经在造成损失，比如数据错了、对外发错了。先公开止损，态度的事私下再谈。',
+    exception: '错误已经在造成损失，比如数字错了、通知已经发出去了。先公开止损，态度的事私下再谈。',
   },
   'observation-not-judgment': {
     cost: '只摆事实，有时候听着很冷。对方想听的是「我懂你」，你给了他一份记录。',
@@ -259,10 +259,10 @@ export const lawCaveats: Record<string, LawCaveat> = {
   },
   'respect-bandwidth': {
     cost: '太怕打扰人，该同步的消息也压着不发，等出了事才补。',
-    exception: '事情会影响对方的工作结果，那就得打扰。把信息一次给全。',
+    exception: '事情会影响对方的事情，那就得打扰。把信息一次给全。',
   },
   'meaningful-title': {
-    cost: '标题写太细，客户名、内部代号、能定位到人的细节都会跟着露出去。',
+    cost: '标题写太细，门牌号、姓名、能定位到人的细节都会跟着露出去。',
     exception: '内部工单、私密频道里，标题尽管写细，以后好搜。',
   },
   'make-it-easy-to-reply': {
@@ -274,16 +274,16 @@ export const lawCaveats: Record<string, LawCaveat> = {
     exception: '你说过会回来更新，就得回来，问题大小都一样。',
   },
   'ask-in-public': {
-    cost: '公开提问会让人看到你在做什么、卡在哪，有的公司明令不许。',
-    exception: '涉及客户信息、内部架构、安全问题，就该私聊。',
+    cost: '公开提问会让人看到你在做什么、卡在哪，有些地方明令不许。',
+    exception: '涉及别人的隐私、家里的地址、安全问题，就该私聊。',
   },
   'dont-cry-bug': {
-    cost: '花两小时自证清白，最后还真是别人的 bug，这两小时就像白干了。',
+    cost: '花两小时自证清白，最后还真是别人的问题，这两小时就像白干了。',
     exception: '日志已经明明白白指向对方的接口，再自己排查只是在拖时间。',
   },
   'dont-play-helpless': {
     cost: '人人都怕被说伸手党，新人就不敢开口，一个坑能卡三天。',
-    exception: '你确实没权限、也没上下文，直接问。没查过也可以问，说清楚你缺什么就行。',
+    exception: '你确实没工具、也没说明书，直接问。没查过也可以问，说清楚你缺什么就行。',
   },
   'media-richness': {
     cost: '什么都要开会，一件小事能开成三小时。介质越重，花的时间越多。',
@@ -295,7 +295,7 @@ export const lawCaveats: Record<string, LawCaveat> = {
   },
   'left-on-read': {
     cost: '把已读当成承诺，你会对每个人的回复速度都有期待，然后一次次失望。',
-    exception: '工作群、值班这种约好了几点前回的，已读不回就算失约。',
+    exception: '约好了几点前回的事，已读不回就算失约。',
   },
   sealioning: {
     cost: '一碰上追问就认定对方是海狮，真心想把事情弄明白的人也被你挡在外面。',
@@ -332,11 +332,15 @@ export const lawCaveats: Record<string, LawCaveat> = {
     exception: '上次他拒的是这周，你现在问的是下周。这算一次新的请求，可以开口。',
   },
   'ask-before-introducing': {
-    cost: '名片推出去，电话就跟着出去了。他接下来几天都得应付一段自己没答应过的对话。',
+    cost: '微信推出去，电话就跟着出去了。他接下来几天都得应付一段自己没答应过的对话。',
     exception: '双方本来就在同一个公开群里，或者你转的只是公开的官方联系方式，不碰谁的隐私。',
   },
   'let-them-finish-the-good-news': {
     cost: '第一句就问薪资、讲风险，他后面的话就咽回去了。下回再有好事，他会先告诉别人。',
     exception: '他直接问你怎么看，或者这件事马上会影响你们一起的安排。先谈正事，祝贺晚点补上。',
+  },
+  'first-principles': {
+    cost: '拆得太狠，别人交过的学费也一起扔了。租房、看病、办手续，大部分步骤都是别人踩过坑才留下的。',
+    exception: '现成的做法和你的处境差得不多时，照做更省事。不是每件小事都值得重新想一遍。',
   },
 };

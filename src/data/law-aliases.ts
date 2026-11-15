@@ -155,7 +155,7 @@ export const lawAliases: LawAlias[] = [
   {
     slug: 'rtfm',
     phrases: ['读文档', 'rtfm', '不愿意看文档', '文档里明明有', '不查手册就问'],
-    terms: ['文档', '手册'],
+    terms: ['说明书', '手册'],
   },
   // 24 奥卡姆剃刀
   {
@@ -429,7 +429,7 @@ export const lawAliases: LawAlias[] = [
   {
     slug: 'dont-cry-bug',
     phrases: ['一上来就说是bug', '怪框架', '先检查自己', '别急着甩锅', '肯定是别人的问题'],
-    terms: ['先查自己', 'bug'],
+    terms: ['先查自己', '坏了'],
   },
   // 66 别用「我是小白」抵功课
   {
@@ -510,7 +510,7 @@ export const lawAliases: LawAlias[] = [
   {
     slug: 'dont-pick-a-side',
     phrases: ['你是不是也觉得', '要不要站队', '让我表态', '说别人坏话', '同事评价另一个同事', '问我怎么看那个人', '定性'],
-    terms: ['定性', '敷衍'],
+    terms: ['定性', '难相处'],
   },
   // 76 夸人得说清好在哪一步
   {
@@ -528,12 +528,18 @@ export const lawAliases: LawAlias[] = [
   {
     slug: 'ask-before-introducing',
     phrases: ['拉群', '给名片', '介绍认识', '推微信', '你们聊聊', '转介绍', '把联系方式给别人'],
-    terms: ['拉群', '名片'],
+    terms: ['拉群', '微信'],
   },
   // 79 别人报喜的时候先接住
   {
     slug: 'let-them-finish-the-good-news',
     phrases: ['朋友报喜', '别人说好消息', '我拿到offer了', '朋友升职', '怎么祝贺', '报喜怎么回', '扫兴'],
     terms: ['报喜', '恭喜'],
+  },
+  // 80 第一性原理
+  {
+    slug: 'first-principles',
+    phrases: ['第一性原理', 'first principles', '从根本出发', '别人都这么做', '别照抄别人的做法', '拆到最底层', '按自己的条件想'],
+    terms: ['第一性原理', '地铁'],
   },
 ];

@@ -26,10 +26,10 @@ describe('share poster content', () => {
     expect(good).toBeTruthy();
     const text = good!.text;
 
-    // v1 会把这句 84 字之后切掉，把「点导出」留在结尾。
+    // 显式换行是文案结构的一部分，不能被截断。
     expect(text).toBe(
-      "报错原文：TypeError: Cannot read properties of undefined (reading 'id')\n" +
-        '触发步骤：打开订单页 → 点导出\n环境：Chrome 131 / macOS 15',
+      '屏幕原文：E3 门未关严\n' +
+        '怎么试的：按启动 → 两声响 → 显示 E3\n机型：XX 滚筒 8kg',
     );
     expect(text.split('\n')).toHaveLength(3);
     expect(text.endsWith('…')).toBe(false);
@@ -53,7 +53,7 @@ describe('share poster content', () => {
     const bad = getSharePosterContent(law, orderedLaws.length).examples.find(
       (entry) => entry.tone === 'bad',
     );
-    expect(bad?.text).toBe('[图片：翻拍的报错屏幕]');
+    expect(bad?.text).toBe('[图片：翻拍的洗衣机屏幕]');
     expect(bad?.text).not.toContain('倾斜的手机翻拍');
   });
 

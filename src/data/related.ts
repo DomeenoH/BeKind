@@ -59,7 +59,7 @@ export const relatedLaws: Record<string, string[]> = {
   // 补齐 2026-11 之前一直没挂关联的 37 条。按主题成组，互相指。
   // 提问与求助
   'no-hello': ['xy-problem', 'dont-ask-to-ask', 'one-message'],
-  'xy-problem': ['no-hello', 'smart-questions', 'meaningful-title'],
+  'xy-problem': ['no-hello', 'smart-questions', 'meaningful-title', 'first-principles'],
   'meaningful-title': ['xy-problem', 'it-didnt-work', 'dont-cry-bug'],
 
   // 群体与规则
@@ -78,7 +78,7 @@ export const relatedLaws: Record<string, string[]> = {
   'hindsight-bias': ['false-consensus', 'confirmation-bias', 'observation-not-judgment'],
   'false-consensus': ['hindsight-bias', 'echo-chamber', 'fundamental-attribution-error'],
   'dunning-kruger': ['occams-razor', 'curse-of-knowledge', 'steelmanning'],
-  'occams-razor': ['hitchens-razor', 'dunning-kruger', 'correlation-is-not-causation'],
+  'occams-razor': ['hitchens-razor', 'dunning-kruger', 'correlation-is-not-causation', 'first-principles'],
   'steelmanning': ['principle-of-charity', 'confirmation-bias', 'hitchens-razor'],
   'chestertons-fence': ['occams-razor', 'cunninghams-law', 'yak-shaving'],
 
@@ -107,4 +107,7 @@ export const relatedLaws: Record<string, string[]> = {
   // 旁观与公共
   'bystander-effect': ['assume-public', 'dont-feed-the-trolls', 'greshams-law'],
   'streisand-effect': ['dont-doxx', 'assume-public', 'brandolinis-law'],
+
+  // 2026-11 第三批：从根本条件出发，别照抄现成答案。
+  'first-principles': ['xy-problem', 'occams-razor', 'chestertons-fence'],
 };

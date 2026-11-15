@@ -83,6 +83,7 @@ export const lawIconNames: Record<string, string> = {
   'accepted-the-no': 'DoorClosed',
   'ask-before-introducing': 'UserPlus',
   'let-them-finish-the-good-news': 'PartyPopper',
+  'first-principles': 'Blocks',
 };
 
 export function getLawIconName(slug: string): string {

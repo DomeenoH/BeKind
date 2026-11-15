@@ -79,6 +79,7 @@ import {
   PartyPopper,
   Split,
   UserPlus,
+  Blocks,
 } from 'lucide-astro';
 
 interface Props {
@@ -169,6 +170,7 @@ const icons = {
   PartyPopper,
   Split,
   UserPlus,
+  Blocks,
 } as const;
 
 const Icon = icons[name as keyof typeof icons] ?? Hand;

@@ -40,7 +40,6 @@ export const lawReferences: Record<string, LawReference[]> = {
     { label: 'Darley & Latané, Bystander Intervention in Emergencies (1968)', url: 'https://socialsci.libretexts.org/Courses/Johnson_County_Community_College/Research_Methods_in_Psychology_at_JCCC/08%3A_Experimental_Research/8.1%3A_Prelude_to_Experimental_Research' },
   ],
   stfw: [
-    { label: 'Python 文档, str.casefold()', url: 'https://docs.python.org/3/library/stdtypes.html#str.casefold' },
     { label: 'Eric S. Raymond, How To Ask Questions The Smart Way（中文镜像）', url: 'https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way' },
   ],
   'no-pointless-politeness': [
@@ -77,5 +76,9 @@ export const lawReferences: Record<string, LawReference[]> = {
   'dont-doxx': [
     { label: '《中华人民共和国个人信息保护法》第十条（国家法律法规数据库）', url: 'https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE3Yjg2MzYxODE2YjA0MjE2NGMwZTEwODc%3D' },
     { label: '《中华人民共和国刑法》第二百五十三条之一 侵犯公民个人信息罪（最高人民检察院）', url: 'https://www.spp.gov.cn/spp/zdgz/202103/t20210315_510893.shtml' },
+  ],
+  'first-principles': [
+    { label: "Stanford Encyclopedia of Philosophy, Aristotle's Physics", url: 'https://plato.stanford.edu/entries/aristotle-physics/' },
+    { label: 'Farnam Street, First Principles: The Building Blocks of True Knowledge', url: 'https://fs.blog/first-principles/' },
   ],
 };
