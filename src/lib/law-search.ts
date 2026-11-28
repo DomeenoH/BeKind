@@ -1,7 +1,8 @@
 import type { Law } from '../data/law-types';
-import { categories } from '../data/law-types';
+import { categories, type SituationId } from '../data/law-types';
 import { characters } from '../data/characters';
 import { lawAliases, type LawAlias } from '../data/law-aliases';
+import { lawSituationsOf } from '../data/law-situations';
 
 /**
  * 首页检索：把「读者会怎么问」翻译成「命中哪条法则」。
@@ -42,6 +43,14 @@ export interface SearchResult {
   phraseHits: number;
   matched: boolean;
   position: number;
+}
+
+export function filterSearchResultsBySituation(
+  results: SearchResult[],
+  situation: SituationId | null,
+): SearchResult[] {
+  if (!situation) return results;
+  return results.filter((result) => lawSituationsOf(result.doc.slug).includes(situation));
 }
 
 export const normalizeText = (value: string): string =>

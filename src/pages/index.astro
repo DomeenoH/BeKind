@@ -151,7 +151,14 @@ const jsonLd = [
   <script is:inline type="application/json" id="law-search-index" set:html={searchIndexJson} />
 
   <script>
-    import { orderQuery, searchLawsRelaxed, type SearchDoc, type SearchResult } from '../lib/law-search';
+    import {
+      filterSearchResultsBySituation,
+      orderQuery,
+      searchLaws,
+      searchLawsRelaxed,
+      type SearchDoc,
+      type SearchResult,
+    } from '../lib/law-search';
     import type { SituationId } from '../data/law-types';
 
     const indexEl = document.getElementById('law-search-index');
@@ -207,17 +214,14 @@ const jsonLd = [
       const raw = input.value;
       const query = raw.trim();
       const filtering = Boolean(query || activeSituation);
-      latest = query ? searchLawsRelaxed(docs, query) : [];
+      const queryResults = query ? searchLawsRelaxed(docs, query) : searchLaws(docs, '');
+      latest = filterSearchResultsBySituation(queryResults, activeSituation);
 
       const rank = new Map(latest.map((item, index) => [item.doc.slug, index]));
 
       cards.forEach((card) => {
         const position = rank.get(card.dataset.slug ?? '');
-        const matchQuery = !query || position !== undefined;
-        const matchSituation =
-          !activeSituation || (card.dataset.situations || '').split(' ').includes(activeSituation);
-        const match = matchQuery && matchSituation;
-        card.hidden = !match;
+        card.hidden = filtering && position === undefined;
         // 组内按相关度排；清空时把 order 交还给 DOM 顺序
         card.style.order = query && position !== undefined ? String(position) : '';
       });
@@ -277,7 +281,7 @@ const jsonLd = [
     });
 
     input.addEventListener('keydown', (event) => {
-      if (event.key !== 'Enter') return;
+      if (event.key !== 'Enter' || !input.value.trim()) return;
       const first = latest[0];
       if (!first) return;
       event.preventDefault();

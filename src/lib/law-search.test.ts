@@ -1,6 +1,14 @@
 import { describe, expect, it } from 'vitest';
 import { orderedLaws } from '../data/laws';
-import { buildSearchDocs, groupQuery, orderQuery, questionCore, searchLaws, searchLawsRelaxed } from './law-search';
+import {
+  buildSearchDocs,
+  filterSearchResultsBySituation,
+  groupQuery,
+  orderQuery,
+  questionCore,
+  searchLaws,
+  searchLawsRelaxed,
+} from './law-search';
 
 const docs = buildSearchDocs(orderedLaws);
 
@@ -56,6 +64,24 @@ describe('检索：条号直达', () => {
     const result = searchLaws(docs, '71');
     expect(result).toHaveLength(1);
     expect(result[0].doc.slug).toBe('dont-doxx');
+  });
+});
+
+describe('检索：场合筛选', () => {
+  it('过滤结果后，回车候选与可见卡片保持一致', () => {
+    const results = searchLawsRelaxed(docs, '已读不回');
+
+    expect(results[0]?.doc.slug).toBe('left-on-read');
+    expect(filterSearchResultsBySituation(results, 'dm').map((item) => item.doc.slug)).toContain('left-on-read');
+    const publicResults = filterSearchResultsBySituation(results, 'public');
+    expect(publicResults).toEqual([]);
+  });
+
+  it('空查询也能按场合生成可见候选', () => {
+    const results = filterSearchResultsBySituation(searchLaws(docs, ''), 'dm');
+
+    expect(results.length).toBeGreaterThan(0);
+    expect(results.every((item) => item.doc.slug !== 'reply-all')).toBe(true);
   });
 });
 

@@ -11,11 +11,10 @@ import type { Law } from '../data/law-types';
  * 把站上的内容导出成 Markdown，给 AI 用。
  *
  * 两份文件：
- *   SKILL.md  使用规则 + 79 条索引表。体积小，先读它。
+ *   SKILL.md  使用规则 + 按主题组织的条目索引表。体积小，先读它。
  *   laws.md   全文：场景对话、解释、代价、例外。
  *
- * 别把全文塞进 SKILL.md：79 条读完，模型的注意力也差不多用完了，
- * 而且回答一条问题不需要另外 70 条的对话。
+ * 别把全文塞进 SKILL.md：索引只负责定位，回答一条问题时再读对应正文。
  */
 
 const pad = (order: number) => String(order).padStart(2, '0');
