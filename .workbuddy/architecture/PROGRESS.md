@@ -57,7 +57,7 @@
 - [x] `CategoryId` 从 `categoryDefinitions` 推导；`SituationId` 从 `situationDefinitions` 推导，删除单独字面量 union。
 - [x] 保留原导出 `Category`/`Situation` interfaces 和可变数组形状；arrays 从定义表复制产生。
 - [x] 保持数组顺序、ID、标签、eyebrow、标题与描述原样；新增两个 registry 内 ID 唯一性守卫。
-- [x] 提交 `ad3bb1c`。验证：Vitest 107 tests、Astro check 0 errors/0 warnings/4 hints、架构守卫通过；静态 HTML/MD/XML 输出对比为 0 差异。
+- [x] 提交 `ad3bb1c`；旧导出接口/数组形状保持兼容。验证：Vitest 107 tests、Astro check 0 errors/0 warnings/4 hints、架构守卫通过；静态 HTML/MD/XML 输出对比为 0 差异。
 
 ## 后续待决策
 
@@ -69,4 +69,4 @@
 
 ## 提交状态
 
-治理提交：`b4ed153`（类型契约/单源/门禁）、`5929c0e`（搜索筛选修复/历史脚本清理）、`59778b2`（slug 守卫）、`d9774dc`（测试断言精简）、`74989a7`（ChatLine HTML override）、`8823fca`（转义及纯文本 fallback）。原主工作树干净，未发布/推送。
+治理提交：`b4ed153`（类型契约/单源/门禁）、`5929c0e`（搜索筛选修复/历史脚本清理）、`59778b2`（slug 守卫）、`d9774dc`（测试断言精简）、`74989a7`（ChatLine HTML override）、`8823fca`（转义及纯文本 fallback）、`ad3bb1c`（taxonomy ID 单一来源）。原主工作树干净，未发布/推送。
