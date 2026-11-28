@@ -10,6 +10,10 @@
 - [x] AST 依赖方向守卫：data 只依赖 data；lib 只依赖 data/lib。
 - [x] 修复严格检查中首页脚本和注册表访问的类型错误。
 
+## 已落地补充
+
+- [x] 分类 ID 与呈现定义统一在 `categories` tuple 中，`CategoryId`/`Category` 从 registry 推导；场合 ID/标签统一在 `situations` tuple 中，`SituationId`/`Situation` 同样推导。新增两表 ID 唯一性守卫，保持顺序与文案不变。
+
 ## 下一批（不依赖产品决策）
 
 - [x] 部署前 CI 执行集成验证（`npm run validate`）；本地串行链路测试/类型/边界守卫全过，构建请走新的 `--outDir` 避开本机旧 dist 清理守卫。

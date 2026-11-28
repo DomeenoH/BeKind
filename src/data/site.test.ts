@@ -6,6 +6,11 @@ import { getLawIconName, lawIconNames } from './law-icons';
 import { orderedLaws } from './laws';
 
 describe('site chrome', () => {
+  it('category registry defines each ID once', () => {
+    const categoryIds = categories.map((category) => category.id);
+    expect(new Set(categoryIds).size).toBe(categoryIds.length);
+  });
+
   it('gives every law a distinct glyph name', () => {
     expect(Object.keys(lawIconNames)).toHaveLength(orderedLaws.length);
     orderedLaws.forEach((law) => {

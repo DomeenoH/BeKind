@@ -4,10 +4,15 @@ import { situations } from './law-types';
 import { lawSituations } from './law-situations';
 
 const slugs = new Set(orderedLaws.map((law) => law.slug));
-const ids = new Set(situations.map((item) => item.id));
+const situationIds = situations.map((item) => item.id);
+const ids = new Set(situationIds);
 const entries = Object.entries(lawSituations);
 
 describe('场合标注', () => {
+  it('situation registry 自身 id 唯一', () => {
+    expect(ids.size).toBe(situationIds.length);
+  });
+
   it('只标真实存在的条目', () => {
     for (const [slug] of entries) {
       expect(slugs.has(slug), `多出来的 slug：${slug}`).toBe(true);

@@ -52,6 +52,13 @@
 - [x] 修复 fallback 的文本解析边界：纯文本里的 `<`, `>`, `&` 在 ChatScene 转义并在 poster fallback 中不剥标签/不解 HTML entity；rawHtml 与显式 html override 保持原样。
 - [x] 构建前后 `.html/.md/.xml` 逐文件比较，入口 JS chunk hash 归一后差异为 0。单独保留纯文本 `&amp;` / `<tag>` 测试，防止实体二次解码和 tag stripping。
 
+## 第六轮：分类与场合 ID 单一来源
+
+- [x] `CategoryId` 从 `categories` 定义 tuple 推导，删除单独字面量 union。
+- [x] `SituationId` 从 `situations` tuple 推导，删除单独字面量 union；TypeScript `Category`/`Situation` 类型沿用推导类型。
+- [x] 保持数组顺序、ID、标签、eyebrow、标题与描述原样；新增两个 registry 内 ID 唯一性守卫。
+- [x] 验证：Vitest 107 tests、Astro check 0 errors/0 warnings/4 hints、架构守卫通过。
+
 ## 后续待决策
 
 1. `ChatLine` 是否进化为结构化富内容节点，自动派生 text/HTML/图像占位；需先定义作者编辑的唯一输入面。
