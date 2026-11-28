@@ -12,7 +12,7 @@
 
 ## 已落地补充
 
-- [x] 分类 ID 与呈现定义统一在 `categories` tuple 中，`CategoryId`/`Category` 从 registry 推导；场合 ID/标签统一在 `situations` tuple 中，`SituationId`/`Situation` 同样推导。新增两表 ID 唯一性守卫，保持顺序与文案不变。
+- [x] 分类 ID 从 `categoryDefinitions` 推导；场合 ID 从 `situationDefinitions` 推导，删除重复 union。保留原 public `Category`/`Situation` interfaces、可变数组 exports、顺序和展示数据；新增 registry 唯一性测试。
 
 ## 下一批（不依赖产品决策）
 

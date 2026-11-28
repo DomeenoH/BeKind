@@ -54,10 +54,10 @@
 
 ## 第六轮：分类与场合 ID 单一来源
 
-- [x] `CategoryId` 从 `categories` 定义 tuple 推导，删除单独字面量 union。
-- [x] `SituationId` 从 `situations` tuple 推导，删除单独字面量 union；TypeScript `Category`/`Situation` 类型沿用推导类型。
+- [x] `CategoryId` 从 `categoryDefinitions` 推导；`SituationId` 从 `situationDefinitions` 推导，删除单独字面量 union。
+- [x] 保留原导出 `Category`/`Situation` interfaces 和可变数组形状；arrays 从定义表复制产生。
 - [x] 保持数组顺序、ID、标签、eyebrow、标题与描述原样；新增两个 registry 内 ID 唯一性守卫。
-- [x] 验证：Vitest 107 tests、Astro check 0 errors/0 warnings/4 hints、架构守卫通过。
+- [x] 提交 `ad3bb1c`。验证：Vitest 107 tests、Astro check 0 errors/0 warnings/4 hints、架构守卫通过；静态 HTML/MD/XML 输出对比为 0 差异。
 
 ## 后续待决策
 
