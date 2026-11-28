@@ -50,6 +50,7 @@
 - [x] 输出兼容验证：对比基线 `/tmp/bekind-final.PokWC4/site` 与新构建 `/tmp/bekind-chatline.ebAEl7/site` 全部 `.html/.md/.xml` 文件，仅归一入口 JS 内容 hash 后文本输出差异为 0；83 页成功。
 - [x] 验证：Vitest 105 tests、Astro check 0 errors/0 warnings/4 hints、架构守卫全通过；83 页构建成功；与基线相比全部 .html/.md/.xml 输出一致。
 - [x] 修复 fallback 的文本解析边界：纯文本里的 `<`, `>`, `&` 在 ChatScene 转义并在 poster fallback 中不剥标签/不解 HTML entity；rawHtml 与显式 html override 保持原样。
+- [x] 构建前后 `.html/.md/.xml` 逐文件比较，入口 JS chunk hash 归一后差异为 0。单独保留纯文本 `&amp;` / `<tag>` 测试，防止实体二次解码和 tag stripping。
 
 ## 后续待决策
 
