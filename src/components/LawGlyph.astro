@@ -83,8 +83,10 @@ import {
   Heart,
 } from 'lucide-astro';
 
+import type { LawIconName } from '../data/law-icons';
+
 interface Props {
-  name: string;
+  name: LawIconName;
   size?: number;
   strokeWidth?: number;
 }
@@ -173,9 +175,9 @@ const icons = {
   UserPlus,
   Blocks,
   Heart,
-} as const;
+} as const satisfies Record<LawIconName, typeof Hand>;
 
-const Icon = icons[name as keyof typeof icons] ?? Hand;
+const Icon = icons[name];
 ---
 
 <Icon size={size} stroke-width={strokeWidth} aria-hidden="true" />

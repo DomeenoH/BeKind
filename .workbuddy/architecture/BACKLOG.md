@@ -1,0 +1,31 @@
+# 架构治理任务池
+
+更新时间：2026-11-29
+
+## 已落地
+
+- [x] 图标 registry 静默回退改为编译期完整映射约束；移除弱字符串测试。
+- [x] 角色身份/首页介绍合并到 `characters.ts`；移除 `site.cast` 双写并迁移首页。
+- [x] 新增 Astro/TypeScript 检查、`validate` 汇总入口、CI 部署前门禁。
+- [x] AST 依赖方向守卫：data 只依赖 data；lib 只依赖 data/lib。
+- [x] 修复严格检查中首页脚本和注册表访问的类型错误。
+
+## 下一批（不依赖产品决策）
+
+- [x] 部署前 CI 执行集成验证（`npm run validate`）；本地串行链路测试/类型/边界守卫全过，构建请走新的 `--outDir` 避开本机旧 dist 清理守卫。
+- [ ] 评估旧内容抽取脚本的可执行风险：目前 npm scripts 不调用；调查输入源是否仍有契约/调用方。确认后再隔离成只读工具或移除，不直接运行。
+- [x] 纠正过时计数/文档（skill 路由注释、poster 注释、laws-extra 注释、README 维护规约）；测试锁定语义而非当前条目数。
+- [ ] 按模块梳理导出范围和高耦合入口；优先从首页交互逻辑抽出纯函数（若能缩小依赖且保持单一检索实现）。
+- [ ] 把法则/slug registry 的覆盖校验普遍化：别名、图标、场合、相关、来源、代价的覆盖和孤儿策略。
+- [ ] 降低 share UI 的内联脚本复杂度，建立可单测状态机契约（当前用户可见流程跨 Clipboard / Download / Web Share / dialog / localStorage）。
+
+## 待决策（暂不合并/迁移）
+
+- [ ] `ChatLine.text` 与 `ChatLine.html`：大部分重复，但一份给纯文本检索/导出，一份支持结构化 HTML 高亮。需先量化差异并确认内容编辑工作流，再决定 plain text 来源或结构化富文本。
+- [ ] 多个 slug 元数据表（aliases / situations / caveats / related / references）是否内嵌 Law：各自语义和可选性不同，贸然合并会让核心法则 schema 胀大且编辑冲突更频繁；当前应以强 coverage test 先降低遗漏。
+- [ ] 三份法则文件按历史批次拆分：是否合回一份、按分类分文件、或按 route/domain 拆分，须先测内容审校/改写常见编辑的冲突和 Agent ownership。单文件虽大，拆分可减少 Git 冲突；不能仅因文件长度合并。
+- [ ] `index.astro` 交互脚本是否抽离成 TS 模块：确认 Astro 组件 hydration、内联 query 局部性与 DOM 依赖成本后再改。
+
+## 建议纳入后续 ADR
+
+见 `adr/`：关键数据合并策略、富文本契约、维护脚本生命周期、错误与外部接口。

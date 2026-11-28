@@ -19,34 +19,6 @@ export const site = {
   searchEmptyHint: '换个词试试，比如在吗、提问、群聊、已读不回，或者直接输 07 这样的条号。',
 } as const;
 
-export const cast = [
-  {
-    id: 'domino',
-    name: '多米诺',
-    role: '站点作者',
-    line: '老倒霉蛋。什么破事都能让他赶上，于是有了这个站。',
-  },
-  {
-    id: 'cider',
-    name: '西打',
-    role: '多米诺的 partner',
-    line: '有时是发起人，有时是那个被问「在吗」的人。',
-  },
-  {
-    id: 'tail',
-    name: '尾巴',
-    role: '尾巴咖啡的吉祥物',
-    line: '在咖啡车接客，也在这个站里当裁判。',
-    href: 'https://cafe.weibazhen.com',
-  },
-  {
-    id: 'bot327',
-    name: '群友',
-    role: '群演',
-    line: '偶尔上线，当个群演。',
-  },
-] as const;
-
 export const howToUse = [
   {
     step: '01',

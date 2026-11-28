@@ -12,7 +12,7 @@ import {
 } from './poster-layout';
 
 // 近似真实字体度量：汉字 1em、拉丁 0.55em、空格 0.3em。
-// 只用于验证「66 条都能落档、不越界」，真实换行在浏览器里由 canvas 量。
+// 只用于验证现有条目都能落档、不越界，真实换行在浏览器里由 canvas 量。
 const measure: MeasureFn = (text, size, weight) => {
   let width = 0;
   for (const char of text) {

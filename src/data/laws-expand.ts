@@ -9,7 +9,7 @@ import type { Law } from './law-types';
  * 内容取自 HowToGetAlong（人情世故指南）里能迁移到线上沟通的场景，
  * 重写成这个站的调性：先演一遍怎么说会出事，再给一个能直接抄的说法。
  *
- * footerHtml 三段是固定结构，用 footer() 拼，别手写四份一样的 GitHub 尾巴。
+ * footerHtml 的公共结构用 footer() 拼，每条只提供需要保留的来源说明。
  */
 const footer = (linkLine: string, origin: string): string =>
   `<p>这事不大，别跟发链接给你的人<a href="https://www.bilibili.com/video/BV1t4411V7m2/">生气</a>。</p><p>如果你看到这个链接，说明${linkLine}</p><p>${origin}</p><p><a href="https://github.com/DomeenoH/BeKind" target="_blank">GitHub</a> · 编排与译文采用 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank">CC BY 4.0</a> · © {{YEAR}}</p>`;

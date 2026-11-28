@@ -1,24 +1,20 @@
-import fs from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { categories } from './law-types';
-import { cast, howToUse, site } from './site';
-import { characters } from './characters';
-import { lawIconNames } from './law-icons';
+import { howToUse, site } from './site';
+import { cast, characters } from './characters';
+import { getLawIconName, lawIconNames } from './law-icons';
 import { orderedLaws } from './laws';
 
 describe('site chrome', () => {
   it('gives every law a distinct glyph name', () => {
     expect(Object.keys(lawIconNames)).toHaveLength(orderedLaws.length);
     orderedLaws.forEach((law) => {
-      expect(lawIconNames[law.slug], law.slug).toBeTruthy();
+      expect(getLawIconName(law.slug), law.slug).toBeTruthy();
     });
   });
 
-  it('only references glyphs that exist in LawGlyph', () => {
-    const glyph = fs.readFileSync(new URL('../components/LawGlyph.astro', import.meta.url), 'utf8');
-    Object.entries(lawIconNames).forEach(([slug, name]) => {
-      expect(glyph.includes(name), `${slug} → ${name}`).toBe(true);
-    });
+  it('fails fast when a law slug has no icon', () => {
+    expect(() => getLawIconName('missing-law')).toThrow('Missing icon mapping for law slug: missing-law');
   });
 
   it('groups every law into exactly one category', () => {
@@ -35,17 +31,8 @@ describe('site chrome', () => {
     expect(copy).not.toMatch(/\p{Extended_Pictographic}/u);
   });
 
-  it('keeps cast in sync with the character registry', () => {
-    expect(cast.map((person) => person.id).sort()).toEqual(Object.keys(characters).sort());
-    cast.forEach((person) => {
-      expect(characters[person.id as keyof typeof characters].name, person.id).toBe(person.name);
-    });
-  });
-
-  it('casts only registered characters', () => {
-    cast.forEach((person) => {
-      expect(characters[person.id as keyof typeof characters], person.id).toBeTruthy();
-    });
+  it('derives cast entries from the character registry in registry order', () => {
+    expect(cast).toEqual(Object.entries(characters).map(([id, person]) => ({ id, ...person })));
   });
 
   it('states the real total in the hero eyebrow and description', () => {

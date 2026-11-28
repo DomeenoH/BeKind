@@ -17,15 +17,15 @@ src/
 │   ├── SiteFooter.astro    # 页脚（full / minimal 两版）
 │   ├── LawCard.astro       # 首页卡片，同时生成搜索索引
 │   ├── CategorySection.astro
-│   ├── LawGlyph.astro      # slug → lucide 图标的唯一映射处
+│   ├── LawGlyph.astro      # 图标名 → lucide Astro 组件 registry
 │   ├── ChatScene.astro     # 坏示范 / 好示范场景
 │   ├── LawVisual.astro     # 示意图分发（VisualId → components/visuals/*）
 │   ├── visuals/            # 每条一张手绘图，见下方「示意图」
 │   ├── CharacterAvatar.astro
 │   └── ShareActions.astro  # 复制链接 + 生成分享卡
 ├── data/
-│   ├── laws.ts             # 66 条基础法则的唯一内容源
-│   ├── laws-extra.ts       # 2026-11 增补的 5 条（order 67–71）
+│   ├── laws.ts             # 66 条早期法则；与 laws-extra / laws-expand 汇总
+│   ├── laws-extra.ts       # 2026-11 第一批增补（order 67–71）
 │   ├── laws-expand.ts      # 2026-11 第二批 10 条（order 72–81）
 │   ├── related.ts          # slug → 相关条目（详情页底部渲染）
 │   ├── references.ts       # slug → 一手来源（与页脚「延伸阅读」分开）
@@ -34,8 +34,8 @@ src/
 │   ├── law-situations.ts   # slug → 场合（群聊 / 私聊 / 邮件 / 公开平台）
 │   ├── law-types.ts        # 类型与四个主题的定义
 │   ├── law-icons.ts        # slug → 图标名（纯数据，可测）
-│   ├── site.ts             # 站点级文案：主张、简介、角色、三步用法
-│   └── characters.ts       # 角色姓名、QQ 号与实时头像地址
+│   ├── site.ts             # 站点级文案：主张、简介、三步用法
+│   └── characters.ts       # 角色资料、首页介绍与 QQ 头像地址；cast 从这里派生
 ├── layouts/BaseLayout.astro
 ├── lib/                    # 聊天行归一化、检索、Markdown 导出、分享卡
 ├── pages/                  # 首页、详情动态路由、404、sitemap.xml、skill.md、laws.md
@@ -48,14 +48,15 @@ src/
 npm install
 npm run dev      # http://localhost:4321
 npm test         # 数据与内容守卫
-npm run build    # 产物在 dist/
+npm run check    # Astro / TypeScript 类型检查
+npm run validate # 类型检查、测试、架构守卫和构建
 ```
 
 ## 改动内容时的规则
 
-- **法则正文只改 `src/data/laws.ts`**（2026-11 之后的增补放 `laws-extra.ts`），别在组件里拼文案。
+- **法则正文由 `src/data/laws.ts`、`laws-extra.ts`、`laws-expand.ts` 汇总**，别在组件里拼文案。当前所有权见 `.workbuddy/architecture/ARCHITECTURE.md`。
 - 每条法则需要 `title`、`englishTitle`、`summary`、`category`，以及 `bad` / `good` 两段场景（`layout: "statement"` 的例外，用 `specialHtml`）。
-- 新增法则后要同步补九处：`order` 连续、`data/law-icons.ts` 里的图标名、`components/LawGlyph.astro` 里对应的 lucide 图标、`data/related.ts` 的相关条目、`data/law-aliases.ts` 的别名、`data/law-caveats.ts` 的代价与例外、`data/law-situations.ts` 的场合（这条允许先留空，但别因为偷懒留空）、`laws.test.ts` 的条目数、`law-copy-style.test.ts` 的 `STRICT_SLUGS`。漏了会让测试直接挂，不会静默上线。
+- 新增法则后需补齐：连续 `order`、`data/law-icons.ts` 图标名、`data/related.ts` 相关条目、`data/law-aliases.ts` 别名、`data/law-caveats.ts` 代价与例外、`data/law-situations.ts` 场合（这条允许留空，但不要因偷懒留空）。图标组件映射由 `npm run check` 编译期验证；`npm run validate` 会跑类型检查、测试、模块边界守卫与构建。
 - 标题控制在 9 个字以内。分享卡的标题是单行、不换行，452px 上限在 40px 字号下只放得下 11 个字，再长会被 `poster-layout.test.ts` 拦下来。
 - 首页卡片显示的是**分类内序号**，详情页显示的是全站序号（`06 / 81`）；两者不要混。
 - 四个分类按「读者要做什么」切，不按「条目是什么」切：`clarity` 管怎么把信息说清，`relation` 管怎么不把关系弄僵，`thinking` 管推理站不站得住，`systems` 管群体怎么放大坏习惯。加新条目时先问「读者在什么处境下会需要它」，再决定挂哪一组。
@@ -181,7 +182,7 @@ curl -s https://bk.0x0.cat/skill.md > ~/.workbuddy/skills/bekind/SKILL.md
 curl -s https://bk.0x0.cat/laws.md  > ~/.workbuddy/skills/bekind/laws.md
 ```
 
-本地改完想验证：`npm run build` 后看 `dist/skill.md`、`dist/laws.md`。
+本地改完完整验证：`npm run validate`；生成物在 `dist/skill.md`、`dist/laws.md`。
 
 ## SEO
 

@@ -4,10 +4,10 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import CategorySection from '../components/CategorySection.astro';
 import CharacterAvatar from '../components/CharacterAvatar.astro';
 import { orderedLaws } from '../data/laws';
+import { cast } from '../data/characters';
 import { categories, situations } from '../data/law-types';
 import { buildSearchDocs } from '../lib/law-search';
-import type { CharacterId } from '../data/characters';
-import { cast, howToUse, site } from '../data/site';
+import { howToUse, site } from '../data/site';
 
 const grouped = categories.map((category) => ({
   category,
@@ -119,7 +119,7 @@ const jsonLd = [
         <ul class="cast-list">
           {cast.map((person) => (
             <li class="cast-item">
-              <CharacterAvatar character={person.id as CharacterId} size={32} />
+              <CharacterAvatar character={person.id} size={32} />
               <div class="cast-copy">
                 <p class="cast-name">{person.name}</p>
                 {'href' in person ? (
@@ -151,31 +151,48 @@ const jsonLd = [
   <script is:inline type="application/json" id="law-search-index" set:html={searchIndexJson} />
 
   <script>
-    import { orderQuery, searchLawsRelaxed } from '../lib/law-search';
+    import { orderQuery, searchLawsRelaxed, type SearchDoc, type SearchResult } from '../lib/law-search';
+    import type { SituationId } from '../data/law-types';
 
     const indexEl = document.getElementById('law-search-index');
-    const docs = JSON.parse(indexEl?.textContent || '[]');
+    if (!(indexEl instanceof HTMLScriptElement)) throw new Error('Missing law search index');
+    const docs: SearchDoc[] = JSON.parse(indexEl.textContent || '[]');
 
-    const input = document.querySelector('[data-law-search]');
-    const box = document.querySelector('[data-search-box]');
-    const cards = [...document.querySelectorAll('[data-law-card]')];
-    const sections = [...document.querySelectorAll('[data-law-section]')];
-    const countEl = document.querySelector('[data-result-count]');
-    const liveEl = document.querySelector('[data-result-live]');
-    const resetEl = document.querySelector('[data-search-reset]');
-    const clearEl = document.querySelector('[data-search-clear]');
-    const emptyEl = document.querySelector('[data-empty-results]');
-    const statusEl = document.querySelector('.search-status');
-    const chips = [...document.querySelectorAll('[data-situation]')];
+    const inputNode = document.querySelector<HTMLInputElement>('[data-law-search]');
+    const boxNode = document.querySelector<HTMLElement>('[data-search-box]');
+    const cards = [...document.querySelectorAll<HTMLElement>('[data-law-card]')];
+    const sections = [...document.querySelectorAll<HTMLElement>('[data-law-section]')];
+    const countNode = document.querySelector<HTMLElement>('[data-result-count]');
+    const liveEl = document.querySelector<HTMLElement>('[data-result-live]');
+    const resetNode = document.querySelector<HTMLButtonElement>('[data-search-reset]');
+    const clearNode = document.querySelector<HTMLButtonElement>('[data-search-clear]');
+    const emptyNode = document.querySelector<HTMLElement>('[data-empty-results]');
+    const statusEl = document.querySelector<HTMLElement>('.search-status');
+    const chips = [...document.querySelectorAll<HTMLButtonElement>('[data-situation]')];
     const lawsEl = document.getElementById('laws');
 
+    if (!inputNode || !boxNode || !countNode || !resetNode || !clearNode || !emptyNode) {
+      throw new Error('Missing required law search controls');
+    }
+
+    const input = inputNode;
+    const box = boxNode;
+    const countEl = countNode;
+    const resetEl = resetNode;
+    const clearEl = clearNode;
+    const emptyEl = emptyNode;
+
     // 最近一次结果，Enter 用它跳转
-    let latest = [];
+    let latest: SearchResult[] = [];
 
     // 场合是「往里收」的单选：点一个看这个场合，再点一次还原。
-    let activeSituation = null;
+    let activeSituation: SituationId | null = null;
 
-    function writeUrl(query) {
+    function isSituationId(value: string | undefined): value is SituationId {
+      return value !== undefined && chips.some((chip) => chip.dataset.situation === value);
+    }
+
+    function writeUrl(query: string) {
       const url = new URL(location.href);
       if (query) url.searchParams.set('q', query);
       else url.searchParams.delete('q');
@@ -186,7 +203,7 @@ const jsonLd = [
       history.replaceState(null, '', url);
     }
 
-    function applyFilters(options = {}) {
+    function applyFilters(options: { silent?: boolean } = {}) {
       const raw = input.value;
       const query = raw.trim();
       const filtering = Boolean(query || activeSituation);
@@ -195,7 +212,7 @@ const jsonLd = [
       const rank = new Map(latest.map((item, index) => [item.doc.slug, index]));
 
       cards.forEach((card) => {
-        const position = rank.get(card.dataset.slug);
+        const position = rank.get(card.dataset.slug ?? '');
         const matchQuery = !query || position !== undefined;
         const matchSituation =
           !activeSituation || (card.dataset.situations || '').split(' ').includes(activeSituation);
@@ -207,7 +224,7 @@ const jsonLd = [
 
       let visible = 0;
       sections.forEach((section) => {
-        const own = [...section.querySelectorAll('[data-law-card]')];
+        const own = [...section.querySelectorAll<HTMLElement>('[data-law-card]')];
         const shown = own.filter((card) => !card.hidden).length;
         visible += shown;
         section.hidden = filtering ? shown === 0 : false;
@@ -273,6 +290,7 @@ const jsonLd = [
     chips.forEach((chip) => {
       chip.addEventListener('click', () => {
         const id = chip.dataset.situation;
+        if (!isSituationId(id)) return;
         activeSituation = activeSituation === id ? null : id;
         applyFilters();
         // 筛选起作用的地方在下面，人在顶部时看不到任何变化，滚过去
@@ -300,7 +318,7 @@ const jsonLd = [
     const initialQuery = params.get('q') || '';
     const initialSituation = params.get('s') || '';
     if (initialQuery) input.value = initialQuery;
-    if (chips.some((chip) => chip.dataset.situation === initialSituation)) {
+    if (isSituationId(initialSituation)) {
       activeSituation = initialSituation;
     }
     applyFilters({ silent: !initialQuery && !activeSituation });

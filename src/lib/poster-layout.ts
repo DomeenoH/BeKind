@@ -426,7 +426,7 @@ export interface PlanInput {
 
 const clamp = (value: number, min: number, max: number) => Math.min(Math.max(value, min), max);
 
-/** 标题只做两档：46/40（3:4）、40/34（1:1）。66 条标题全部单行，不为 2 行写布局。 */
+/** 标题只做两档：46/40（3:4）、40/34（1:1）。所有现有标题保持单行，不为 2 行写布局。 */
 function titleLayout(title: string, format: PosterFormat, measure: MeasureFn, inkTop: number) {
   const base = format === 'portrait' ? 46 : 40;
   const small = format === 'portrait' ? 40 : 34;
@@ -542,7 +542,7 @@ function measureBlocks(
     return { tier, index, ...result, truncated: false };
   }
 
-  // 全部档位都放不下（当前 66 条不会走到这里）：最小档 + 整句丢弃。
+  // 全部档位都放不下时：用最小字号 + 整句丢弃。
   const tier = tiers[tiers.length - 1];
   const badLines = bad
     ? wrapWithEllipsis(

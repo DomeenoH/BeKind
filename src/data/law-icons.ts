@@ -3,7 +3,7 @@
  * 这里只存名字，具体组件在 `components/LawGlyph.astro` 里映射，
  * 这样数据层测试不需要解析 .astro 文件。
  */
-export const lawIconNames: Record<string, string> = {
+export const lawIconNames = {
   'no-hello': 'Hand',
   'xy-problem': 'Route',
   'dont-ask-to-ask': 'MessageCircleQuestion',
@@ -85,10 +85,14 @@ export const lawIconNames: Record<string, string> = {
   'let-them-finish-the-good-news': 'PartyPopper',
   'first-principles': 'Blocks',
   'happy-yield': 'Heart',
-};
+} as const;
 
-export function getLawIconName(slug: string): string {
-  const name = lawIconNames[slug];
+export type LawIconName = (typeof lawIconNames)[keyof typeof lawIconNames];
+
+export function getLawIconName(slug: string): LawIconName {
+  const name = Object.hasOwn(lawIconNames, slug)
+    ? lawIconNames[slug as keyof typeof lawIconNames]
+    : undefined;
   if (!name) {
     throw new Error(`Missing icon mapping for law slug: ${slug}`);
   }
