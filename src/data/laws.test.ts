@@ -108,7 +108,8 @@ describe('BeKind content registry', () => {
 
     allLines.forEach((line) => {
       if (line.html === undefined) return;
-      expect(line.html).not.toBe(line.text);
+      expect(line.html, line.text).not.toBe('');
+      expect(line.html, line.text).not.toBe(line.text);
     });
   });
 
