@@ -36,6 +36,11 @@
 - 未通过 `npm run validate -- --outDir ...` 传递参数（npm 把参数粘到下一个子命令 `build` 的 flag 名）；最终按完整脚本步骤逐条执行，build 明确使用 `--outDir` 完整通过。
 - 产物快照核对：`dist/` 存在 81 个详情路由目录，`skill.md`、`laws.md`、`sitemap.xml` 均生成；不清理也不提交该产物目录。
 
+## 第四轮只读量化
+
+- 三份法则正文有 625 条 `ChatLine` 同时含 `text/html`；619 条完全相同，6 条有差异（3 条 HTML 渲染图片/强调标签，2 条 HTML 空值用于 rawHtml 图像/旁白，1 条用 `&nbsp;` 控制间距）。`text` 供搜索/Markdown/文风测试，`html` 供 ChatScene 与海报视觉文本。
+- 不删除其中任一字段，也不将 HTML 批量 strip 成 text；变更会破坏搜索/导出语义或消息中的图片/舞台说明。长期以结构化消息节点替代双手写字段属于内容模型决策，已列 BACKLOG。
+
 ## 第二批待决策
 
 1. `ChatLine.text/html` 是否归一：需量化 HTML 标签差异，保留纯检索/导出契约。
