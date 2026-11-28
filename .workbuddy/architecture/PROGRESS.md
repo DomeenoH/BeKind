@@ -58,6 +58,7 @@
 - [x] 保留原导出 `Category`/`Situation` interfaces 和可变数组形状；arrays 从定义表复制产生。
 - [x] 保持数组顺序、ID、标签、eyebrow、标题与描述原样；新增两个 registry 内 ID 唯一性守卫。
 - [x] 提交 `ad3bb1c`；旧导出接口/数组形状保持兼容。验证：Vitest 107 tests、Astro check 0 errors/0 warnings/4 hints、架构守卫通过；静态 HTML/MD/XML 输出对比为 0 差异。
+- [x] 分享卡竞态修复提交 `e74e9ce`：切换到未缓存比例时进入 loading，防止保存/分享对旧 ready 状态静默 no-op；缓存命中、旧 token 和错误重试保持原行为。验证：107 tests、check 0 errors、arch guard pass、83 页构建成功。
 
 ## 后续待决策
 
