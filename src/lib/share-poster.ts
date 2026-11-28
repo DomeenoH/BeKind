@@ -85,15 +85,20 @@ export function decodeEntities(text: string): string {
   });
 }
 
-/** 只做一次实体解码 + 压空白；显式换行要留着，它是文案结构的一部分。 */
-export function normalizeText(raw: string): string {
-  const lines = decodeEntities(raw)
+/** 显式换行是文案结构，纯文本不应当成 HTML 实体再解码。 */
+function normalizeWhitespace(raw: string): string {
+  const lines = raw
     .replace(/\r\n?/g, '\n')
     .split('\n')
     .map((line) => line.replace(/[ \t\f\v\u00a0\u3000]+/g, ' ').trim());
   while (lines.length && !lines[0]) lines.shift();
   while (lines.length && !lines[lines.length - 1]) lines.pop();
   return lines.join('\n');
+}
+
+/** 显式 HTML 消费方保留既有实体解码行为。 */
+export function normalizeText(raw: string): string {
+  return normalizeWhitespace(decodeEntities(raw));
 }
 
 const stripTags = (html: string): string =>
@@ -106,7 +111,9 @@ const stripTags = (html: string): string =>
     ),
   );
 
-const renderedLine = (line: ChatLine) => stripTags(line.html ?? '');
+const renderedLine = (line: ChatLine) => line.html === undefined
+  ? normalizeWhitespace(line.text)
+  : stripTags(line.html);
 
 const isNarration = (line: ChatLine) => {
   const text = line.text.trim();
@@ -114,7 +121,7 @@ const isNarration = (line: ChatLine) => {
   if (line.rawHtml) return true;
   if (/^（.*(?:后|直到|过去|保持|没有人|线下偶遇)/.test(text)) return true;
   // 整句括号是舞台说明（「（没回）」），但 html 里有 [图片]/[语音] 占位时那是真实消息。
-  if (/^（[\s\S]*）$/.test(text) && (!rendered || rendered === normalizeText(text))) return true;
+  if (/^（[\s\S]*）$/.test(text) && (!rendered || rendered === normalizeWhitespace(text))) return true;
   return false;
 };
 

@@ -33,8 +33,10 @@ export interface ChatLine {
   character?: CharacterId;
   avatarUrl?: string;
   name?: string;
+  /** 纯文本语义，供检索、导出和文风规则使用。 */
   text: string;
-  html: string;
+  /** 仅当展示 HTML 与纯文本不同时填写。 */
+  html?: string;
   rawHtml?: string;
   time?: string;
   tone?: ChatLineTone;

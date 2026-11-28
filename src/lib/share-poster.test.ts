@@ -16,6 +16,14 @@ describe('share poster content', () => {
     expect(bad?.text).not.toContain('其他 48 个人');
   });
 
+  it('treats angle brackets in canonical plain text as literal text', () => {
+    const law = orderedLaws.find((entry) => entry.slug === 'no-hello');
+    if (!law || !law.bad) throw new Error('Missing no-hello fixture');
+    const plain = { ...law, bad: { ...law.bad, lines: [{ text: '输入 <tag> & 保持原样', character: 'cider' as const }] } };
+
+    expect(getSharePosterContent(plain, orderedLaws.length).examples[0]?.text).toContain('<tag> &');
+  });
+
   it('keeps the whole sentence and its explicit line breaks', () => {
     const law = orderedLaws.find((entry) => entry.slug === 'make-it-easy-to-reply');
     if (!law) throw new Error('Missing make-it-easy-to-reply fixture');
@@ -33,6 +41,36 @@ describe('share poster content', () => {
     );
     expect(text.split('\n')).toHaveLength(3);
     expect(text.endsWith('…')).toBe(false);
+  });
+
+  it('keeps angle-bracket tag-like plain text in poster previews', () => {
+    const law = orderedLaws.find((entry) => entry.slug === 'no-hello');
+    if (!law) throw new Error('Missing no-hello fixture');
+    const content = getSharePosterContent({
+      ...law,
+      bad: {
+        ...law.bad!,
+        lines: [{ character: 'cider', name: '西打', text: '输入 <tag> 原样显示' }],
+      },
+      good: law.good,
+    }, orderedLaws.length);
+
+    expect(content.examples.find((entry) => entry.tone === 'bad')?.text).toBe('输入 <tag> 原样显示');
+  });
+
+  it('keeps entities in canonical plain text literal on poster previews', () => {
+    const law = orderedLaws.find((entry) => entry.slug === 'no-hello');
+    if (!law) throw new Error('Missing no-hello fixture');
+    const content = getSharePosterContent({
+      ...law,
+      bad: {
+        ...law.bad!,
+        lines: [{ character: 'cider', name: '西打', text: 'Fish &amp; Chips' }],
+      },
+      good: law.good,
+    }, orderedLaws.length);
+
+    expect(content.examples.find((entry) => entry.tone === 'bad')?.text).toContain('Fish &amp; Chips');
   });
 
   it('never truncates a comparison example', () => {

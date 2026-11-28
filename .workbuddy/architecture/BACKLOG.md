@@ -24,7 +24,7 @@
 
 ## 待决策（暂不合并/迁移）
 
-- [x] 量化 `ChatLine.text/html`：625 行中 619 行完全相同；6 行分歧，其中 3 行 HTML 有图片/富文本、2 行 html 留空、1 行仅实体空格差异。当前搜索/导出主要读 text，ChatScene/海报读 html；暂不删除任一字段，因为差异内容代表不同语义。
+- [x] 收敛 `ChatLine.text/html`：纯文本 `text` 为唯一必填内容；仅当 HTML 展示确有差异时保存可选 `html` override。统计原 625 行：619 行相同已删除重复字段，6 行差异保留；其中 3 行 HTML 有图片/富文本，2 行 HTML 留空由 `rawHtml` 承载，1 行实体空格差异。ChatScene fallback 转义 plain text 后再注入；海报 fallback 按纯文本压空白，不将实体二次解码。
 - [ ] `ChatLine.text/html` 长期治理：考虑将少数角色说明/图片占位作为显式结构化类型，自动派生纯文本与 HTML；需要内容模型决策，不能简单由 HTML 去标签派生。
 - [ ] 多个 slug 元数据表（aliases / situations / caveats / related / references）是否内嵌 Law：各自语义和可选性不同，贸然合并会让核心法则 schema 胀大且编辑冲突更频繁；当前应以强 coverage test 先降低遗漏。
 - [ ] 三份法则文件按历史批次拆分：是否合回一份、按分类分文件、或按 route/domain 拆分，须先测内容审校/改写常见编辑的冲突和 Agent ownership。单文件虽大，拆分可减少 Git 冲突；不能仅因文件长度合并。

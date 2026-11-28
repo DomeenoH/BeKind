@@ -24,29 +24,25 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "2:15 下午",
-          "text": "在？",
-          "html": "在？"
+          "text": "在？"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "2:19 下午",
-          "text": "…？",
-          "html": "…？"
+          "text": "…？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "2:20 下午",
-          "text": "那个事在什么时候来的？",
-          "html": "那个事在什么时候来的？"
+          "text": "那个事在什么时候来的？"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "2:20 下午",
-          "text": "哦，在 3 点 30 分。",
-          "html": "哦，在 3 点 30 分。"
+          "text": "哦，在 3 点 30 分。"
         }
       ],
       "explanationHtml": "<div>\n<p>西打两点一刻发的消息，两点二十才问到正题。多米诺回了个「…？」，又干等了一分钟，才知道对方要问什么。</p>\n<p>先问在吗，多半是出于礼貌。当面说话或者打电话，上来就提要求确实有点冲。可聊天要打字，你打一句要好几秒，对方回一句也要好几秒。本来一句话能问完的事，现在多走两个来回，对方还得先放下手头的事陪你热身。</p>\n<p>同类的开场还有不少。</p>\n<ul>\n<li>「你好，在吗？」</li>\n<li>「在，有事直接问。」</li>\n<li>「你有时间吗？」</li>\n<li>「有。」</li>\n<li>「忙吗？」</li>\n</ul>\n<p><strong>有事就直接问。</strong></p>\n</div>"
@@ -58,29 +54,25 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "2:15 下午",
-          "text": "您好，我想问一下那件事在什么时候来的？",
-          "html": "您好，我想问一下那件事在什么时候来的？"
+          "text": "您好，我想问一下那件事在什么时候来的？"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "2:15 下午",
-          "text": "三点半。",
-          "html": "三点半。"
+          "text": "三点半。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "2:15 下午",
-          "text": "好，谢啦。",
-          "html": "好，谢啦。"
+          "text": "好，谢啦。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "2:16 下午",
-          "text": "不客气。",
-          "html": "不客气。"
+          "text": "不客气。"
         }
       ],
       "explanationHtml": "<div>\n<p>觉得上来就问太冲，可以加一句寒暄，寒暄和问题放在同一条里发。</p>\n<ul>\n<li>「早，最近忙不忙？想问下那个事什么时候截止。」</li>\n<li>「还行，周五截止。」</li>\n<li>「好，那周五前我把材料发你。」</li>\n</ul>\n<p>这样就算对方暂时不在，你又先下线了，他回来看到的也是一个能直接回答的问题，不用对着一句「在吗？」猜你想干什么。</p>\n</div>"
@@ -107,29 +99,25 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "10:00",
-          "text": "怎么把照片里的字弄成能复制的文字？",
-          "html": "怎么把照片里的字弄成能复制的文字？"
+          "text": "怎么把照片里的字弄成能复制的文字？"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "10:01",
-          "text": "得用识图软件。你为啥要拍照？",
-          "html": "得用识图软件。你为啥要拍照？"
+          "text": "得用识图软件。你为啥要拍照？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "10:05",
-          "text": "房东把合同拍成照片发我，我想摘一段出来。",
-          "html": "房东把合同拍成照片发我，我想摘一段出来。"
+          "text": "房东把合同拍成照片发我，我想摘一段出来。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "10:06",
-          "text": "他没发 PDF 吗？PDF 里一般能直接选中复制。",
-          "html": "他没发 PDF 吗？PDF 里一般能直接选中复制。"
+          "text": "他没发 PDF 吗？PDF 里一般能直接选中复制。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">盯着自己的办法，忘了要干什么</h3>\n<p>你可能有过这种经历。为了一件事折腾一整天，研究出一套很绕的办法，最后发现换个思路，甚至什么都不用做就行。</p>\n<p>这就是 XY 问题。</p>\n<ul>\n<li><strong>X</strong> 是你真正想做的事，比如把合同里的一段字弄出来。</li>\n<li><strong>Y</strong> 是你自己想出来的办法，不一定靠谱，比如拍照识别。</li>\n</ul>\n<p>你问别人「哪款识图软件好用」，大家就认真给你推荐软件，没人想起来告诉你<strong>直接复制粘贴就行</strong>。</p>\n<p>人一旦想出了 Y，就容易一路往下钻，忘了回头看看 X 有没有更省事的走法。</p>\n</div>"
@@ -141,22 +129,19 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "10:00",
-          "text": "房东发了合同照片，我想摘一段话出来（X），本来打算拍照识别（Y），太麻烦，有没有快点儿的办法？",
-          "html": "房东发了合同照片，我想摘一段话出来（X），本来打算拍照识别（Y），太麻烦，有没有快点儿的办法？"
+          "text": "房东发了合同照片，我想摘一段话出来（X），本来打算拍照识别（Y），太麻烦，有没有快点儿的办法？"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "10:01",
-          "text": "让他发 PDF，或者你手机相册里长按文字就能选。",
-          "html": "让他发 PDF，或者你手机相册里长按文字就能选。"
+          "text": "让他发 PDF，或者你手机相册里长按文字就能选。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "10:02",
-          "text": "试了，真能选。我傻了，谢谢！",
-          "html": "试了，真能选。我傻了，谢谢！"
+          "text": "试了，真能选。我傻了，谢谢！"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">怎么绕出来</h3>\n<p>提问的时候，把你最终想做成的事也带上。</p>\n<p>问 Y 没问题，那是你想过的结果。只是记得在后面补一句。</p>\n<blockquote style=\"border-left: 4px solid var(--primary); padding-left: 1rem; color: var(--foreground);\">\n「我之所以想做 <strong>Y</strong>，是因为我想解决 <strong>X</strong>。如果 X 有更好的办法，麻烦告诉我。」\n</blockquote>\n<p>X 摆出来了，别人才有机会告诉你，旁边就有条近路。</p>\n</div>"
@@ -183,29 +168,25 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "14:02",
-          "text": "有人懂热水器吗？",
-          "html": "有人懂热水器吗？"
+          "text": "有人懂热水器吗？"
         },
         {
           "name": "（十分钟过去了）",
           "time": "14:12",
           "text": "……",
-          "html": "……",
           "tone": "aside"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "14:12",
-          "text": "在吗？家里热水器不打火了。",
-          "html": "在吗？家里热水器不打火了。"
+          "text": "在吗？家里热水器不打火了。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "14:13",
-          "text": "……你第一句就说这句，我早就回了。",
-          "html": "……你第一句就说这句，我早就回了。"
+          "text": "……你第一句就说这句，我早就回了。"
         }
       ],
       "explanationHtml": "<div>\n<p>「有人懂热水器吗」等于先让别人举手。懂的人得先站出来，你才肯说是什么问题。可大多数人不会举手，他们不知道自己懂不懂你那个问题。</p>\n<p>十分钟过去，你还在等一个「懂」的人冒头。</p>\n</div>"
@@ -217,22 +198,19 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "14:02",
-          "text": "家里热水器不打火，电池换了、水也开着，就是没火。有人遇到过吗？",
-          "html": "家里热水器不打火，电池换了、水也开着，就是没火。有人遇到过吗？"
+          "text": "家里热水器不打火，电池换了、水也开着，就是没火。有人遇到过吗？"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "14:04",
-          "text": "先看燃气阀是不是关着，很多是那个没开。",
-          "html": "先看燃气阀是不是关着，很多是那个没开。"
+          "text": "先看燃气阀是不是关着，很多是那个没开。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "14:07",
-          "text": "开了，好了。",
-          "html": "开了，好了。"
+          "text": "开了，好了。"
         }
       ],
       "explanationHtml": "<div>\n<p>问题完整摆出来，懂的人扫一眼就知道自己能不能接。</p>\n<p>先问「有人懂吗」，对方得先想清楚自己算不算懂。这比回答一个具体问题难多了，所以大家都不吭声。</p>\n</div>"
@@ -259,36 +237,31 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "16:00",
-          "text": "洗衣机坏了。",
-          "html": "洗衣机坏了。"
+          "text": "洗衣机坏了。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "16:05",
-          "text": "怎么坏了？",
-          "html": "怎么坏了？"
+          "text": "怎么坏了？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "16:06",
-          "text": "就不转了。",
-          "html": "就不转了。"
+          "text": "就不转了。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "16:07",
-          "text": "有亮灯吗？屏幕上有提示吗？",
-          "html": "有亮灯吗？屏幕上有提示吗？"
+          "text": "有亮灯吗？屏幕上有提示吗？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "16:10",
-          "text": "没注意，反正就是没反应。",
-          "html": "没注意，反正就是没反应。"
+          "text": "没注意，反正就是没反应。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">医生治不了「我病了」</h3>\n<p>你跟医生说「我病了」，就这一句，医生也没法治。他得知道哪里疼、什么时候开始的、吃过什么。</p>\n<p>机器和人也一样，修的人看不见你那边发生了什么。</p>\n</div>"
@@ -300,20 +273,17 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "16:00",
-          "text": "洗衣机不脱水。按启动后听到两声滴滴，屏幕显示 E3。里面的衣服没放偏。",
-          "html": "洗衣机不脱水。按启动后听到两声滴滴，屏幕显示 E3。里面的衣服没放偏。"
+          "text": "洗衣机不脱水。按启动后听到两声滴滴，屏幕显示 E3。里面的衣服没放偏。"
         },
         {
           "text": "[图片: 洗衣机显示 E3.jpg]",
-          "html": "",
           "rawHtml": "<!-- Spacer to align with text -->\n                        <div style=\"width: 42px; height: 42px; flex-shrink: 0;\"></div>\n                        <div class=\"chat-image-placeholder\">\n                            [图片: 洗衣机显示 E3.jpg]\n                        </div>"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "16:01",
-          "text": "哦，这是门没关严，把门往里按一下再启动。",
-          "html": "哦，这是门没关严，把门往里按一下再启动。"
+          "text": "哦，这是门没关严，把门往里按一下再启动。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0; margin-bottom: 1.5rem;\">报故障时带上这几样</h3>\n<ul style=\"list-style: none; padding-left: 0; margin: 0;\">\n<li class=\"li-good\" style=\"margin-bottom: 16px;\"><strong>你做了什么</strong><br><span style=\"color: var(--muted-foreground); font-size: 0.875rem;\">按了哪个键，点了哪一步</span></li>\n<li class=\"li-good\" style=\"margin-bottom: 16px;\"><strong>结果怎样</strong><br><span style=\"color: var(--muted-foreground); font-size: 0.875rem;\">亮了什么灯，屏幕上写了什么</span></li>\n<li class=\"li-good\" style=\"margin-bottom: 16px;\"><strong>本来应该怎样</strong><br><span style=\"color: var(--muted-foreground); font-size: 0.875rem;\">你以为会发生什么</span></li>\n<li class=\"li-good\" style=\"margin-bottom: 0;\"><strong>用的什么</strong><br><span style=\"color: var(--muted-foreground); font-size: 0.875rem;\">型号、用了多久、屏幕上那行原文</span></li>\n</ul>\n</div>"
@@ -356,15 +326,13 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "10:00",
-          "text": "我的手机掉电特别快！谁能帮帮我？急急急！",
-          "html": "我的手机掉电特别快！谁能帮帮我？急急急！"
+          "text": "我的手机掉电特别快！谁能帮帮我？急急急！"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "10:05",
-          "text": "（看了一眼，没回）",
-          "html": "（看了一眼，没回）"
+          "text": "（看了一眼，没回）"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">问之前</h3>\n<p>找人帮忙之前，自己先走几步。</p>\n<ul style=\"list-style: none; padding-left: 10px;\">\n<li>搜过没有？</li>\n<li>说明书翻过了吗？</li>\n<li>重启过、换过充电线吗？</li>\n</ul>\n</div>"
@@ -376,15 +344,13 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "10:00",
-          "text": "我的手机（用了两年，电池健康 78%）最近掉电很快，早上满电到中午就剩 20%，重启和关后台都试过。是电池该换了吗？",
-          "html": "我的手机（用了两年，电池健康 78%）最近掉电很快，早上满电到中午就剩 20%，重启和关后台都试过。是电池该换了吗？"
+          "text": "我的手机（用了两年，电池健康 78%）最近掉电很快，早上满电到中午就剩 20%，重启和关后台都试过。是电池该换了吗？"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "10:05",
-          "text": "78% 确实该换了。先换个电池，别急着换手机。",
-          "html": "78% 确实该换了。先换个电池，别急着换手机。"
+          "text": "78% 确实该换了。先换个电池，别急着换手机。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">好问题里带着这些</h3>\n<ul style=\"list-style: none; padding-left: 10px;\">\n<li>用的什么，型号、用了多久。</li>\n<li>出了什么事，做了哪一步，看到什么。</li>\n<li>试过什么，每样试完是什么反应。</li>\n</ul>\n</div>"
@@ -411,42 +377,36 @@ const laws: Law[] = [
           "character": "domino",
           "name": "多米诺",
           "time": "10:00",
-          "text": "@所有人 明天上午 9 点到下午 3 点停水，提前接好水。",
-          "html": "@所有人 明天上午 9 点到下午 3 点停水，提前接好水。"
+          "text": "@所有人 明天上午 9 点到下午 3 点停水，提前接好水。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "10:01",
-          "text": "收到",
-          "html": "收到"
+          "text": "收到"
         },
         {
           "name": "邻居A",
           "time": "10:01",
           "text": "收到",
-          "html": "收到",
           "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Felix"
         },
         {
           "name": "邻居B",
           "time": "10:02",
           "text": "OK",
-          "html": "OK",
           "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Aneka"
         },
         {
           "name": "（...以及其他 98 个人的收到）",
           "time": "...",
-          "text": "...",
-          "html": "..."
+          "text": "..."
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "10:05",
-          "text": "（被顶上去的更正）改到下午 1 点开始，别提前接。",
-          "html": "（被顶上去的更正）改到下午 1 点开始，别提前接。"
+          "text": "（被顶上去的更正）改到下午 1 点开始，别提前接。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">一条更正被顶没了</h3>\n<p>小区的群，物业发了条通知，接着一百来个人回「收到」「好的」「Thanks」。</p>\n<p>后面那条<strong>更正</strong>，停水时间改了，早被顶到屏幕上头去了。之后才点开群的几百人根本翻不到，第二天照旧按老时间接水。</p>\n<p>面对面吃饭，寒暄客套是该有的。群聊、论坛、评论区里消息挤得很，你每发一行，都占着几百个人的<strong style=\"color: var(--bad);\">屏幕</strong>。</p>\n</div>"
@@ -458,8 +418,7 @@ const laws: Law[] = [
           "character": "domino",
           "name": "多米诺",
           "time": "10:00",
-          "text": "@所有人 明天上午 9 点到下午 3 点停水，提前接好水。",
-          "html": "@所有人 明天上午 9 点到下午 3 点停水，提前接好水。"
+          "text": "@所有人 明天上午 9 点到下午 3 点停水，提前接好水。"
         },
         {
           "name": "",
@@ -468,15 +427,13 @@ const laws: Law[] = [
         },
         {
           "text": "（群里保持了安静，直到...）",
-          "html": "",
           "rawHtml": "<span class=\"slackname\">（群里保持了安静，直到...）</span>\n                        <br>"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "10:05",
-          "text": "紧急更正，停水改到下午 1 点开始。",
-          "html": "紧急更正，停水改到下午 1 点开始。"
+          "text": "紧急更正，停水改到下午 1 点开始。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">不出声也算回了</h3>\n<p>好用的群一般有个默契。</p>\n<ul>\n<li><strong>点赞或者表情</strong>，就是「收到」「谢谢」。</li>\n<li><strong>引用回复</strong>，用来接着讨论具体哪一句。</li>\n</ul>\n<p>没人说话，说明这件事办完了。群里安安静静，下一条要紧的变更发出来，所有人都看得见。</p>\n</div>"
@@ -503,19 +460,16 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "10:30 上午",
-          "text": "请问大家，北京有什么好吃的烤鸭店推荐吗？",
-          "html": "请问大家，北京有什么好吃的烤鸭店推荐吗？"
+          "text": "请问大家，北京有什么好吃的烤鸭店推荐吗？"
         },
         {
           "name": "",
           "text": "（一个小时过去了）",
-          "html": "（一个小时过去了）",
           "tone": "meta"
         },
         {
           "name": "",
           "text": "（没人回）",
-          "html": "（没人回）",
           "tone": "meta"
         }
       ],
@@ -528,29 +482,25 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "10:30 上午",
-          "text": "全聚德是北京最好吃的烤鸭，不接受反驳。",
-          "html": "全聚德是北京最好吃的烤鸭，不接受反驳。"
+          "text": "全聚德是北京最好吃的烤鸭，不接受反驳。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "10:31 上午",
-          "text": "笑死，全聚德就是给游客吃的！真正懂行的去大董或者四季民福。",
-          "html": "笑死，全聚德就是给游客吃的！真正懂行的去大董或者四季民福。"
+          "text": "笑死，全聚德就是给游客吃的！真正懂行的去大董或者四季民福。"
         },
         {
           "character": "tail",
           "name": "尾巴",
           "time": "10:32 上午",
-          "text": "大董也就那样，性价比不高。我推荐便宜坊，酥皮烤鸭一绝。",
-          "html": "大董也就那样，性价比不高。我推荐便宜坊，酥皮烤鸭一绝。"
+          "text": "大董也就那样，性价比不高。我推荐便宜坊，酥皮烤鸭一绝。"
         },
         {
           "character": "bot327",
           "name": "群友",
           "time": "10:33 上午",
-          "text": "你们都out了，现在流行京味斋，环境好价格也实惠。",
-          "html": "你们都out了，现在流行京味斋，环境好价格也实惠。"
+          "text": "你们都out了，现在流行京味斋，环境好价格也实惠。"
         }
       ],
       "explanationHtml": "<div>\n<p><strong>五分钟，一份烤鸭店清单就齐了。</strong></p>\n<p>没人回答的问题，大家很容易划过去。看到一句<strong>明显说错的话</strong>，手就痒，非得纠正一下，顺便显摆自己懂行。</p>\n<p>这招适合这些时候。</p>\n<ul>\n<li>要主观推荐，餐厅、电影、书。</li>\n<li>想知道某个圈子里大家实际怎么做。</li>\n<li>群里太冷清，想让人聊起来。</li>\n</ul>\n</div>"
@@ -577,36 +527,31 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "19:00",
-          "text": "多米诺！这个柜子装不上，你快来帮我看看！",
-          "html": "多米诺！这个柜子装不上，你快来帮我看看！"
+          "text": "多米诺！这个柜子装不上，你快来帮我看看！"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "19:02",
-          "text": "卡在哪一步？",
-          "html": "卡在哪一步？"
+          "text": "卡在哪一步？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "19:03",
-          "text": "就是这块板，螺丝拧不进去…",
-          "html": "就是这块板，螺丝拧不进去…"
+          "text": "就是这块板，螺丝拧不进去…"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "19:06",
-          "text": "等下，我把两块板装反了…好了，装上了",
-          "html": "等下，我把两块板装反了…好了，装上了"
+          "text": "等下，我把两块板装反了…好了，装上了"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "19:07",
-          "text": "…我一句话还没说",
-          "html": "…我一句话还没说"
+          "text": "…我一句话还没说"
         }
       ],
       "explanationHtml": "<div>\n<p>西打其实<strong>用不着多米诺</strong>。他把问题讲出来的那几句里，自己就找到了答案。</p>\n<p>一个人闷头想的时候，脑子会跳步，几个看着理所当然的细节就这么滑过去了。讲给别人听，就得一步一步说，<strong>说到哪一步卡壳</strong>，毛病多半就在那儿。</p>\n<p>代价是多米诺放下手里的事跑过来，结果什么也没做。</p>\n</div>"
@@ -618,29 +563,25 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "19:00",
-          "text": "（对着桌上的小黄鸭）好，我跟你说下这个问题…",
-          "html": "（对着桌上的小黄鸭）好，我跟你说下这个问题…"
+          "text": "（对着桌上的小黄鸭）好，我跟你说下这个问题…"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "19:01",
-          "text": "我要把侧板装到顶板上，先拧这四个螺丝…",
-          "html": "我要把侧板装到顶板上，先拧这四个螺丝…"
+          "text": "我要把侧板装到顶板上，先拧这四个螺丝…"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "19:02",
-          "text": "等下，孔位！我把侧板装反了！",
-          "html": "等下，孔位！我把侧板装反了！"
+          "text": "等下，孔位！我把侧板装反了！"
         },
         {
           "character": "cider",
           "name": "小黄鸭",
           "time": "19:02",
-          "text": "嘎。",
-          "html": "嘎。"
+          "text": "嘎。"
         }
       ],
       "explanationHtml": "<div>\n<p><strong>小黄鸭调试</strong>用不着对方懂，只要有个听的，逼你把思路一句句讲完。</p>\n<p>听的可以是这些。</p>\n<ul>\n<li>一只橡皮小黄鸭</li>\n<li>桌角、咖啡杯、那盆绿萝</li>\n<li>一个空聊天窗口，问题打完先不发</li>\n<li>你自己，小声念一遍</li>\n</ul>\n<p>讲完还没懂，再去找人。那时候你问得也清楚多了。</p>\n</div>"
@@ -668,56 +609,48 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "20:00",
-          "text": "第一项，这次全家旅行去哪儿、几天、预算多少。大家有意见吗？",
-          "html": "第一项，这次全家旅行去哪儿、几天、预算多少。大家有意见吗？"
+          "text": "第一项，这次全家旅行去哪儿、几天、预算多少。大家有意见吗？"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "20:05",
-          "text": "没意见，你定。",
-          "html": "没意见，你定。"
+          "text": "没意见，你定。"
         },
         {
           "name": "（五分钟后，进入下一项）",
           "time": "20:10",
           "text": "……",
-          "html": "……",
           "tone": "aside"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "20:10",
-          "text": "第二项：路上带的零食买哪个牌子？",
-          "html": "第二项：路上带的零食买哪个牌子？"
+          "text": "第二项：路上带的零食买哪个牌子？"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "20:12",
-          "text": "乐事！",
-          "html": "乐事！"
+          "text": "乐事！"
         },
         {
           "character": "tail",
           "name": "尾巴",
           "time": "20:13",
-          "text": "不行，乐事太咸，买薯愿",
-          "html": "不行，乐事太咸，买薯愿"
+          "text": "不行，乐事太咸，买薯愿"
         },
         {
           "character": "bot327",
           "name": "群友",
           "time": "20:15",
-          "text": "我觉得进口那款显得高级…",
-          "html": "我觉得进口那款显得高级…"
+          "text": "我觉得进口那款显得高级…"
         },
         {
           "name": "（两小时后，还在吵薯片）",
           "time": "22:15",
           "text": "……",
-          "html": "……",
           "tone": "aside"
         }
       ],
@@ -730,22 +663,19 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "20:00",
-          "text": "第一项，旅行去哪儿。这是今天的重点，大家会前想好，留 45 分钟细聊。",
-          "html": "第一项，旅行去哪儿。这是今天的重点，大家会前想好，留 45 分钟细聊。"
+          "text": "第一项，旅行去哪儿。这是今天的重点，大家会前想好，留 45 分钟细聊。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "20:02",
-          "text": "第二项，零食。我列了三个选项，5 分钟投票，没投算弃权。",
-          "html": "第二项，零食。我列了三个选项，5 分钟投票，没投算弃权。"
+          "text": "第二项，零食。我列了三个选项，5 分钟投票，没投算弃权。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "20:03",
-          "text": "投 A，散会！",
-          "html": "投 A，散会！"
+          "text": "投 A，散会！"
         }
       ],
       "explanationHtml": "<div>\n<p><strong>给每项定时间</strong>。小事别超过 5 分钟。</p>\n<p><strong>标出轻重</strong>。哪项是重点、哪项走个过场，群里先说好。</p>\n<p><strong>只给几个选项</strong>。别问「买什么零食」，问「A 还是 B」。</p>\n</div>"
@@ -773,50 +703,43 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "12:00",
-          "text": "肚子饿了，煮碗面吧。",
-          "html": "肚子饿了，煮碗面吧。"
+          "text": "肚子饿了，煮碗面吧。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "12:01",
-          "text": "没葱了，出门买点葱。",
-          "html": "没葱了，出门买点葱。"
+          "text": "没葱了，出门买点葱。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "12:05",
-          "text": "车钥匙呢？翻下抽屉…",
-          "html": "车钥匙呢？翻下抽屉…"
+          "text": "车钥匙呢？翻下抽屉…"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "12:10",
-          "text": "咦，我高中毕业相册！看两眼…",
-          "html": "咦，我高中毕业相册！看两眼…"
+          "text": "咦，我高中毕业相册！看两眼…"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "2:30 下午",
-          "text": "哈哈哈这张好丑…",
-          "html": "哈哈哈这张好丑…"
+          "text": "哈哈哈这张好丑…"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "2:35 下午",
-          "text": "你不是说今天2点来接我吗？人呢？",
-          "html": "你不是说今天2点来接我吗？人呢？"
+          "text": "你不是说今天2点来接我吗？人呢？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "2:35 下午",
-          "text": "完了…我要干嘛来着？哦，煮面。面呢？葱呢？钥匙呢？",
-          "html": "完了…我要干嘛来着？哦，煮面。面呢？葱呢？钥匙呢？"
+          "text": "完了…我要干嘛来着？哦，煮面。面呢？葱呢？钥匙呢？"
         }
       ],
       "explanationHtml": "<div>\n<p><strong>剪牦牛毛</strong>说的是这么个过程。你想做 A，做 A 得先做 B，做 B 得先做 C，一路做下去，最后发现自己在山上给牦牛剪毛，早忘了 A 是什么。</p>\n<p>每一步单看都说得过去，确实得先有葱、得先找钥匙。可一步接一步，离开头那件事越来越远。</p>\n<p><strong>容易掉进去的时候</strong></p>\n<ul>\n<li><strong>岔路更好玩</strong>，相册比煮面有意思。</li>\n<li><strong>没想好终点</strong>，不知道做到哪算完。</li>\n<li><strong>低估时间</strong>，「看两眼」一看就是两小时。</li>\n</ul>\n</div>"
@@ -828,22 +751,19 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "12:00",
-          "text": "饿了，煮碗面。（目标：吃上面）",
-          "html": "饿了，煮碗面。（目标：吃上面）"
+          "text": "饿了，煮碗面。（目标：吃上面）"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "12:01",
-          "text": "没葱了。等下，我是要吃面，又不是做大餐，没葱也能吃。",
-          "html": "没葱了。等下，我是要吃面，又不是做大餐，没葱也能吃。"
+          "text": "没葱了。等下，我是要吃面，又不是做大餐，没葱也能吃。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "12:10",
-          "text": "面好了，吃完再说别的。",
-          "html": "面好了，吃完再说别的。"
+          "text": "面好了，吃完再说别的。"
         }
       ],
       "explanationHtml": "<div>\n<p>发现自己走岔了，问问自己。</p>\n<ul>\n<li>这件事非做不可吗？</li>\n<li>能不能先把主线做完，回头再弄它？</li>\n<li>我现在手上这件，跟一开始要做的有什么关系？</li>\n</ul>\n<p><strong>几个土办法</strong></p>\n<ul>\n<li><strong>写下来</strong>。便签上写「我现在要做 X」，贴在眼前。</li>\n<li><strong>定个闹钟</strong>。半小时响一次，看看自己还在不在正路上。</li>\n<li><strong>先记着</strong>。碰到好玩的岔路，记一笔，回头再去。</li>\n</ul>\n</div>"
@@ -870,35 +790,30 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "08:40",
-          "text": "今天在楼下跟多米诺打招呼，他居然没理我！",
-          "html": "今天在楼下跟多米诺打招呼，他居然没理我！"
+          "text": "今天在楼下跟多米诺打招呼，他居然没理我！"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "08:41",
-          "text": "他肯定对我有意见。是不是上次群里我怼了他一句？",
-          "html": "他肯定对我有意见。是不是上次群里我怼了他一句？"
+          "text": "他肯定对我有意见。是不是上次群里我怼了他一句？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "08:42",
-          "text": "他是不是在背后说我？故意的吧？",
-          "html": "他是不是在背后说我？故意的吧？"
+          "text": "他是不是在背后说我？故意的吧？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "08:43",
-          "text": "要不我先在群里阴阳他两句？",
-          "html": "要不我先在群里阴阳他两句？"
+          "text": "要不我先在群里阴阳他两句？"
         },
         {
           "name": "真相",
           "time": "08:45",
           "text": "多米诺那天忘戴眼镜，根本没看清是谁。他满脑子在想晚上吃什么。",
-          "html": "多米诺那天忘戴眼镜，根本没看清是谁。他满脑子在想晚上吃什么。",
           "tone": "meta"
         }
       ],
@@ -911,29 +826,25 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "08:40",
-          "text": "今天楼下跟多米诺打招呼，他没理我，有点怪。",
-          "html": "今天楼下跟多米诺打招呼，他没理我，有点怪。"
+          "text": "今天楼下跟多米诺打招呼，他没理我，有点怪。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "08:41",
-          "text": "可能没看见？或者在想事？算了，不琢磨了。",
-          "html": "可能没看见？或者在想事？算了，不琢磨了。"
+          "text": "可能没看见？或者在想事？算了，不琢磨了。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "08:42",
-          "text": "@多米诺 早，刚才楼下是你吧？我还怕认错人了",
-          "html": "@多米诺 早，刚才楼下是你吧？我还怕认错人了"
+          "text": "@多米诺 早，刚才楼下是你吧？我还怕认错人了"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "08:43",
-          "text": "是我是我！不好意思，今天忘戴眼镜了，看谁都是一团",
-          "html": "是我是我！不好意思，今天忘戴眼镜了，看谁都是一团"
+          "text": "是我是我！不好意思，今天忘戴眼镜了，看谁都是一团"
         }
       ],
       "explanationHtml": "<div>\n<p><strong>假设善意（Assume Good Intent）</strong>是汉隆剃刀最常见的用法。</p>\n<p>别人哪儿让你不舒服了，先当他<strong>不是故意的</strong>。多数时候真相是这几种。</p>\n<ul>\n<li>太忙，或者太累</li>\n<li>没注意到</li>\n<li>犯迷糊了</li>\n<li>在看手机，没听见</li>\n</ul>\n<p><strong>同样的事一次次发生，就该找他聊聊了。头一回，先往好处想。</strong></p>\n</div>"
@@ -960,42 +871,36 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "12:00",
-          "text": "多米诺，周末那个事你定了吗？",
-          "html": "多米诺，周末那个事你定了吗？"
+          "text": "多米诺，周末那个事你定了吗？"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "12:01",
-          "text": "哦",
-          "html": "哦"
+          "text": "哦"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "12:02",
-          "text": "「哦」？就一个「哦」？是不想去吗？还是在敷衍我？",
-          "html": "「哦」？就一个「哦」？是不想去吗？还是在敷衍我？"
+          "text": "「哦」？就一个「哦」？是不想去吗？还是在敷衍我？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "12:03",
-          "text": "完了，他肯定不想来。要不要取消？",
-          "html": "完了，他肯定不想来。要不要取消？"
+          "text": "完了，他肯定不想来。要不要取消？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "12:04",
-          "text": "我哪儿得罪他了？他最近是不是对我有意见？",
-          "html": "我哪儿得罪他了？他最近是不是对我有意见？"
+          "text": "我哪儿得罪他了？他最近是不是对我有意见？"
         },
         {
           "name": "真相",
           "time": "12:05",
           "text": "多米诺在骑车，随手回了个「哦」，意思是收到了，回头看。",
-          "html": "多米诺在骑车，随手回了个「哦」，意思是收到了，回头看。",
           "tone": "meta"
         }
       ],
@@ -1008,22 +913,19 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "12:00",
-          "text": "周末那个事你定了吗？不急，有空再回～",
-          "html": "周末那个事你定了吗？不急，有空再回～"
+          "text": "周末那个事你定了吗？不急，有空再回～"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "12:05",
-          "text": "看到了，在骑车，晚点细看再跟你说",
-          "html": "看到了，在骑车，晚点细看再跟你说"
+          "text": "看到了，在骑车，晚点细看再跟你说"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "12:06",
-          "text": "好，路上小心",
-          "html": "好，路上小心"
+          "text": "好，路上小心"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">波斯特尔法则</h3>\n<p>这是网络先驱 Jon Postel 给协议定的规矩，这里借来用在人身上。</p>\n<blockquote style=\"border-left: 4px solid var(--primary); padding-left: 1rem; color: var(--foreground); font-style: italic;\">Be conservative in what you send, be liberal in what you accept.<br><strong>发的时候严一点，收的时候宽一点。</strong></blockquote>\n<p><strong>自己发消息</strong></p>\n<ul>\n<li>写清楚，别让人猜。</li>\n<li>不急就说一声不急。</li>\n<li>怕显得冷，加个语气词，「好的～」读起来就软一些。</li>\n</ul>\n<p><strong>读别人的消息</strong></p>\n<ul>\n<li>先当对方是好意。</li>\n<li>拿不准就直接问。</li>\n<li>别自己往下编剧情。</li>\n</ul>\n</div>"
@@ -1051,56 +953,48 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "18:00",
-          "text": "那个东西你带一下？",
-          "html": "那个东西你带一下？"
+          "text": "那个东西你带一下？"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "18:01",
-          "text": "哪个东西？",
-          "html": "哪个东西？"
+          "text": "哪个东西？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "18:02",
-          "text": "就上次那个",
-          "html": "就上次那个"
+          "text": "就上次那个"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "18:02",
-          "text": "上次哪个？上次聊了好几件事",
-          "html": "上次哪个？上次聊了好几件事"
+          "text": "上次哪个？上次聊了好几件事"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "18:03",
-          "text": "就周三说的那个",
-          "html": "就周三说的那个"
+          "text": "就周三说的那个"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "18:03",
-          "text": "周三说的哪个？箱子还是椅子？",
-          "html": "周三说的哪个？箱子还是椅子？"
+          "text": "周三说的哪个？箱子还是椅子？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "18:04",
-          "text": "都不是，另一个",
-          "html": "都不是，另一个"
+          "text": "都不是，另一个"
         },
         {
           "name": "（半小时过去了，还没对上是哪件事）",
           "time": "18:34",
           "text": "……",
-          "html": "……",
           "tone": "aside"
         }
       ],
@@ -1113,42 +1007,36 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "18:00",
-          "text": "那个东西你带一下？",
-          "html": "那个东西你带一下？"
+          "text": "那个东西你带一下？"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "18:01",
-          "text": "哪个东西？",
-          "html": "哪个东西？"
+          "text": "哪个东西？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "18:01",
-          "text": "就上次那个。",
-          "html": "就上次那个。"
+          "text": "就上次那个。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "18:02",
-          "text": "上次哪个？",
-          "html": "上次哪个？"
+          "text": "上次哪个？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "18:02",
-          "text": "算了，我打给你吧，两分钟说完。",
-          "html": "算了，我打给你吧，两分钟说完。"
+          "text": "算了，我打给你吧，两分钟说完。"
         },
         {
           "name": "语音通话",
           "time": "18:05",
           "text": "通话 3 分钟，事情说清了",
-          "html": "通话 3 分钟，事情说清了",
           "tone": "meta"
         }
       ],
@@ -1176,50 +1064,43 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "17:00",
-          "text": "多米诺，今天上午我去了一趟那条街...",
-          "html": "多米诺，今天上午我去了一趟那条街..."
+          "text": "多米诺，今天上午我去了一趟那条街..."
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "17:00",
-          "text": "本来想坐公交，结果那路在修",
-          "html": "本来想坐公交，结果那路在修"
+          "text": "本来想坐公交，结果那路在修"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "17:01",
-          "text": "只好走过去，路上又下雨",
-          "html": "只好走过去，路上又下雨"
+          "text": "只好走过去，路上又下雨"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "17:01",
-          "text": "到了发现店关着",
-          "html": "到了发现店关着"
+          "text": "到了发现店关着"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "17:02",
-          "text": "问了隔壁才知道...",
-          "html": "问了隔壁才知道..."
+          "text": "问了隔壁才知道..."
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "17:03",
-          "text": "兄弟，你到底想说啥？",
-          "html": "兄弟，你到底想说啥？"
+          "text": "兄弟，你到底想说啥？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "17:03",
-          "text": "哦对，明天聚餐改到下午 3 点。",
-          "html": "哦对，明天聚餐改到下午 3 点。"
+          "text": "哦对，明天聚餐改到下午 3 点。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">读的人看不到最后</h3>\n<p>人读消息，注意力是<strong>越往后越少</strong>的。重点放在最后，很多人压根读不到。</p>\n<ul>\n<li><strong>记流水账</strong>，按时间顺序从早上讲起。</li>\n<li><strong>卖关子</strong>，像讲故事一样吊着人。</li>\n<li><strong>怕太直</strong>，觉得上来就说结论没礼貌。</li>\n</ul>\n<p>结果说了五分钟，对方还不知道你要说什么。</p>\n</div>"
@@ -1231,22 +1112,19 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "17:00",
-          "text": "明天聚餐改到下午 3 点。",
-          "html": "明天聚餐改到下午 3 点。"
+          "text": "明天聚餐改到下午 3 点。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "17:00",
-          "text": "那家店中午被包场了，我今天路过看到告示。",
-          "html": "那家店中午被包场了，我今天路过看到告示。"
+          "text": "那家店中午被包场了，我今天路过看到告示。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "17:01",
-          "text": "收到，我跟他们说",
-          "html": "收到，我跟他们说"
+          "text": "收到，我跟他们说"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">BLUF</h3>\n<p><strong>BLUF</strong>（Bottom Line Up Front）是军队公文里的写法，后来写邮件、发消息也常这么用。</p>\n<blockquote style=\"border-left: 4px solid var(--primary); padding-left: 1rem; color: var(--foreground);\"><strong>先结论，再原因，最后细节</strong></blockquote>\n<p><strong>一条消息可以这样排</strong></p>\n<ol>\n<li><strong>结论或请求</strong>。你要对方知道或者去做的那件事。</li>\n<li><strong>原因</strong>。为什么，一两句就够。</li>\n<li><strong>细节</strong>。需要的话再补，附件也放这里。</li>\n</ol>\n</div>"
@@ -1273,36 +1151,31 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "10:00 上午",
-          "text": "这篇说咖啡对身体好，要多喝",
-          "html": "这篇说咖啡对身体好，要多喝"
+          "text": "这篇说咖啡对身体好，要多喝"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "10:30 上午",
-          "text": "这篇说咖啡伤心脏，要少喝",
-          "html": "这篇说咖啡伤心脏，要少喝"
+          "text": "这篇说咖啡伤心脏，要少喝"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "11:00 上午",
-          "text": "这条评论说第一篇对，100 个赞",
-          "html": "这条评论说第一篇对，100 个赞"
+          "text": "这条评论说第一篇对，100 个赞"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "11:30 上午",
-          "text": "那条评论说第二篇对，200 个赞",
-          "html": "那条评论说第二篇对，200 个赞"
+          "text": "那条评论说第二篇对，200 个赞"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "12:00 中午",
-          "text": "所以我到底还能不能喝咖啡？",
-          "html": "所以我到底还能不能喝咖啡？"
+          "text": "所以我到底还能不能喝咖啡？"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">谁都能发，就什么都有</h3>\n<p>网上谁都能说话，<strong>没用的远比有用的多</strong>。</p>\n<ul>\n<li><strong>谁都能发</strong>。懂行的和瞎说的，摆在同一个页面上。</li>\n<li><strong>越极端越火</strong>。吓人的说法比平实的说法传得快。</li>\n<li><strong>为了点击</strong>。标题能写多夸张就写多夸张。</li>\n</ul>\n<p>每一条都认真看，人会被淹掉。</p>\n</div>"
@@ -1314,28 +1187,24 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "10:00 上午",
-          "text": "又一篇「震惊！XXX 竟然…」",
-          "html": "又一篇「震惊！XXX 竟然…」"
+          "text": "又一篇「震惊！XXX 竟然…」"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "10:01 上午",
-          "text": "等下，谁写的？引了原始研究没有？",
-          "html": "等下，谁写的？引了原始研究没有？"
+          "text": "等下，谁写的？引了原始研究没有？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "10:02 上午",
-          "text": "没来源，划走。",
-          "html": "没来源，划走。"
+          "text": "没来源，划走。"
         },
         {
           "name": "心态",
           "time": "平和",
           "text": "省了半小时，心情没变",
-          "html": "省了半小时，心情没变",
           "tone": "good"
         }
       ],
@@ -1363,33 +1232,28 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "21:00",
-          "text": "《一起聊聊今年读过的十本书》",
-          "html": "《一起聊聊今年读过的十本书》"
+          "text": "《一起聊聊今年读过的十本书》"
         },
         {
           "name": "",
           "time": "21:01",
-          "text": "阅读量：2,341 | 点赞：89",
-          "html": "阅读量：2,341 | 点赞：89"
+          "text": "阅读量：2,341 | 点赞：89"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "21:02",
-          "text": "《震惊！不读书的人十年后会变成这样！》",
-          "html": "《震惊！不读书的人十年后会变成这样！》"
+          "text": "《震惊！不读书的人十年后会变成这样！》"
         },
         {
           "name": "",
           "time": "21:03",
-          "text": "阅读量：1,234,567 | 点赞：98,765",
-          "html": "阅读量：1,234,567 | 点赞：98,765"
+          "text": "阅读量：1,234,567 | 点赞：98,765"
         },
         {
           "name": "结果",
           "time": "21:05",
           "text": "认真写书评的人心灰意冷，也改写标题党了…",
-          "html": "认真写书评的人心灰意冷，也改写标题党了…",
           "tone": "meta"
         }
       ],
@@ -1402,28 +1266,24 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "21:00",
-          "text": "取消关注了一批标题党账号",
-          "html": "取消关注了一批标题党账号"
+          "text": "取消关注了一批标题党账号"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "21:01",
-          "text": "订了几个认真写书评的博客",
-          "html": "订了几个认真写书评的博客"
+          "text": "订了几个认真写书评的博客"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "21:02",
-          "text": "看到认真写的作者，点赞、打赏、转发",
-          "html": "看到认真写的作者，点赞、打赏、转发"
+          "text": "看到认真写的作者，点赞、打赏、转发"
         },
         {
           "name": "结果",
           "time": "21:10",
           "text": "刷到的东西靠谱多了，也没那么焦虑了",
-          "html": "刷到的东西靠谱多了，也没那么焦虑了",
           "tone": "meta"
         }
       ],
@@ -1451,36 +1311,31 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "22:00",
-          "text": "物业今天又在群里说胡话，真受不了",
-          "html": "物业今天又在群里说胡话，真受不了"
+          "text": "物业今天又在群里说胡话，真受不了"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "22:00",
-          "text": "哈哈哈确实",
-          "html": "哈哈哈确实"
+          "text": "哈哈哈确实"
         },
         {
           "name": "（三个月后）",
           "time": "10:00",
           "text": "……",
-          "html": "……",
           "tone": "meta"
         },
         {
           "character": "tail",
           "name": "尾巴",
           "time": "10:01",
-          "text": "西打，物业把截图贴到公告栏了…",
-          "html": "西打，物业把截图贴到公告栏了…"
+          "text": "西打，物业把截图贴到公告栏了…"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "10:02",
-          "text": "完了…那条被截图了…",
-          "html": "完了…那条被截图了…"
+          "text": "完了…那条被截图了…"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">网上没有橡皮擦</h3>\n<p>很多人心里是这么想的。</p>\n<ul>\n<li>私聊就我们俩，没事。</li>\n<li>删了就行，谁记得。</li>\n<li>小号，查不到我。</li>\n<li>仅好友可见，安全。</li>\n</ul>\n<p><strong>实际上</strong></p>\n<ul>\n<li>私聊能被截图。</li>\n<li>你删之前，可能已经有人存了。</li>\n<li>小号能被对上号。</li>\n<li>好友会转发。</li>\n</ul>\n</div>"
@@ -1492,28 +1347,24 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "22:00",
-          "text": "想吐槽下物业…",
-          "html": "想吐槽下物业…"
+          "text": "想吐槽下物业…"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "22:01",
-          "text": "等下，这条要是被贴到小区公告栏上，我会怎样？",
-          "html": "等下，这条要是被贴到小区公告栏上，我会怎样？"
+          "text": "等下，这条要是被贴到小区公告栏上，我会怎样？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "22:02",
-          "text": "算了。有意见去开会说，或者当面找他们聊。",
-          "html": "算了。有意见去开会说，或者当面找他们聊。"
+          "text": "算了。有意见去开会说，或者当面找他们聊。"
         },
         {
           "name": "结果",
           "time": "22:03",
           "text": "一场麻烦没发生",
-          "html": "一场麻烦没发生",
           "tone": "meta"
         }
       ],
@@ -1541,36 +1392,31 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "22:10",
-          "text": "又刷到一个说「跑步最伤膝盖」的视频，说得太对了！",
-          "html": "又刷到一个说「跑步最伤膝盖」的视频，说得太对了！"
+          "text": "又刷到一个说「跑步最伤膝盖」的视频，说得太对了！"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "22:11",
-          "text": "评论区也全是这么说的，看来大家都这么想",
-          "html": "评论区也全是这么说的，看来大家都这么想"
+          "text": "评论区也全是这么说的，看来大家都这么想"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "22:12",
-          "text": "跑步就是伤膝盖，劝人跑步的都是卖鞋的",
-          "html": "跑步就是伤膝盖，劝人跑步的都是卖鞋的"
+          "text": "跑步就是伤膝盖，劝人跑步的都是卖鞋的"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "22:13",
-          "text": "其实不少人跑了几十年膝盖也没事，只是没推给你…",
-          "html": "其实不少人跑了几十年膝盖也没事，只是没推给你…"
+          "text": "其实不少人跑了几十年膝盖也没事，只是没推给你…"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "22:14",
-          "text": "啊？不会吧？我每天刷到的明明都是…",
-          "html": "啊？不会吧？我每天刷到的明明都是…"
+          "text": "啊？不会吧？我每天刷到的明明都是…"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">同温层怎么合上的</h3>\n<p>回声室早在推荐算法之前就有了。Sunstein 2001 年写的是，人会主动挑只说自己想听的地方待着，在里面越讨论，立场越极端。推荐系统后来又推了一把，它发现你在哪类内容上停得久，就多给你哪类。</p>\n<ul>\n<li><strong>越看越多</strong>。你看什么，就刷到更多一样的。</li>\n<li><strong>反对的声音没了</strong>。要么看不到，要么一看到就当成敌人。</li>\n<li><strong>越来越偏</strong>。你眼里的主流，其实只是你那个圈子。</li>\n</ul>\n<p>你和想法相反的人用着同一个 App，刷到的却是<strong>两个世界</strong>。</p>\n</div>"
@@ -1582,28 +1428,24 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "22:10",
-          "text": "等下，我最近只刷到「跑步伤膝盖」，是不是推荐在搞我？",
-          "html": "等下，我最近只刷到「跑步伤膝盖」，是不是推荐在搞我？"
+          "text": "等下，我最近只刷到「跑步伤膝盖」，是不是推荐在搞我？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "22:11",
-          "text": "去搜搜反方怎么说",
-          "html": "去搜搜反方怎么说"
+          "text": "去搜搜反方怎么说"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "22:20",
-          "text": "人家也有道理，只是看的角度不一样",
-          "html": "人家也有道理，只是看的角度不一样"
+          "text": "人家也有道理，只是看的角度不一样"
         },
         {
           "name": "结果",
           "time": "22:21",
           "text": "再聊这个话题，心平气和多了",
-          "html": "再聊这个话题，心平气和多了",
           "tone": "meta"
         }
       ],
@@ -1631,35 +1473,30 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "评论区",
-          "text": "你这种人就别上网了，滚！",
-          "html": "你这种人就别上网了，滚！"
+          "text": "你这种人就别上网了，滚！"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "继续喷",
-          "text": "脑子有病吧！废物！",
-          "html": "脑子有病吧！废物！"
+          "text": "脑子有病吧！废物！"
         },
         {
           "name": "",
           "text": "（后来线下碰到了）",
-          "html": "（后来线下碰到了）",
           "tone": "meta"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "现实中",
-          "text": "你好，你就是网上那位吧？",
-          "html": "你好，你就是网上那位吧？"
+          "text": "你好，你就是网上那位吧？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "现实中",
-          "text": "啊…那个…我开玩笑的…不好意思…",
-          "html": "啊…那个…我开玩笑的…不好意思…"
+          "text": "啊…那个…我开玩笑的…不好意思…"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">隔着屏幕胆子就大了</h3>\n<p>心理学家 John Suler 注意到，人在网上会做出平时绝不会做的事，他把这叫作<strong>在线去抑制效应</strong>。</p>\n<p><strong>他列了六个原因</strong></p>\n<ul>\n<li><strong>匿名</strong>。他们不知道我是谁。</li>\n<li><strong>看不见</strong>。对方的脸色看不到。</li>\n<li><strong>不同步</strong>。说完不用马上面对对方的反应。</li>\n<li><strong>脑内补全</strong>。看不见人，你会自己补出他的语气和样子，聊着聊着像在跟自己吵。</li>\n<li><strong>像在玩游戏</strong>。觉得网上的事不算数。</li>\n<li><strong>没大没小</strong>。网上谁都能去挑战权威。</li>\n</ul>\n</div>"
@@ -1671,35 +1508,30 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "准备回复",
-          "text": "这人说的也太蠢了，我要骂他…",
-          "html": "这人说的也太蠢了，我要骂他…"
+          "text": "这人说的也太蠢了，我要骂他…"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "暂停",
-          "text": "等下，他要是站在我面前，我会这么说吗？",
-          "html": "等下，他要是站在我面前，我会这么说吗？"
+          "text": "等下，他要是站在我面前，我会这么说吗？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "反思",
-          "text": "不会…当面说太过了",
-          "html": "不会…当面说太过了"
+          "text": "不会…当面说太过了"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "理性回复",
-          "text": "我不同意，理由有两点…",
-          "html": "我不同意，理由有两点…"
+          "text": "我不同意，理由有两点…"
         },
         {
           "name": "结果",
           "time": "文明",
           "text": "吵不起来了，两边还各自学到点东西",
-          "html": "吵不起来了，两边还各自学到点东西",
           "tone": "good"
         }
       ],
@@ -1728,35 +1560,30 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "12:00",
-          "text": "这菜做得也太一般了，我来教你们什么叫火候！",
-          "html": "这菜做得也太一般了，我来教你们什么叫火候！"
+          "text": "这菜做得也太一般了，我来教你们什么叫火候！"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "12:01",
-          "text": "你做了几年饭？",
-          "html": "你做了几年饭？"
+          "text": "你做了几年饭？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "12:02",
-          "text": "上周刚看完两个美食视频，但我已经懂了。你们这些做了十几年饭的思路太旧了！",
-          "html": "上周刚看完两个美食视频，但我已经懂了。你们这些做了十几年饭的思路太旧了！"
+          "text": "上周刚看完两个美食视频，但我已经懂了。你们这些做了十几年饭的思路太旧了！"
         },
         {
           "character": "tail",
           "name": "尾巴",
           "time": "12:03",
-          "text": "（不吭声，懒得接）",
-          "html": "（不吭声，懒得接）"
+          "text": "（不吭声，懒得接）"
         },
         {
           "name": "真相",
           "time": "12:04",
           "text": "能力最低的那组最容易高估自己，最高的那组反而会稍稍低估自己。",
-          "html": "能力最低的那组最容易高估自己，最高的那组反而会稍稍低估自己。",
           "tone": "meta"
         }
       ],
@@ -1769,28 +1596,24 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "12:00",
-          "text": "我觉得这菜没问题，不过可能漏了什么…",
-          "html": "我觉得这菜没问题，不过可能漏了什么…"
+          "text": "我觉得这菜没问题，不过可能漏了什么…"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "12:01",
-          "text": "我是这么理解的。我刚学做饭，有不对的大家指出来～",
-          "html": "我是这么理解的。我刚学做饭，有不对的大家指出来～"
+          "text": "我是这么理解的。我刚学做饭，有不对的大家指出来～"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "12:02",
-          "text": "思路挺好！补一点，这个菜最后得大火收一下汁…",
-          "html": "思路挺好！补一点，这个菜最后得大火收一下汁…"
+          "text": "思路挺好！补一点，这个菜最后得大火收一下汁…"
         },
         {
           "name": "结果",
           "time": "12:05",
           "text": "西打这么一问，拿到了真正有用的意见",
-          "html": "西打这么一问，拿到了真正有用的意见",
           "tone": "meta"
         }
       ],
@@ -1818,35 +1641,30 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "20:00",
-          "text": "@全体成员 关于这次全家旅行，我想说几点...",
-          "html": "@全体成员 关于这次全家旅行，我想说几点..."
+          "text": "@全体成员 关于这次全家旅行，我想说几点..."
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "20:01",
-          "text": "[发了一条 2000 字的消息，从订票讲到路线，再到个人感想和注意事项]",
-          "html": "[发了一条 2000 字的消息，从订票讲到路线，再到个人感想和注意事项]"
+          "text": "[发了一条 2000 字的消息，从订票讲到路线，再到个人感想和注意事项]"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "20:10",
-          "text": "所以…你到底想说啥？",
-          "html": "所以…你到底想说啥？"
+          "text": "所以…你到底想说啥？"
         },
         {
           "character": "tail",
           "name": "尾巴",
           "time": "20:12",
-          "text": "太长了，等我有空再看吧…",
-          "html": "太长了，等我有空再看吧…"
+          "text": "太长了，等我有空再看吧…"
         },
         {
           "name": "结果",
           "time": "20:13",
           "text": "要紧的那句埋在中间，没人回。",
-          "html": "要紧的那句埋在中间，没人回。",
           "tone": "meta"
         }
       ],
@@ -1859,22 +1677,19 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "20:00",
-          "text": "TL;DR：下周三出发，早上 7 点的高铁，周四晚上回来。",
-          "html": "TL;DR：下周三出发，早上 7 点的高铁，周四晚上回来。"
+          "text": "TL;DR：下周三出发，早上 7 点的高铁，周四晚上回来。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "20:00",
-          "text": "详情：[点开看完整行程和要带的东西]",
-          "html": "详情：[点开看完整行程和要带的东西]"
+          "text": "详情：[点开看完整行程和要带的东西]"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "20:05",
-          "text": "收到，我周三请好假了",
-          "html": "收到，我周三请好假了"
+          "text": "收到，我周三请好假了"
         }
       ],
       "explanationHtml": "<div>\n<p><strong>怎么写 TL;DR</strong></p>\n<ul>\n<li><strong>摘要放开头</strong>，一两句话说完要点。</li>\n<li><strong>写清要做什么</strong>，谁做、什么时候、在哪儿。</li>\n<li><strong>细节折起来</strong>，想看的人自己点开。</li>\n</ul>\n</div>"
@@ -1901,36 +1716,31 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "15:00",
-          "text": "这个净水器怎么装啊？",
-          "html": "这个净水器怎么装啊？"
+          "text": "这个净水器怎么装啊？"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "15:02",
-          "text": "箱子里有说明书，你看了吗？",
-          "html": "箱子里有说明书，你看了吗？"
+          "text": "箱子里有说明书，你看了吗？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "15:03",
-          "text": "没，太长了不想看。你直接告诉我呗？",
-          "html": "没，太长了不想看。你直接告诉我呗？"
+          "text": "没，太长了不想看。你直接告诉我呗？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "15:04",
-          "text": "这个接头要不要缠生料带？为啥一开阀就漏水？",
-          "html": "这个接头要不要缠生料带？为啥一开阀就漏水？"
+          "text": "这个接头要不要缠生料带？为啥一开阀就漏水？"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "15:05",
-          "text": "先看说明书！那页画得很清楚！",
-          "html": "先看说明书！那页画得很清楚！"
+          "text": "先看说明书！那页画得很清楚！"
         }
       ],
       "explanationHtml": "<div>\n<p>RTFM 是 Read The F***ing Manual 的缩写，意思是去读那该死的手册。</p>\n<p>手册里没写的，就轮到 STFW 了，先去搜。</p>\n<p><strong>说明书就是答案</strong>。厂家花时间写，就是为了回答这些常见问题。</p>\n<p><strong>别人有自己的事</strong>。他不是你的私人助教。</p>\n<p><strong>早被问过了</strong>。你这个问题，可能已经有一百个人问过。</p>\n</div>"
@@ -1942,22 +1752,19 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "15:00",
-          "text": "我照说明书第 3 步装，接头这里渗水：[截图]",
-          "html": "我照说明书第 3 步装，接头这里渗水：[截图]"
+          "text": "我照说明书第 3 步装，接头这里渗水：[截图]"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "15:01",
-          "text": "这个我搜过，说是要缠生料带，我缠了还是漏。型号是 XX-200。",
-          "html": "这个我搜过，说是要缠生料带，我缠了还是漏。型号是 XX-200。"
+          "text": "这个我搜过，说是要缠生料带，我缠了还是漏。型号是 XX-200。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "15:03",
-          "text": "那个垫圈装反了，翻一面就行",
-          "html": "那个垫圈装反了，翻一面就行"
+          "text": "那个垫圈装反了，翻一面就行"
         }
       ],
       "explanationHtml": "<div>\n<p>问之前过一遍</p>\n<ul>\n<li>说明书翻了吗？</li>\n<li>搜过了吗？</li>\n<li>常见问题那页看了吗？</li>\n</ul>\n<p>这三样都做过，再把做过的写进问题里，回你的人会快很多。</p>\n</div>"
@@ -1984,29 +1791,25 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "19:00",
-          "text": "家里突然全黑了！肯定是被偷电了！",
-          "html": "家里突然全黑了！肯定是被偷电了！"
+          "text": "家里突然全黑了！肯定是被偷电了！"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "19:01",
-          "text": "是邻居干的？还是有人把电表动了？",
-          "html": "是邻居干的？还是有人把电表动了？"
+          "text": "是邻居干的？还是有人把电表动了？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "19:02",
-          "text": "我要报警！",
-          "html": "我要报警！"
+          "text": "我要报警！"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "19:03",
-          "text": "兄弟，你家跳闸了。",
-          "html": "兄弟，你家跳闸了。"
+          "text": "兄弟，你家跳闸了。"
         }
       ],
       "explanationHtml": "<div>\n<p><strong>奥卡姆剃刀</strong>是很老的一个想问题的办法。下面这句拉丁文常被算到奥卡姆头上，其实是 John Punch 1639 年的说法。奥卡姆自己说的更接近「如无必要，勿假定繁多」。</p>\n<blockquote style=\"border-left: 3px solid #666; padding-left: 1rem; margin: 1rem 0; font-style: italic;\">如无必要，勿增实体。</blockquote>\n<ul>\n<li>先查简单的错，别上来就想阴谋。</li>\n<li>能少一个变量，就少一个。</li>\n<li>从最可能的原因开始排查。</li>\n</ul>\n</div>"
@@ -2018,22 +1821,19 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "19:00",
-          "text": "家里电视突然没声音了！",
-          "html": "家里电视突然没声音了！"
+          "text": "家里电视突然没声音了！"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "19:01",
-          "text": "先看下，静音键是不是按了？",
-          "html": "先看下，静音键是不是按了？"
+          "text": "先看下，静音键是不是按了？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "19:02",
-          "text": "好了，谢谢…",
-          "html": "好了，谢谢…"
+          "text": "好了，谢谢…"
         }
       ],
       "explanationHtml": "<div>\n<p><strong>平时怎么用</strong></p>\n<ul>\n<li><strong>查毛病</strong>，先看最常见的，插头、开关、重启。</li>\n<li><strong>等回复</strong>，对方没回，多半只是在忙。</li>\n<li><strong>看病</strong>，医学院有句老话，听到马蹄声先想马，别想斑马。</li>\n</ul>\n</div>"
@@ -2060,28 +1860,24 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "12:00",
-          "text": "这家店肯定用地沟油！",
-          "html": "这家店肯定用地沟油！"
+          "text": "这家店肯定用地沟油！"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "12:01",
-          "text": "有什么证据吗？",
-          "html": "有什么证据吗？"
+          "text": "有什么证据吗？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "12:02",
-          "text": "要什么证据？你去证明他没用地沟油啊！",
-          "html": "要什么证据？你去证明他没用地沟油啊！"
+          "text": "要什么证据？你去证明他没用地沟油啊！"
         },
         {
           "name": "问题",
           "time": "12:03",
           "text": "谁说的谁拿证据。让别人证明一件事没发生，这要求没道理。",
-          "html": "谁说的谁拿证据。让别人证明一件事没发生，这要求没道理。",
           "tone": "meta"
         }
       ],
@@ -2094,22 +1890,19 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "12:00",
-          "text": "我在这家店吃完当天就拉肚子，同去的两个人也是，时间都对得上：",
-          "html": "我在这家店吃完当天就拉肚子，同去的两个人也是，时间都对得上："
+          "text": "我在这家店吃完当天就拉肚子，同去的两个人也是，时间都对得上："
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "12:01",
-          "text": "[付款记录] [聊天记录]",
-          "html": "[付款记录] [聊天记录]"
+          "text": "[付款记录] [聊天记录]"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "12:03",
-          "text": "你把时间线列出来，这样就能好好聊了。",
-          "html": "你把时间线列出来，这样就能好好聊了。"
+          "text": "你把时间线列出来，这样就能好好聊了。"
         }
       ],
       "explanationHtml": "<div>\n<p><strong>怎么用</strong></p>\n<ul>\n<li><strong>自己下结论时</strong>，把证据一起贴上。</li>\n<li><strong>被人指控时</strong>，客气地请他拿出证据。</li>\n<li><strong>对方拿不出来</strong>，就不用费劲去驳了。</li>\n</ul>\n</div>"
@@ -2136,28 +1929,24 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "21:00",
-          "text": "喝热水治百病，什么毛病都能喝好",
-          "html": "喝热水治百病，什么毛病都能喝好"
+          "text": "喝热水治百病，什么毛病都能喝好"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "21:01",
-          "text": "啥？？你认真的？？",
-          "html": "啥？？你认真的？？"
+          "text": "啥？？你认真的？？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "21:02",
-          "text": "……我玩梗呢，你不会真以为我信这个吧？",
-          "html": "……我玩梗呢，你不会真以为我信这个吧？"
+          "text": "……我玩梗呢，你不会真以为我信这个吧？"
         },
         {
           "name": "坡定律",
           "time": "21:03",
           "text": "不加表情或者 /s，反讽和极端观点看起来一模一样。",
-          "html": "不加表情或者 /s，反讽和极端观点看起来一模一样。",
           "tone": "meta"
         }
       ],
@@ -2170,15 +1959,13 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "21:00",
-          "text": "喝热水治百病 /s",
-          "html": "喝热水治百病 /s"
+          "text": "喝热水治百病 /s"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "21:01",
-          "text": "哈哈哈，差点被你骗了",
-          "html": "哈哈哈，差点被你骗了"
+          "text": "哈哈哈，差点被你骗了"
         }
       ],
       "explanationHtml": "<div>\n<p><strong>怎么避免</strong></p>\n<ul>\n<li>加个表情，让人看出语气。</li>\n<li>反讽结尾加个 <code>/s</code>。</li>\n<li>加个狗头。</li>\n<li>拿不准别人什么意思，就先问。</li>\n</ul>\n</div>"
@@ -2205,27 +1992,23 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "上午 10:00",
-          "text": "震惊！科学家证实喝水致癌！快转给家里人！",
-          "html": "震惊！科学家证实喝水致癌！快转给家里人！"
+          "text": "震惊！科学家证实喝水致癌！快转给家里人！"
         },
         {
           "character": "tail",
           "name": "尾巴",
           "time": "上午 10:01",
-          "text": "天哪！已转！",
-          "html": "天哪！已转！"
+          "text": "天哪！已转！"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "下午 3:00",
-          "text": "[花 5 小时写了 3000 字辟谣，引了 12 篇论文]",
-          "html": "[花 5 小时写了 3000 字辟谣，引了 12 篇论文]"
+          "text": "[花 5 小时写了 3000 字辟谣，引了 12 篇论文]"
         },
         {
           "name": "结果",
           "text": "谣言 10 万+，辟谣那篇阅读 203",
-          "html": "谣言 10 万+，辟谣那篇阅读 203",
           "tone": "bad"
         }
       ],
@@ -2238,15 +2021,13 @@ const laws: Law[] = [
           "character": "domino",
           "name": "多米诺",
           "time": "上午 10:05",
-          "text": "原论文有链接吗？哪位科学家？发在哪？",
-          "html": "原论文有链接吗？哪位科学家？发在哪？"
+          "text": "原论文有链接吗？哪位科学家？发在哪？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "上午 10:10",
-          "text": "......（沉默）",
-          "html": "......（沉默）"
+          "text": "......（沉默）"
         }
       ],
       "explanationHtml": "<div>\n<p><strong>碰到胡说怎么办</strong></p>\n<ul>\n<li><strong>先要出处</strong>。让说的人自己证明。</li>\n<li><strong>别帮着传</strong>。转发去骂也是在帮它传。</li>\n<li><strong>挑着驳</strong>。每一条都去驳，你会累死。</li>\n<li><strong>用现成的</strong>。已经有人辟过的，直接贴链接。</li>\n</ul>\n</div>"
@@ -2273,22 +2054,19 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "11:00",
-          "text": "电饭煲煮饭要放多少水？",
-          "html": "电饭煲煮饭要放多少水？"
+          "text": "电饭煲煮饭要放多少水？"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "11:01",
-          "text": "……",
-          "html": "……"
+          "text": "……"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "11:02",
-          "text": "这个搜一下，第一条就是答案。",
-          "html": "这个搜一下，第一条就是答案。"
+          "text": "这个搜一下，第一条就是答案。"
         }
       ],
       "explanationHtml": "<div>\n<p><strong>搜索引擎比人有耐心</strong></p>\n<p>基础问题大多早就有人问过、答过。你去问一个能直接搜到的问题，要搭进两个人的时间。你在这头干等，对方在那头打字。</p>\n<p>STFW 和 RTFM（Read The F***ing Manual）是一家人。一个让你搜网页，一个让你翻手册，意思都是先自己动手。这样问得也快。</p>\n</div>"
@@ -2300,15 +2078,13 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "11:00",
-          "text": "我想煮两个人的饭，搜了说水要没过米一指，但我按这个放，煮出来还是夹生，是水少了还是锅的问题？",
-          "html": "我想煮两个人的饭，搜了说水要没过米一指，但我按这个放，煮出来还是夹生，是水少了还是锅的问题？"
+          "text": "我想煮两个人的饭，搜了说水要没过米一指，但我按这个放，煮出来还是夹生，是水少了还是锅的问题？"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "11:02",
-          "text": "一指是从米面算的，不是从锅底。你下次把手平放在米上，水到第一个指节。",
-          "html": "一指是从米面算的，不是从锅底。你下次把手平放在米上，水到第一个指节。"
+          "text": "一指是从米面算的，不是从锅底。你下次把手平放在米上，水到第一个指节。"
         }
       ],
       "explanationHtml": "<div>\n<p><strong>把你试过的写出来</strong></p>\n<p>说一句「我搜过 XXX，按这个做了，结果还是不对」，对方马上知道你卡在哪，也愿意多花点时间帮你。</p>\n<p>上面这个问题，搜一次拿到「一指」的说法，试了发现不对，再来问。答的人一句话就能说到点上。</p>\n</div>"
@@ -2335,22 +2111,19 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "10:00",
-          "text": "洗衣机报 E3，有人遇到过吗？",
-          "html": "洗衣机报 E3，有人遇到过吗？"
+          "text": "洗衣机报 E3，有人遇到过吗？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "10:20",
-          "text": "没事了，我自己搞定了！",
-          "html": "没事了，我自己搞定了！"
+          "text": "没事了，我自己搞定了！"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "10:21",
-          "text": "怎么搞定的？？我家的报错跟你一模一样！",
-          "html": "怎么搞定的？？我家的报错跟你一模一样！"
+          "text": "怎么搞定的？？我家的报错跟你一模一样！"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">DenverCoder9</h3>\n<p>这个名字出自 <a href=\"https://xkcd.com/979/\" target=\"_blank\">xkcd 979</a>。漫画里有人搜了一晚上，终于找到一个一模一样的问题，帖子停在 2003 年，提问人 DenverCoder9 只回了一句「搞定了」。</p>\n<p>你只回一句「已解决」，这个帖子就会一直挂在搜索结果里。后面搜到它的人点进来，什么也拿不到。</p>\n</div>"
@@ -2362,15 +2135,13 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "10:00",
-          "text": "洗衣机报 E3，有人遇到过吗？",
-          "html": "洗衣机报 E3，有人遇到过吗？"
+          "text": "洗衣机报 E3，有人遇到过吗？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "10:20",
-          "text": "更新，解决了。是门没关严，把门往里按一下再启动就行。后面遇到的可以试试。",
-          "html": "更新，解决了。是门没关严，把门往里按一下再启动就行。后面遇到的可以试试。"
+          "text": "更新，解决了。是门没关严，把门往里按一下再启动就行。后面遇到的可以试试。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">写两句就够</h3>\n<p>动了哪个地方、按了哪一步，写两句就行。几年后有人半夜搜到这个帖子，能少熬一晚上。</p>\n<p>办法后来证明是错的也没关系，回来补一句「这个办法后来又出问题了」，照样有用。</p>\n</div>"
@@ -2397,15 +2168,13 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "07:40",
-          "text": "救命啊！！！谁来帮帮我！！！家里发大水了！急急急在线等！！！",
-          "html": "救命啊！！！谁来帮帮我！！！家里发大水了！急急急在线等！！！"
+          "text": "救命啊！！！谁来帮帮我！！！家里发大水了！急急急在线等！！！"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "08:30",
-          "text": "（已读不回）",
-          "html": "（已读不回）"
+          "text": "（已读不回）"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">喊得越响，越没人理</h3>\n<p>紧急、跪求、救命，这些词在小区群、家长群、二手群里天天有人喊，大家早就看麻了。标题里全是感叹号，正文里一句有用的都没有，看的人只能读出一个意思，<strong>你觉得自己的时间更值钱</strong>。</p>\n<p>把问题写清楚，比喊十遍救命管用。</p>\n</div>"
@@ -2417,15 +2186,13 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "07:40",
-          "text": "[3 号楼 402] 厨房水管接口漏水，水往楼下渗，总阀已经关了，求物业来看",
-          "html": "[3 号楼 402] 厨房水管接口漏水，水往楼下渗，总阀已经关了，求物业来看"
+          "text": "[3 号楼 402] 厨房水管接口漏水，水往楼下渗，总阀已经关了，求物业来看"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "07:42",
-          "text": "看到了，师傅十分钟到。先把插座那边的电断了。",
-          "html": "看到了，师傅十分钟到。先把插座那边的电断了。"
+          "text": "看到了，师傅十分钟到。先把插座那边的电断了。"
         }
       ],
       "explanationHtml": "<div>\n<p><strong>标题写清哪里坏了</strong></p>\n<p>好标题写两件事，<strong>哪里坏了，坏成什么样</strong>。上面这条写了哪栋哪户、哪里漏、阀门关没关，懂的人扫一眼就知道该不该点进去。</p>\n<p>真的急，就直接打电话给物业。群里喊得再响，也没人欠你一个马上回复。</p>\n</div>"
@@ -2452,29 +2219,25 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "16:00",
-          "text": "他说「这篇稿子还能再改改」，意思就是写得烂呗。",
-          "html": "他说「这篇稿子还能再改改」，意思就是写得烂呗。"
+          "text": "他说「这篇稿子还能再改改」，意思就是写得烂呗。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "16:01",
-          "text": "他原话是这么说的？",
-          "html": "他原话是这么说的？"
+          "text": "他原话是这么说的？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "16:01",
-          "text": "差不多，反正就是挑刺。",
-          "html": "差不多，反正就是挑刺。"
+          "text": "差不多，反正就是挑刺。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "16:02",
-          "text": "「还能再改改」也可能是说方向对、细节还能修。你直接挑了最坏的那个意思。",
-          "html": "「还能再改改」也可能是说方向对、细节还能修。你直接挑了最坏的那个意思。"
+          "text": "「还能再改改」也可能是说方向对、细节还能修。你直接挑了最坏的那个意思。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">谁来决定怎么读</h3>\n<p>同一句话能读出好几种意思。屏幕上看不见表情，也听不见语气，人很容易往最坏的方向去补。</p>\n<p>善意原则也没让你当老好人。反驳之前，先把对方的话还原成一个正常人会说的话。还原不出来，就问一句。</p>\n</div>"
@@ -2486,22 +2249,19 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "16:00",
-          "text": "他说稿子还能再改改，我不太确定是指结构还是措辞。",
-          "html": "他说稿子还能再改改，我不太确定是指结构还是措辞。"
+          "text": "他说稿子还能再改改，我不太确定是指结构还是措辞。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "16:01",
-          "text": "直接问呗，你指的是结构还是措辞？",
-          "html": "直接问呗，你指的是结构还是措辞？"
+          "text": "直接问呗，你指的是结构还是措辞？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "16:05",
-          "text": "问了，他说是措辞。我白气一场。",
-          "html": "问了，他说是措辞。我白气一场。"
+          "text": "问了，他说是措辞。我白气一场。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">问一句就清楚了</h3>\n<p>把心里那句「他什么意思」换成问对方「你指的是哪一块」，花一句话，就不用在心里演三集电视剧。</p>\n<p>生闷气的是你自己，这一句话最先省下的也是你的力气。</p>\n</div>"
@@ -2528,36 +2288,31 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "18:00",
-          "text": "关于周末那个事，我这边有一些不太成熟的想法，可能也不一定对，就是随便说说，你要是有空我们可以找个时间聊一下，当然你不方便也没关系。",
-          "html": "关于周末那个事，我这边有一些不太成熟的想法，可能也不一定对，就是随便说说，你要是有空我们可以找个时间聊一下，当然你不方便也没关系。"
+          "text": "关于周末那个事，我这边有一些不太成熟的想法，可能也不一定对，就是随便说说，你要是有空我们可以找个时间聊一下，当然你不方便也没关系。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "18:02",
-          "text": "……所以是什么事？",
-          "html": "……所以是什么事？"
+          "text": "……所以是什么事？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "18:02",
-          "text": "就是出去玩的事。",
-          "html": "就是出去玩的事。"
+          "text": "就是出去玩的事。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "18:03",
-          "text": "去哪儿？",
-          "html": "去哪儿？"
+          "text": "去哪儿？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "18:04",
-          "text": "哦，我还没想。",
-          "html": "哦，我还没想。"
+          "text": "哦，我还没想。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">四条准则</h3>\n<ul>\n<li><strong>量</strong>。该说的一次说完，别挤牙膏。</li>\n<li><strong>质</strong>。没把握的标出来，别混在确定的里面。</li>\n<li><strong>关系</strong>。问什么答什么。</li>\n<li><strong>方式</strong>。别绕，一个词能说完的事别用三个从句。</li>\n</ul>\n<p>哲学家格莱斯（H. P. Grice）把合作对话拆成了这四条。上面那段对话四条全踩了，聊了五句，去哪儿还是没定。</p>\n</div>"
@@ -2569,22 +2324,19 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "18:00",
-          "text": "周末出去玩我还没定去哪儿，缺你一句想去山里还是海边。今晚给你，可以吗？",
-          "html": "周末出去玩我还没定去哪儿，缺你一句想去山里还是海边。今晚给你，可以吗？"
+          "text": "周末出去玩我还没定去哪儿，缺你一句想去山里还是海边。今晚给你，可以吗？"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "18:02",
-          "text": "可以。我想去山里。",
-          "html": "可以。我想去山里。"
+          "text": "可以。我想去山里。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "18:03",
-          "text": "那就山里，定了。",
-          "html": "那就山里，定了。"
+          "text": "那就山里，定了。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">少让对方猜</h3>\n<p>「不太成熟的想法」「随便说说」这种开头，听着谦虚，可哪里没把握，对方还得自己去猜。</p>\n<p>哪一段没把握，就直接说哪一段。上面这条写了缺什么、什么时候给，对方回一句就能接上。</p>\n</div>"
@@ -2618,22 +2370,19 @@ const laws: Law[] = [
           "character": "bot327",
           "name": "群友",
           "time": "21:31",
-          "text": "哈哈哈哈原来你是这么想的",
-          "html": "哈哈哈哈原来你是这么想的"
+          "text": "哈哈哈哈原来你是这么想的"
         },
         {
           "character": "tail",
           "name": "尾巴",
           "time": "21:32",
-          "text": "……那段是我跟你私下说的。",
-          "html": "……那段是我跟你私下说的。"
+          "text": "……那段是我跟你私下说的。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "21:32",
-          "text": "我就发个乐子。",
-          "html": "我就发个乐子。"
+          "text": "我就发个乐子。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">听的人换了，意思也跟着换</h3>\n<p>语境崩塌（context collapse）说的是一句话原本只说给几个人听，后来被放到一大群人面前，听的人换了，意思也跟着变。</p>\n<p>截图最容易出事。前后文、语气、你当时为什么这么说，全被截掉了，只剩下最容易被误读的那几行。</p>\n</div>"
@@ -2645,22 +2394,19 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "21:28",
-          "text": "这段对话挺有意思，我能发群里吗？",
-          "html": "这段对话挺有意思，我能发群里吗？"
+          "text": "这段对话挺有意思，我能发群里吗？"
         },
         {
           "character": "tail",
           "name": "尾巴",
           "time": "21:29",
-          "text": "别发原话，你可以说「有人吐槽过这个」，别带我名字。",
-          "html": "别发原话，你可以说「有人吐槽过这个」，别带我名字。"
+          "text": "别发原话，你可以说「有人吐槽过这个」，别带我名字。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "21:30",
-          "text": "行，那我改一下。",
-          "html": "行，那我改一下。"
+          "text": "行，那我改一下。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">转发前问一句</h3>\n<p>先问对方能不能发，再去掉名字和能认出是谁的细节。这几步做完再发，基本不会出事。</p>\n<p>私聊里说的话，默认就只给你一个人听。</p>\n</div>"
@@ -2687,36 +2433,31 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "10:00",
-          "text": "（60 秒语音）",
-          "html": "（60 秒语音）"
+          "text": "（60 秒语音）"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "10:01",
-          "text": "（58 秒语音）",
-          "html": "（58 秒语音）"
+          "text": "（58 秒语音）"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "10:02",
-          "text": "（60 秒语音）",
-          "html": "（60 秒语音）"
+          "text": "（60 秒语音）"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "10:05",
-          "text": "我在上班，能不能打字。",
-          "html": "我在上班，能不能打字。"
+          "text": "我在上班，能不能打字。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "10:06",
-          "text": "打字太慢了。",
-          "html": "打字太慢了。"
+          "text": "打字太慢了。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">省事的是谁</h3>\n<p>麦克卢汉的原意要重得多。他说媒介本身会改变人怎么感知、社会怎么组织，内容只是装在里面的东西。放到群聊里，可以借他的话推一步，你挑的发送方式，也在替你说话。这一步是推论，他没这么说过。</p>\n<p>发语音，省的是你整理的工夫，费的是对方听的工夫。不方便外放，没听清要重听，过后想找还搜不到，这些都落在对方头上。</p>\n<p>三条语音你录得很快，对方得花三分钟听完。</p>\n</div>"
@@ -2728,22 +2469,19 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "10:00",
-          "text": "方便语音吗？大概两分钟，讲周末安排的事。",
-          "html": "方便语音吗？大概两分钟，讲周末安排的事。"
+          "text": "方便语音吗？大概两分钟，讲周末安排的事。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "10:02",
-          "text": "在上班，打字吧。",
-          "html": "在上班，打字吧。"
+          "text": "在上班，打字吧。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "10:03",
-          "text": "行，我列成三条发你。",
-          "html": "行，我列成三条发你。"
+          "text": "行，我列成三条发你。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">先问一句方便吗</h3>\n<p>急事打电话，复杂的事打字，要反复对的事写下来。方式选错了，内容再好也送不到对方手里。</p>\n<p>非发语音不可，先问一句「方便听吗」，两秒钟的事。</p>\n</div>"
@@ -2770,29 +2508,25 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "19:40",
-          "text": "周末来帮忙搬个家呗？",
-          "html": "周末来帮忙搬个家呗？"
+          "text": "周末来帮忙搬个家呗？"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "19:42",
-          "text": "这周有点忙，可能……要看情况，也不一定，我到时候再说？",
-          "html": "这周有点忙，可能……要看情况，也不一定，我到时候再说？"
+          "text": "这周有点忙，可能……要看情况，也不一定，我到时候再说？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "19:42",
-          "text": "那我算你来了啊。",
-          "html": "那我算你来了啊。"
+          "text": "那我算你来了啊。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "19:43",
-          "text": "……",
-          "html": "……"
+          "text": "……"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">含糊的拒绝会被当成答应</h3>\n<p>「看情况」「再说吧」，对方听到的常常是「有戏」。你觉得自己留了余地，对方已经开始等你了。</p>\n<p>编理由还有个麻烦，对方会帮你把理由解决掉。「忙？那换个时间。」你只好再编一个。</p>\n</div>"
@@ -2804,22 +2538,19 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "19:40",
-          "text": "周末来帮忙搬个家呗？",
-          "html": "周末来帮忙搬个家呗？"
+          "text": "周末来帮忙搬个家呗？"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "19:41",
-          "text": "这周不去了，我想歇一天。",
-          "html": "这周不去了，我想歇一天。"
+          "text": "这周不去了，我想歇一天。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "19:41",
-          "text": "行，那下次。",
-          "html": "行，那下次。"
+          "text": "行，那下次。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">说完就完了</h3>\n<p>拒绝用不着交代原因。一个明确的「不」，对方马上就能去找别人，比一个随时会被推翻的理由省事。</p>\n<p>关系近的话，可以补一句你能帮上的，比如「这周不行，下周三可以帮你拉一趟」。帮不上就别补。</p>\n</div>"
@@ -2847,29 +2578,25 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "09:02",
-          "text": "（回复全部）收到，谢谢！",
-          "html": "（回复全部）收到，谢谢！"
+          "text": "（回复全部）收到，谢谢！"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "09:03",
-          "text": "（回复全部）好的，收到。",
-          "html": "（回复全部）好的，收到。"
+          "text": "（回复全部）好的，收到。"
         },
         {
           "character": "tail",
           "name": "尾巴",
           "time": "09:04",
-          "text": "（回复全部）收到。",
-          "html": "（回复全部）收到。"
+          "text": "（回复全部）收到。"
         },
         {
           "character": "bot327",
           "name": "群友",
           "time": "09:04",
-          "text": "（回复全部）我也收到了。",
-          "html": "（回复全部）我也收到了。"
+          "text": "（回复全部）我也收到了。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">一句收到，三十条通知</h3>\n<p>点一次「回复全部」，列表里每个人都会多一条通知。三十个人的列表，大家轮流说一遍收到，就是三十条。</p>\n<p>真正要紧的那封回复，就埋在这一堆收到里了。</p>\n</div>"
@@ -2881,15 +2608,13 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "09:00",
-          "text": "（只回发件人）收到，周四前给你初稿。",
-          "html": "（只回发件人）收到，周四前给你初稿。"
+          "text": "（只回发件人）收到，周四前给你初稿。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "09:05",
-          "text": "（只在原邮件里补充）时间我改在附件第三页了。",
-          "html": "（只在原邮件里补充）时间我改在附件第三页了。"
+          "text": "（只在原邮件里补充）时间我改在附件第三页了。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">两个按钮</h3>\n<p>「回复」只发给发件人，「回复全部」会发给所有人。点之前看一眼收件人那栏，一秒钟。</p>\n<p>有进展要让所有人知道，就在原邮件里补一句，或者发一封汇总，别让三十个人各回一句。</p>\n</div>"
@@ -2917,43 +2642,37 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "20:00",
-          "text": "在吗",
-          "html": "在吗"
+          "text": "在吗"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "20:00",
-          "text": "有个事",
-          "html": "有个事"
+          "text": "有个事"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "20:01",
-          "text": "就是那个",
-          "html": "就是那个"
+          "text": "就是那个"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "20:01",
-          "text": "算了",
-          "html": "算了"
+          "text": "算了"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "20:02",
-          "text": "其实也没什么",
-          "html": "其实也没什么"
+          "text": "其实也没什么"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "20:03",
-          "text": "……你一次说完。",
-          "html": "……你一次说完。"
+          "text": "……你一次说完。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">每条都会响一下</h3>\n<p>每发一条，对方的手机就响一次。七条消息，就是把人打断七次。</p>\n<p>一句话拆成七段，对方得等你全发完，才知道这事急不急。</p>\n</div>"
@@ -2965,22 +2684,19 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "20:00",
-          "text": "有个事想确认一下，周六聚会几点到？我这边要订票，今天得定下来。",
-          "html": "有个事想确认一下，周六聚会几点到？我这边要订票，今天得定下来。"
+          "text": "有个事想确认一下，周六聚会几点到？我这边要订票，今天得定下来。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "20:02",
-          "text": "两点，我先到。",
-          "html": "两点，我先到。"
+          "text": "两点，我先到。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "20:03",
-          "text": "好，那我订一点半的。",
-          "html": "好，那我订一点半的。"
+          "text": "好，那我订一点半的。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">想好了再发</h3>\n<p>发之前想一下，对方要回什么，需要知道哪些事，这事急不急。想清楚了，一条发完。</p>\n<p>内容真的长到要分开发，就标上序号，让对方知道后面还有几条。</p>\n</div>"
@@ -3014,21 +2730,18 @@ const laws: Law[] = [
           "character": "tail",
           "name": "尾巴",
           "time": "10:02",
-          "text": "……这是咖啡车的老客群。",
-          "html": "……这是咖啡车的老客群。"
+          "text": "……这是咖啡车的老客群。"
         },
         {
           "character": "bot327",
           "name": "群友",
           "time": "10:02",
-          "text": "一样的一样的，都是人脉。",
-          "html": "一样的一样的，都是人脉。"
+          "text": "一样的一样的，都是人脉。"
         },
         {
           "name": "系统提示",
           "time": "10:03",
-          "text": "「群友」已被移出群聊",
-          "html": "「群友」已被移出群聊"
+          "text": "「群友」已被移出群聊"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">先看看大家怎么聊</h3>\n<p>Lurk moar 是早年论坛的黑话，意思是先潜水，多看几天，别急着发言。老成员这么说，是想让新人先摸清这个群在聊什么。</p>\n<p>群里多少人、彼此什么关系、哪些话题不碰、玩笑开到什么程度，都在聊天记录里。不看就开口，很容易一句话踩到别人。</p>\n</div>"
@@ -3040,22 +2753,19 @@ const laws: Law[] = [
           "character": "bot327",
           "name": "群友",
           "time": "10:01",
-          "text": "前两天看大家在聊豆子，我常去城南那家烘得偏深，不知道是不是一个路子。",
-          "html": "前两天看大家在聊豆子，我常去城南那家烘得偏深，不知道是不是一个路子。"
+          "text": "前两天看大家在聊豆子，我常去城南那家烘得偏深，不知道是不是一个路子。"
         },
         {
           "character": "tail",
           "name": "尾巴",
           "time": "10:03",
-          "text": "那家我也去过，深烘做得稳。",
-          "html": "那家我也去过，深烘做得稳。"
+          "text": "那家我也去过，深烘做得稳。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "10:04",
-          "text": "欢迎，正好缺个喝深烘的。",
-          "html": "欢迎，正好缺个喝深烘的。"
+          "text": "欢迎，正好缺个喝深烘的。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">潜水也算在场</h3>\n<p>看上三天，大概就知道这个群在聊什么、谁常说话、什么话有人接。然后挑一个具体的话题开口，比十行自我介绍管用。</p>\n<p>老成员也一样，换了个群，就重新潜一次。</p>\n</div>"
@@ -3082,29 +2792,25 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "09:00",
-          "text": "这个防火门天天关着，太碍事了，我拿砖头顶上。",
-          "html": "这个防火门天天关着，太碍事了，我拿砖头顶上。"
+          "text": "这个防火门天天关着，太碍事了，我拿砖头顶上。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "09:01",
-          "text": "你知道这道门是干什么的吗？",
-          "html": "你知道这道门是干什么的吗？"
+          "text": "你知道这道门是干什么的吗？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "09:02",
-          "text": "不知道，但看着挺多余。",
-          "html": "不知道，但看着挺多余。"
+          "text": "不知道，但看着挺多余。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "09:03",
-          "text": "那是防火门。楼下上次冒烟，就是靠它把烟挡在楼梯间的。",
-          "html": "那是防火门。楼下上次冒烟，就是靠它把烟挡在楼梯间的。"
+          "text": "那是防火门。楼下上次冒烟，就是靠它把烟挡在楼梯间的。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">先弄明白，再动手</h3>\n<p>切斯特顿讲过一个比方。路上有道栅栏，你不知道它为什么在那儿，就先别拆。等你弄清楚它拦的是什么，再决定拆不拆。</p>\n<p>很多看着多余的规矩，是出过一次事才定下来的。上面那道防火门，就是一次冒烟换来的。</p>\n</div>"
@@ -3116,22 +2822,19 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "09:00",
-          "text": "这道防火门一直关着，我想拿砖头顶住，先确认一下它是干什么的。",
-          "html": "这道防火门一直关着，我想拿砖头顶住，先确认一下它是干什么的。"
+          "text": "这道防火门一直关着，我想拿砖头顶住，先确认一下它是干什么的。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "09:01",
-          "text": "挡烟的。楼道里一旦起火，烟比人跑得快。",
-          "html": "挡烟的。楼道里一旦起火，烟比人跑得快。"
+          "text": "挡烟的。楼道里一旦起火，烟比人跑得快。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "09:02",
-          "text": "那不动了，我把门口的箱子挪开。",
-          "html": "那不动了，我把门口的箱子挪开。"
+          "text": "那不动了，我把门口的箱子挪开。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">说得清才能改</h3>\n<p>你能说清它在防什么、现在还用不用得着，再去动它。</p>\n<p>说不清就先留着。别人交过的学费，你没必要再交一遍。</p>\n</div>"
@@ -3159,36 +2862,31 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "10:12",
-          "text": "他又迟到了，这人就是不靠谱。",
-          "html": "他又迟到了，这人就是不靠谱。"
+          "text": "他又迟到了，这人就是不靠谱。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "10:13",
-          "text": "他上次迟到是什么原因？",
-          "html": "他上次迟到是什么原因？"
+          "text": "他上次迟到是什么原因？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "10:13",
-          "text": "不知道，反正经常迟。",
-          "html": "不知道，反正经常迟。"
+          "text": "不知道，反正经常迟。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "10:14",
-          "text": "你上周迟到那次，是因为地铁故障吧。",
-          "html": "你上周迟到那次，是因为地铁故障吧。"
+          "text": "你上周迟到那次，是因为地铁故障吧。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "10:14",
-          "text": "那不一样。",
-          "html": "那不一样。"
+          "text": "那不一样。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">两套标准</h3>\n<p>看别人出错，人习惯怪他的性格。看自己出错，就怪路上堵、事情多。心理学管这个叫基本归因错误。</p>\n<p>麻烦在于，一旦你认定一个人不靠谱，他后面做什么，你都会往这上面套。</p>\n</div>"
@@ -3200,22 +2898,19 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "10:12",
-          "text": "他又迟到了，是不是路上出什么事了？",
-          "html": "他又迟到了，是不是路上出什么事了？"
+          "text": "他又迟到了，是不是路上出什么事了？"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "10:13",
-          "text": "刚问了，孩子学校临时开会。",
-          "html": "刚问了，孩子学校临时开会。"
+          "text": "刚问了，孩子学校临时开会。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "10:14",
-          "text": "那没事，我把开始时间往后挪十分钟。",
-          "html": "那没事，我把开始时间往后挪十分钟。"
+          "text": "那没事，我把开始时间往后挪十分钟。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">先问一句发生了什么</h3>\n<p>用不着你多宽容。下结论之前，先问一句「他遇到什么事了」。</p>\n<p>多数时候答案是堵车、孩子有事、身体不舒服，和你自己迟到时的理由差不多。</p>\n</div>"
@@ -3242,29 +2937,25 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "16:20",
-          "text": "我查了，这家店确实不行，差评一堆。",
-          "html": "我查了，这家店确实不行，差评一堆。"
+          "text": "我查了，这家店确实不行，差评一堆。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "16:21",
-          "text": "你怎么查的？",
-          "html": "你怎么查的？"
+          "text": "你怎么查的？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "16:21",
-          "text": "搜「某某店 差评」。",
-          "html": "搜「某某店 差评」。"
+          "text": "搜「某某店 差评」。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "16:22",
-          "text": "……你搜「某某店 好评」试试。",
-          "html": "……你搜「某某店 好评」试试。"
+          "text": "……你搜「某某店 好评」试试。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">搜什么，就看到什么</h3>\n<p>搜索框里加上「差评」两个字，好评就全被筛掉了。这样查到的，只会是你想要的那些。</p>\n<p>确认偏误难就难在你确实查了，也确实看到了证据，只是另一半你没去看。</p>\n</div>"
@@ -3276,22 +2967,19 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "16:20",
-          "text": "我搜了这家店的差评和好评，差评集中在等位，好评集中在出品。",
-          "html": "我搜了这家店的差评和好评，差评集中在等位，好评集中在出品。"
+          "text": "我搜了这家店的差评和好评，差评集中在等位，好评集中在出品。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "16:21",
-          "text": "那看你能不能接受等位。",
-          "html": "那看你能不能接受等位。"
+          "text": "那看你能不能接受等位。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "16:22",
-          "text": "能，那我订了。",
-          "html": "能，那我订了。"
+          "text": "能，那我订了。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">专门去找反例</h3>\n<p>有个简单的办法自查。搜出来的东西全都支持你，多半是搜的方式有问题。</p>\n<p>更稳的做法是先把结论写下来，再去找能推翻它的证据。找了一圈没找到，这个结论才站得住。</p>\n</div>"
@@ -3319,22 +3007,19 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "07:30",
-          "text": "我看了十个瘦下来的人，都是每天走一万步，所以走一万步就能瘦。",
-          "html": "我看了十个瘦下来的人，都是每天走一万步，所以走一万步就能瘦。"
+          "text": "我看了十个瘦下来的人，都是每天走一万步，所以走一万步就能瘦。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "07:31",
-          "text": "走了一万步但没瘦的，你看了几个？",
-          "html": "走了一万步但没瘦的，你看了几个？"
+          "text": "走了一万步但没瘦的，你看了几个？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "07:32",
-          "text": "……没看，也搜不到。",
-          "html": "……没看，也搜不到。"
+          "text": "……没看，也搜不到。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">没回来的那些</h3>\n<p>二战时有人统计返航飞机上的弹孔，一开始打算加固弹孔最密的地方。后来统计学家 Abraham Wald 提醒，这些都是飞回来的飞机，打中要害的那些根本没回来。</p>\n<p>网上的成功经验也一样，你读到的几乎都出自飞回来的那批。</p>\n</div>"
@@ -3346,15 +3031,13 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "07:30",
-          "text": "我找了十个瘦下来的，也问了三个每天走一万步没瘦的，差别在吃多少，不在走多少。",
-          "html": "我找了十个瘦下来的，也问了三个每天走一万步没瘦的，差别在吃多少，不在走多少。"
+          "text": "我找了十个瘦下来的，也问了三个每天走一万步没瘦的，差别在吃多少，不在走多少。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "07:31",
-          "text": "那结论就清楚了。",
-          "html": "那结论就清楚了。"
+          "text": "那结论就清楚了。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">问一句分母</h3>\n<p>听到「他们都是这么做的」，先问一句，这么做了没成的有多少。</p>\n<p>找不到这个数，那条经验就只能当故事听。</p>\n</div>"
@@ -3382,29 +3065,25 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "22:00",
-          "text": "这电影都看了一个小时了，虽然很难看，但都看这么久了……",
-          "html": "这电影都看了一个小时了，虽然很难看，但都看这么久了……"
+          "text": "这电影都看了一个小时了，虽然很难看，但都看这么久了……"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "22:01",
-          "text": "如果现在重新选，你还会看吗？",
-          "html": "如果现在重新选，你还会看吗？"
+          "text": "如果现在重新选，你还会看吗？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "22:02",
-          "text": "不会。",
-          "html": "不会。"
+          "text": "不会。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "22:03",
-          "text": "那这一个小时已经花掉了，接着看只会再花一个小时。",
-          "html": "那这一个小时已经花掉了，接着看只会再花一个小时。"
+          "text": "那这一个小时已经花掉了，接着看只会再花一个小时。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">花掉的拿不回来</h3>\n<p>沉没成本指已经花出去、怎么也收不回来的时间和钱。决定接下来做什么的时候，它不该算进去。</p>\n<p>可人最怕白忙一场，于是接着往里投，想证明之前没白费，结果亏得更多。</p>\n</div>"
@@ -3416,22 +3095,19 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "22:00",
-          "text": "这电影从开头就不行，我关了。",
-          "html": "这电影从开头就不行，我关了。"
+          "text": "这电影从开头就不行，我关了。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "22:01",
-          "text": "票钱白花了？",
-          "html": "票钱白花了？"
+          "text": "票钱白花了？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "22:02",
-          "text": "换来一个教训，下次先看十分钟再决定。比再坐一小时便宜。",
-          "html": "换来一个教训，下次先看十分钟再决定。比再坐一小时便宜。"
+          "text": "换来一个教训，下次先看十分钟再决定。比再坐一小时便宜。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">换个问法</h3>\n<p>问自己一句，今天从零开始，我还会选它吗。这么一问，已经花掉的那部分就不会掺进来了。</p>\n<p>答案是不会，就停下。花掉的时间和钱，你接着做也回不来。</p>\n</div>"
@@ -3459,29 +3135,25 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "15:00",
-          "text": "数据显示，每天喝牛奶的孩子成绩更好，所以喝牛奶能提高成绩。",
-          "html": "数据显示，每天喝牛奶的孩子成绩更好，所以喝牛奶能提高成绩。"
+          "text": "数据显示，每天喝牛奶的孩子成绩更好，所以喝牛奶能提高成绩。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "15:01",
-          "text": "也可能是家里条件好、有人管的孩子，才天天有牛奶喝。",
-          "html": "也可能是家里条件好、有人管的孩子，才天天有牛奶喝。"
+          "text": "也可能是家里条件好、有人管的孩子，才天天有牛奶喝。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "15:02",
-          "text": "……有区别吗？",
-          "html": "……有区别吗？"
+          "text": "……有区别吗？"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "15:03",
-          "text": "有。一个是牛奶让人成绩好，一个是条件好的孩子才喝牛奶。",
-          "html": "有。一个是牛奶让人成绩好，一个是条件好的孩子才喝牛奶。"
+          "text": "有。一个是牛奶让人成绩好，一个是条件好的孩子才喝牛奶。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">至少四种解释</h3>\n<p>两件事总是一起出现，可能是 A 导致 B，可能是 B 导致 A，可能是另一件事 C 同时带出了 A 和 B，也可能纯属巧合。</p>\n<p>上面的牛奶就是第二种的样子。看到一起出现就认定是因果，等于挑了最省事的那个解释，另外三个都没去排除。</p>\n</div>"
@@ -3493,15 +3165,13 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "15:00",
-          "text": "喝牛奶的孩子成绩高，但可能家里条件也更好。我按家庭条件分组再看看。",
-          "html": "喝牛奶的孩子成绩高，但可能家里条件也更好。我按家庭条件分组再看看。"
+          "text": "喝牛奶的孩子成绩高，但可能家里条件也更好。我按家庭条件分组再看看。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "15:01",
-          "text": "对，先看条件差不多的孩子里，喝和不喝有没有差别。",
-          "html": "对，先看条件差不多的孩子里，喝和不喝有没有差别。"
+          "text": "对，先看条件差不多的孩子里，喝和不喝有没有差别。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">怎么验证</h3>\n<p>能做对照实验就做。做不了，至少问自己三句。会不会反过来？有没有第三个因素？样本是不是自己挑出来的？</p>\n<p>相关只能告诉你往哪儿查，结论还得查完才有。</p>\n</div>"
@@ -3528,29 +3198,25 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "19:00",
-          "text": "他居然说吃饭别刷手机，意思就是说我不管孩子呗。",
-          "html": "他居然说吃饭别刷手机，意思就是说我不管孩子呗。"
+          "text": "他居然说吃饭别刷手机，意思就是说我不管孩子呗。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "19:01",
-          "text": "他原话是「吃饭时先别刷，孩子看着呢」。",
-          "html": "他原话是「吃饭时先别刷，孩子看着呢」。"
+          "text": "他原话是「吃饭时先别刷，孩子看着呢」。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "19:02",
-          "text": "那不还是一个意思。",
-          "html": "那不还是一个意思。"
+          "text": "那不还是一个意思。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "19:03",
-          "text": "差很多。他说的是吃饭这一会儿，没说你不带孩子。",
-          "html": "差很多。他说的是吃饭这一会儿，没说你不带孩子。"
+          "text": "差很多。他说的是吃饭这一会儿，没说你不带孩子。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">稻草人最好打</h3>\n<p>先把对方的观点换成一个谁都会反对的说法，再把它驳得体无完肤，这叫稻草人谬误。嘴上赢了，事情没谈成。</p>\n<p>很多时候人也不是故意的。你记住的，常常是自己生气时理解的那个版本。</p>\n</div>"
@@ -3562,29 +3228,25 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "19:00",
-          "text": "我理解你担心的是吃饭时各看各的，孩子没人说话，对吗？",
-          "html": "我理解你担心的是吃饭时各看各的，孩子没人说话，对吗？"
+          "text": "我理解你担心的是吃饭时各看各的，孩子没人说话，对吗？"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "19:01",
-          "text": "对，主要是吃饭这半小时。",
-          "html": "对，主要是吃饭这半小时。"
+          "text": "对，主要是吃饭这半小时。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "19:02",
-          "text": "那吃饭时手机放客厅，其他时间不管。",
-          "html": "那吃饭时手机放客厅，其他时间不管。"
+          "text": "那吃饭时手机放客厅，其他时间不管。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "19:03",
-          "text": "这个我能接受。",
-          "html": "这个我能接受。"
+          "text": "这个我能接受。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">先复述一遍</h3>\n<p>反驳之前先说一句「你的意思是……对吗？」。对方点头了，再开始反驳。</p>\n<p>复述的时候对方老摇头，多半是你还没听懂他在说什么。</p>\n</div>"
@@ -3612,29 +3274,25 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "17:00",
-          "text": "有人能帮我个忙吗？急！",
-          "html": "有人能帮我个忙吗？急！"
+          "text": "有人能帮我个忙吗？急！"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "19:00",
-          "text": "（两小时后）还在吗",
-          "html": "（两小时后）还在吗"
+          "text": "（两小时后）还在吗"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "09:00",
-          "text": "（第二天）算了，我自己弄好了。",
-          "html": "（第二天）算了，我自己弄好了。"
+          "text": "（第二天）算了，我自己弄好了。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "09:10",
-          "text": "……我刚看到。",
-          "html": "……我刚看到。"
+          "text": "……我刚看到。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">人人都觉得别人会管</h3>\n<p>在场的人越多，每个人越觉得会有别人出手。群友也没那么冷漠，只是一件事分给了一百个人，落到每个人头上就只剩一点点。</p>\n<p>在群里问「有人能帮忙吗」，问的是所有人，结果就没有哪个人觉得这是在问自己。</p>\n</div>"
@@ -3646,22 +3304,19 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "17:00",
-          "text": "@多米诺 想借你家梯子用一下，今晚装个灯，明天还你，方便吗？",
-          "html": "@多米诺 想借你家梯子用一下，今晚装个灯，明天还你，方便吗？"
+          "text": "@多米诺 想借你家梯子用一下，今晚装个灯，明天还你，方便吗？"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "17:05",
-          "text": "在，过来拿。",
-          "html": "在，过来拿。"
+          "text": "在，过来拿。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "17:06",
-          "text": "好，十分钟到。",
-          "html": "好，十分钟到。"
+          "text": "好，十分钟到。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">把「有人」换成名字</h3>\n<p>点名，说清要什么，给个时间。这样一来，要回的就从所有人变成了一个人。</p>\n<p>被点名的人可以拒绝，但他至少知道这件事在等他。</p>\n</div>"
@@ -3688,36 +3343,31 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "18:20",
-          "text": "有人把咱们那张图发网上了，我让平台全删了。",
-          "html": "有人把咱们那张图发网上了，我让平台全删了。"
+          "text": "有人把咱们那张图发网上了，我让平台全删了。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "18:21",
-          "text": "删之前有多少人看到？",
-          "html": "删之前有多少人看到？"
+          "text": "删之前有多少人看到？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "18:21",
-          "text": "几十个吧。",
-          "html": "几十个吧。"
+          "text": "几十个吧。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "18:22",
-          "text": "现在呢？",
-          "html": "现在呢？"
+          "text": "现在呢？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "18:40",
-          "text": "……涨到两万了，都在传「被删的那张图」。",
-          "html": "……涨到两万了，都在传「被删的那张图」。"
+          "text": "……涨到两万了，都在传「被删的那张图」。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">删了也是新闻</h3>\n<p>2003 年，芭芭拉·斯特赖桑德起诉一位摄影师，想让一张拍到她海边豪宅的航拍照消失。起诉之前，这张照片只被下载过六次，消息传开后，一个月里有四十多万人看过它。</p>\n<p>你一删，大家就知道这里有东西可看了。</p>\n</div>"
@@ -3729,15 +3379,13 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "18:20",
-          "text": "那张图现在就几十个人看到，删了可能传得更开。我先联系发帖人，把关键信息改掉。",
-          "html": "那张图现在就几十个人看到，删了可能传得更开。我先联系发帖人，把关键信息改掉。"
+          "text": "那张图现在就几十个人看到，删了可能传得更开。我先联系发帖人，把关键信息改掉。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "18:22",
-          "text": "对，能私下解决就别公开处理。",
-          "html": "对，能私下解决就别公开处理。"
+          "text": "对，能私下解决就别公开处理。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">动手前先问三件事</h3>\n<p>现在有多少人看到了？删了会不会自己变成新闻？有没有动静更小的办法，比如改掉信息、让帖子沉下去、私下找发帖人谈？</p>\n<p>这三件想清楚了，再决定要不要动手。</p>\n</div>"
@@ -3764,29 +3412,25 @@ const laws: Law[] = [
           "character": "tail",
           "name": "尾巴",
           "time": "21:10",
-          "text": "这群越来越没法看了，全是广告和复读。",
-          "html": "这群越来越没法看了，全是广告和复读。"
+          "text": "这群越来越没法看了，全是广告和复读。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "21:11",
-          "text": "上个月进了多少人？",
-          "html": "上个月进了多少人？"
+          "text": "上个月进了多少人？"
         },
         {
           "character": "tail",
           "name": "尾巴",
           "time": "21:11",
-          "text": "两百多吧，做活动拉来的。",
-          "html": "两百多吧，做活动拉来的。"
+          "text": "两百多吧，做活动拉来的。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "21:12",
-          "text": "那没办法，两百个新人进来，规矩就要重学两百遍。",
-          "html": "那没办法，两百个新人进来，规矩就要重学两百遍。"
+          "text": "那没办法，两百个新人进来，规矩就要重学两百遍。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">九月没再结束</h3>\n<p>早年 Usenet 每年九月都会来一批大学新生，老用户教上一两个月，规矩也就教会了。1993 年 9 月，AOL 给自家用户开了 Usenet 入口，新人从此天天来，老用户说，那以后每天都是九月。</p>\n<p>一个群变得乱糟糟的，多半怪不到哪一个人头上，是人一下子来得太多了。</p>\n</div>"
@@ -3798,22 +3442,19 @@ const laws: Law[] = [
           "character": "tail",
           "name": "尾巴",
           "time": "21:10",
-          "text": "我想把发广告的直接踢，再置顶一条群规。",
-          "html": "我想把发广告的直接踢，再置顶一条群规。"
+          "text": "我想把发广告的直接踢，再置顶一条群规。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "21:11",
-          "text": "再找个老成员做新人引导，进群自动发一遍。",
-          "html": "再找个老成员做新人引导，进群自动发一遍。"
+          "text": "再找个老成员做新人引导，进群自动发一遍。"
         },
         {
           "character": "tail",
           "name": "尾巴",
           "time": "21:12",
-          "text": "行，这周弄。",
-          "html": "行，这周弄。"
+          "text": "行，这周弄。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">别靠老成员挨个提醒</h3>\n<p>人一多，靠老成员一个个提醒是撑不住的。把规矩写进入群流程、自动回复和置顶，新人一进来就能看到。</p>\n<p>天天怀念以前的群，群也回不到以前。</p>\n</div>"
@@ -3841,29 +3482,25 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "20:00",
-          "text": "学校把「阅读打卡」算进评比，这周数据翻倍了。",
-          "html": "学校把「阅读打卡」算进评比，这周数据翻倍了。"
+          "text": "学校把「阅读打卡」算进评比，这周数据翻倍了。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "20:01",
-          "text": "孩子真读了吗？",
-          "html": "孩子真读了吗？"
+          "text": "孩子真读了吗？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "20:02",
-          "text": "……没有，都在翻页凑天数。",
-          "html": "……没有，都在翻页凑天数。"
+          "text": "……没有，都在翻页凑天数。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "20:03",
-          "text": "我猜到了。",
-          "html": "我猜到了。"
+          "text": "我猜到了。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">考什么，就凑什么</h3>\n<p>经济学家古德哈特 1975 年说过，一个统计规律被拿来当管理手段，它就会开始失灵。后来人类学家 Marilyn Strathern 把这话说得更好记，一项指标变成了目标，就不再是好指标。</p>\n<p>原因很简单，大家会去凑那个数，它本来要量的那件事就没人管了。上面的孩子翻页凑天数，就是这么来的。</p>\n</div>"
@@ -3875,22 +3512,19 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "20:00",
-          "text": "改成「读完讲一段」加「每月一本」，两个一起看。",
-          "html": "改成「读完讲一段」加「每月一本」，两个一起看。"
+          "text": "改成「读完讲一段」加「每月一本」，两个一起看。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "20:01",
-          "text": "再加个抽查，防止为了凑数只翻梗概。",
-          "html": "再加个抽查，防止为了凑数只翻梗概。"
+          "text": "再加个抽查，防止为了凑数只翻梗概。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "20:02",
-          "text": "行，先试一个月。",
-          "html": "行，先试一个月。"
+          "text": "行，先试一个月。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">别让一个数说了算</h3>\n<p>至少配一个往反方向拉的指标。看天数，也看讲得出来什么。看数量，也看有没有人抱怨。两个一起看，谁也凑不了数。</p>\n<p>数字只是替你去量那件事的工具，事情本身才是你要的。</p>\n</div>"
@@ -3917,36 +3551,31 @@ const laws: Law[] = [
           "character": "bot327",
           "name": "群友",
           "time": "20:00",
-          "text": "你们这咖啡不就是速溶冲一下吗？",
-          "html": "你们这咖啡不就是速溶冲一下吗？"
+          "text": "你们这咖啡不就是速溶冲一下吗？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "20:01",
-          "text": "你懂什么？你知道一杯咖啡要做多少事吗？",
-          "html": "你懂什么？你知道一杯咖啡要做多少事吗？"
+          "text": "你懂什么？你知道一杯咖啡要做多少事吗？"
         },
         {
           "character": "bot327",
           "name": "群友",
           "time": "20:02",
-          "text": "急了急了。",
-          "html": "急了急了。"
+          "text": "急了急了。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "20:03",
-          "text": "……",
-          "html": "……"
+          "text": "……"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "20:04",
-          "text": "你回他一句，他就多一条素材。",
-          "html": "你回他一句，他就多一条素材。"
+          "text": "你回他一句，他就多一条素材。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">他就等你急</h3>\n<p>Troll 没打算说服你。他想让你花时间、上火，然后把你的回复截图拿去乐。</p>\n<p>你越认真解释，他手里的素材越多。这场对话里你唯一产出的就是火气，最后还归了他。</p>\n</div>"
@@ -3958,22 +3587,19 @@ const laws: Law[] = [
           "character": "bot327",
           "name": "群友",
           "time": "20:00",
-          "text": "你们这咖啡不就是速溶冲一下吗？",
-          "html": "你们这咖啡不就是速溶冲一下吗？"
+          "text": "你们这咖啡不就是速溶冲一下吗？"
         },
         {
           "name": "系统提示",
           "time": "20:01",
           "text": "「群友」已被移出会话",
-          "html": "「群友」已被移出会话",
           "tone": "meta"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "20:02",
-          "text": "处理得对。",
-          "html": "处理得对。"
+          "text": "处理得对。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">不回，不转，不留</h3>\n<p>别回复，别转发，该拉黑就拉黑，该交给管理员就交。他等不到你的反应，这出戏就唱不下去。</p>\n<p>非回不可的话，就当回给旁边看热闹的人，一句话说完就走，别跟他来第二轮。</p>\n</div>"
@@ -4001,29 +3627,25 @@ const laws: Law[] = [
           "character": "bot327",
           "name": "群友",
           "time": "10:00",
-          "text": "这个报价我看了，你这房子得先找平，阴阳角要顺直，腻子两遍，清包还是半包你定。",
-          "html": "这个报价我看了，你这房子得先找平，阴阳角要顺直，腻子两遍，清包还是半包你定。"
+          "text": "这个报价我看了，你这房子得先找平，阴阳角要顺直，腻子两遍，清包还是半包你定。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "10:01",
-          "text": "……什么叫找平？",
-          "html": "……什么叫找平？"
+          "text": "……什么叫找平？"
         },
         {
           "character": "bot327",
           "name": "群友",
           "time": "10:02",
-          "text": "这都不知道？",
-          "html": "这都不知道？"
+          "text": "这都不知道？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "10:03",
-          "text": "（不再回复）",
-          "html": "（不再回复）"
+          "text": "（不再回复）"
         }
       ],
       "explanationHtml": "<div>\n<p><strong>黑话能认人，也能挡人</strong></p>\n<p>黑话能让自己人一听就认出彼此，同时也让外人一句都听不懂。在一个圈子里满嘴黑话，外面的人每句话都得先猜一遍。</p>\n<p>更麻烦的是，听不懂的人多半不会问。问一次被笑话，以后就不吭声了。</p>\n</div>"
@@ -4035,15 +3657,13 @@ const laws: Law[] = [
           "character": "bot327",
           "name": "群友",
           "time": "10:00",
-          "text": "这个报价我看了。地面不平，得先用水泥抹平（找平）。墙角要直（阴阳角）。墙皮刮两遍腻子。材料你自己买，叫清包。我买辅料，叫半包。",
-          "html": "这个报价我看了。地面不平，得先用水泥抹平（找平）。墙角要直（阴阳角）。墙皮刮两遍腻子。材料你自己买，叫清包。我买辅料，叫半包。"
+          "text": "这个报价我看了。地面不平，得先用水泥抹平（找平）。墙角要直（阴阳角）。墙皮刮两遍腻子。材料你自己买，叫清包。我买辅料，叫半包。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "10:02",
-          "text": "懂了，那我选半包。",
-          "html": "懂了，那我选半包。"
+          "text": "懂了，那我选半包。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">第一次写全，后面随便</h3>\n<p>一个词第一次出现，就跟一句解释，后面再用。多打几个字，群里就没人需要猜。</p>\n<p>要是这个词你自己都得想一下才说得清，就换个说法。</p>\n</div>"
@@ -4070,36 +3690,31 @@ const laws: Law[] = [
           "character": "domino",
           "name": "多米诺",
           "time": "14:00",
-          "text": "那家店周二休息，别白跑。",
-          "html": "那家店周二休息，别白跑。"
+          "text": "那家店周二休息，别白跑。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "14:02",
-          "text": "@多米诺 你说错了，人家周二开门。",
-          "html": "@多米诺 你说错了，人家周二开门。"
+          "text": "@多米诺 你说错了，人家周二开门。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "14:03",
-          "text": "我核对一下。",
-          "html": "我核对一下。"
+          "text": "我核对一下。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "14:03",
-          "text": "不用核对了，就是错了。",
-          "html": "不用核对了，就是错了。"
+          "text": "不用核对了，就是错了。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "14:10",
-          "text": "（之后在群里再没发过言）",
-          "html": "（之后在群里再没发过言）"
+          "text": "（之后在群里再没发过言）"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">当众挑错的两笔账</h3>\n<p>先是对方那笔。当着一群人被挑错，人会先顾面子，问题放到后面再说。</p>\n<p>还有你自己那笔。群里其他人看在眼里，知道你随时会点名，以后说话都会先掂量一下。</p>\n</div>"
@@ -4111,22 +3726,19 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "14:02",
-          "text": "（私聊）那家店好像是周一休，你要不要确认下？",
-          "html": "（私聊）那家店好像是周一休，你要不要确认下？"
+          "text": "（私聊）那家店好像是周一休，你要不要确认下？"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "14:05",
-          "text": "确实记错了，我改。",
-          "html": "确实记错了，我改。"
+          "text": "确实记错了，我改。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "14:06",
-          "text": "（群里）刚说错了，那家店周一休，别白跑。",
-          "html": "（群里）刚说错了，那家店周一休，别白跑。"
+          "text": "（群里）刚说错了，那家店周一休，别白跑。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">夸在群里，错私下说</h3>\n<p>这条说不清最早是谁讲的，一直都管用。当众夸人，大家都高兴。当众挑错，对方会记很久。</p>\n<p>错误影响到了所有人，就在群里补一句说错了，以更正为准，不用提是谁弄错的。</p>\n</div>"
@@ -4153,29 +3765,25 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "18:30",
-          "text": "你做事总是拖，太不负责了。",
-          "html": "你做事总是拖，太不负责了。"
+          "text": "你做事总是拖，太不负责了。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "18:31",
-          "text": "我哪里总是拖？上个月我都是提前的。",
-          "html": "我哪里总是拖？上个月我都是提前的。"
+          "text": "我哪里总是拖？上个月我都是提前的。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "18:31",
-          "text": "这次就是拖了啊。",
-          "html": "这次就是拖了啊。"
+          "text": "这次就是拖了啊。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "18:32",
-          "text": "那你直接说这次晚了就行，别说我总是这样。",
-          "html": "那你直接说这次晚了就行，别说我总是这样。"
+          "text": "那你直接说这次晚了就行，别说我总是这样。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">「总是」一找就破</h3>\n<p>你一说「总是」「从来不」，对方只要找出一次例外，整句话就站不住了。</p>\n<p>接下来两个人就在争到底是不是总是，这次为什么晚了，没人再提。</p>\n</div>"
@@ -4187,15 +3795,13 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "18:30",
-          "text": "这周你迟到了两次，我在楼下各等了二十分钟。下次能提前说一声吗？",
-          "html": "这周你迟到了两次，我在楼下各等了二十分钟。下次能提前说一声吗？"
+          "text": "这周你迟到了两次，我在楼下各等了二十分钟。下次能提前说一声吗？"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "18:32",
-          "text": "可以，这次是我没看时间。",
-          "html": "可以，这次是我没看时间。"
+          "text": "可以，这次是我没看时间。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">观察、感受、需要、请求</h3>\n<p>非暴力沟通把这件事拆成四步。先说看到了什么，再说你的感受和需要，最后提一个具体的请求。</p>\n<p>第一步最容易跳过，也最管用。上面那句只说了两次、各等二十分钟，对方没什么可辩的，只能接着谈事。</p>\n</div>"
@@ -4222,29 +3828,25 @@ const laws: Law[] = [
           "character": "tail",
           "name": "尾巴",
           "time": "21:00",
-          "text": "今天搬了一天东西，人都散架了。",
-          "html": "今天搬了一天东西，人都散架了。"
+          "text": "今天搬了一天东西，人都散架了。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "21:01",
-          "text": "你应该买个护腰，再配个筋膜枪，我发你链接。",
-          "html": "你应该买个护腰，再配个筋膜枪，我发你链接。"
+          "text": "你应该买个护腰，再配个筋膜枪，我发你链接。"
         },
         {
           "character": "tail",
           "name": "尾巴",
           "time": "21:02",
-          "text": "……我就是想吐槽一下。",
-          "html": "……我就是想吐槽一下。"
+          "text": "……我就是想吐槽一下。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "21:03",
-          "text": "那你早说啊。",
-          "html": "那你早说啊。"
+          "text": "那你早说啊。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">他没要清单</h3>\n<p>吐苦水的人多半知道该怎么办，他只是想有人听着。你一上来就列方案，他听到的是，你的累不重要，先解决问题。</p>\n<p>后面那句「那你早说啊」更伤人，没听懂还怪到了对方头上。</p>\n</div>"
@@ -4256,29 +3858,25 @@ const laws: Law[] = [
           "character": "tail",
           "name": "尾巴",
           "time": "21:00",
-          "text": "今天搬了一天东西，人都散架了。",
-          "html": "今天搬了一天东西，人都散架了。"
+          "text": "今天搬了一天东西，人都散架了。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "21:01",
-          "text": "听着就累。要我陪你骂两句，还是一起想办法？",
-          "html": "听着就累。要我陪你骂两句，还是一起想办法？"
+          "text": "听着就累。要我陪你骂两句，还是一起想办法？"
         },
         {
           "character": "tail",
           "name": "尾巴",
           "time": "21:02",
-          "text": "先骂两句。",
-          "html": "先骂两句。"
+          "text": "先骂两句。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "21:03",
-          "text": "那你先说，今天谁惹你了。",
-          "html": "那你先说，今天谁惹你了。"
+          "text": "那你先说，今天谁惹你了。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">comfort in, dump out</h3>\n<p>心理学家苏珊·西尔克提过一个环形理论。出事的人站在最里面一圈，越亲近的人离他越近。安慰只往里面那圈给，抱怨只往外面那圈倒。</p>\n<p>平时聊天也用得上。先问一句对方要你听着还是要你出主意，就少一场误会。</p>\n</div>"
@@ -4305,29 +3903,25 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "15:00",
-          "text": "我说话直啊，你这视频剪得挺烂的。",
-          "html": "我说话直啊，你这视频剪得挺烂的。"
+          "text": "我说话直啊，你这视频剪得挺烂的。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "15:01",
-          "text": "哪里烂？",
-          "html": "哪里烂？"
+          "text": "哪里烂？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "15:02",
-          "text": "就是感觉不行，说不上来。",
-          "html": "就是感觉不行，说不上来。"
+          "text": "就是感觉不行，说不上来。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "15:03",
-          "text": "说不上来就算不上直，你是还没想清楚。",
-          "html": "说不上来就算不上直，你是还没想清楚。"
+          "text": "说不上来就算不上直，你是还没想清楚。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">直和冲是两回事</h3>\n<p>「我说话直」这句一出口，就先给对方派了个活，接住你的情绪，还不许生气。</p>\n<p>直说的人，内容说得明白，态度也不伤人。上面那句说不出哪里不行，只能算一个感觉，对方拿着也没法改。</p>\n</div>"
@@ -4339,22 +3933,19 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "15:00",
-          "text": "这版我觉得不行，问题在开头三十秒。前情太长，正题还没出来。",
-          "html": "这版我觉得不行，问题在开头三十秒。前情太长，正题还没出来。"
+          "text": "这版我觉得不行，问题在开头三十秒。前情太长，正题还没出来。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "15:01",
-          "text": "那块我确实没剪，下午重来。",
-          "html": "那块我确实没剪，下午重来。"
+          "text": "那块我确实没剪，下午重来。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "15:02",
-          "text": "剪完发我，我再看一遍。",
-          "html": "剪完发我，我再看一遍。"
+          "text": "剪完发我，我再看一遍。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">在乎人，也敢直说</h3>\n<p>Radical Candor 这本书把反馈分成四格。既在乎对方，又敢直说，才叫坦诚。只直说不在乎，对方只觉得被扎了一下。</p>\n<p>说之前问问自己，这句话是想让他改好，还是只想自己说个痛快。</p>\n</div>"
@@ -4381,29 +3972,25 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "10:00",
-          "text": "周六能来吗？",
-          "html": "周六能来吗？"
+          "text": "周六能来吗？"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "10:02",
-          "text": "这个周末我妈过来，家里还堆着一堆事，车子也送去修了，我还没想好怎么安排，另外……",
-          "html": "这个周末我妈过来，家里还堆着一堆事，车子也送去修了，我还没想好怎么安排，另外……"
+          "text": "这个周末我妈过来，家里还堆着一堆事，车子也送去修了，我还没想好怎么安排，另外……"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "10:03",
-          "text": "所以能还是不能？",
-          "html": "所以能还是不能？"
+          "text": "所以能还是不能？"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "10:04",
-          "text": "不能。",
-          "html": "不能。"
+          "text": "不能。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">答案埋在最后</h3>\n<p>你说的都是实话，可对方只想要一个字。他得听完一整段才拿到答案，中间还得自己分辨哪句才是结论。</p>\n<p>更常见的情况是他没耐心听完，就当成「应该能」去排了。</p>\n</div>"
@@ -4415,29 +4002,25 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "10:00",
-          "text": "周六能来吗？",
-          "html": "周六能来吗？"
+          "text": "周六能来吗？"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "10:00",
-          "text": "不能，周六我妈过来。",
-          "html": "不能，周六我妈过来。"
+          "text": "不能，周六我妈过来。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "10:00",
-          "text": "她下午到，我得去接，晚上还得做饭。周日可以。",
-          "html": "她下午到，我得去接，晚上还得做饭。周日可以。"
+          "text": "她下午到，我得去接，晚上还得做饭。周日可以。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "10:01",
-          "text": "行，那我按周日排。",
-          "html": "行，那我按周日排。"
+          "text": "行，那我按周日排。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">倒金字塔</h3>\n<p>新闻写作讲倒金字塔，最要紧的放第一句，细节按重要程度往后排。读者读到哪里停下，都已经知道结论了。</p>\n<p>聊天比看报更容易被打断，第一句就该是答案。</p>\n</div>"
@@ -4464,36 +4047,31 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "20:10",
-          "text": "晚上一起吃饭吗？",
-          "html": "晚上一起吃饭吗？"
+          "text": "晚上一起吃饭吗？"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "20:12",
-          "text": "行吧。",
-          "html": "行吧。"
+          "text": "行吧。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "20:12",
-          "text": "你是不想去吗？",
-          "html": "你是不想去吗？"
+          "text": "你是不想去吗？"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "20:13",
-          "text": "没事。",
-          "html": "没事。"
+          "text": "没事。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "20:14",
-          "text": "……",
-          "html": "……"
+          "text": "……"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">让对方去猜</h3>\n<p>不满不直说，回个「行吧」让对方自己难受。这招挺好使，对方只能猜，猜错了还算他的。</p>\n<p>可问题一次都没说出口，火已经先发过一轮了。</p>\n</div>"
@@ -4505,22 +4083,19 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "20:10",
-          "text": "晚上一起吃饭吗？",
-          "html": "晚上一起吃饭吗？"
+          "text": "晚上一起吃饭吗？"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "20:12",
-          "text": "今天不太想出门，改周末行吗？",
-          "html": "今天不太想出门，改周末行吗？"
+          "text": "今天不太想出门，改周末行吗？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "20:12",
-          "text": "行，那周末。",
-          "html": "行，那周末。"
+          "text": "行，那周末。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">说一句，省一场猜谜</h3>\n<p>回个「行吧」「哦」「随便」，对方得像做阅读理解一样琢磨你到底什么意思。</p>\n<p>不想去就说不想去，不高兴就说哪里不高兴。文字本来就够冷了，别再让对方猜你心情。</p>\n</div>"
@@ -4547,29 +4122,25 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "21:00",
-          "text": "这趟旅行太糟了。",
-          "html": "这趟旅行太糟了。"
+          "text": "这趟旅行太糟了。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "21:01",
-          "text": "我早就说这个季节不该来。",
-          "html": "我早就说这个季节不该来。"
+          "text": "我早就说这个季节不该来。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "21:02",
-          "text": "当时你只说了「再看看」。",
-          "html": "当时你只说了「再看看」。"
+          "text": "当时你只说了「再看看」。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "21:03",
-          "text": "那我也是这个意思。",
-          "html": "那我也是这个意思。"
+          "text": "那我也是这个意思。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">记忆会偷偷改答案</h3>\n<p>知道结果以后，人会觉得自己当初早就料到了。你当时只说了「再看看」，回想起来就成了「我当时就觉得不对」。</p>\n<p>拿改过的记忆去复盘，最后只会得出一个结论，我果然是对的。</p>\n</div>"
@@ -4581,15 +4152,13 @@ const laws: Law[] = [
           "character": "domino",
           "name": "多米诺",
           "time": "21:01",
-          "text": "现在看，当时查天气只看了温度，没看降雨。下次先看这个。",
-          "html": "现在看，当时查天气只看了温度，没看降雨。下次先看这个。"
+          "text": "现在看，当时查天气只看了温度，没看降雨。下次先看这个。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "21:02",
-          "text": "同意，那会儿我们只看了机票便宜。",
-          "html": "同意，那会儿我们只看了机票便宜。"
+          "text": "同意，那会儿我们只看了机票便宜。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">复盘只看当时</h3>\n<p>复盘问两件事就够了。当时手上有哪些信息？按那些信息，这个决定说得过去吗？</p>\n<p>决定没问题、结果不好，多半是运气差。决定有问题、结果还不错，下次就未必这么走运了。</p>\n</div>"
@@ -4617,29 +4186,25 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "12:00",
-          "text": "大家都觉得这家店不行。",
-          "html": "大家都觉得这家店不行。"
+          "text": "大家都觉得这家店不行。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "12:01",
-          "text": "大家是谁？",
-          "html": "大家是谁？"
+          "text": "大家是谁？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "12:02",
-          "text": "就……大家都这么说的。",
-          "html": "就……大家都这么说的。"
+          "text": "就……大家都这么说的。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "12:03",
-          "text": "我问了五个人，三个说没吃过。",
-          "html": "我问了五个人，三个说没吃过。"
+          "text": "我问了五个人，三个说没吃过。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">大家到底是几个人</h3>\n<p>心理学管这个叫虚假共识效应。人总觉得别人跟自己想的差不多，因为平时打交道最多的，就是跟自己像的人。</p>\n<p>你说「大家都觉得」的时候，往往只数了自己和两个朋友。</p>\n</div>"
@@ -4651,15 +4216,13 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "12:00",
-          "text": "我问了三个去过的人，两个说排队太久。",
-          "html": "我问了三个去过的人，两个说排队太久。"
+          "text": "我问了三个去过的人，两个说排队太久。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "12:01",
-          "text": "那避开饭点就行。另外三个是谁，我一起问问。",
-          "html": "那避开饭点就行。另外三个是谁，我一起问问。"
+          "text": "那避开饭点就行。另外三个是谁，我一起问问。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">把大家换成数字</h3>\n<p>问了几个人，在什么范围里问的，怎么问的，说清楚了，这句话才有分量。</p>\n<p>说不清就别用「大家」。听着像所有人都同意，其实只是你声音大一点。</p>\n</div>"
@@ -4686,29 +4249,25 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "20:00",
-          "text": "（连发 9 张长图）",
-          "html": "（连发 9 张长图）"
+          "text": "（连发 9 张长图）"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "20:01",
-          "text": "（60 秒语音）",
-          "html": "（60 秒语音）"
+          "text": "（60 秒语音）"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "20:02",
-          "text": "@所有人 大家看一下，很重要。",
-          "html": "@所有人 大家看一下，很重要。"
+          "text": "@所有人 大家看一下，很重要。"
         },
         {
           "character": "tail",
           "name": "尾巴",
           "time": "20:10",
-          "text": "看到第九张才找到重点。",
-          "html": "看到第九张才找到重点。"
+          "text": "看到第九张才找到重点。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">花的是别人的时间</h3>\n<p>你发的每张图、每条语音，都要占收的人的时间、流量和注意力。九张长图翻到最后才看到重点，一群人都陪着翻了一遍。</p>\n<p>「很重要」三个字说明不了是什么事，只会让人更紧张。</p>\n</div>"
@@ -4720,22 +4279,19 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "20:00",
-          "text": "这次出门有三处变化，都在那张行程表里，需要各家今晚确认。",
-          "html": "这次出门有三处变化，都在那张行程表里，需要各家今晚确认。"
+          "text": "这次出门有三处变化，都在那张行程表里，需要各家今晚确认。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "20:00",
-          "text": "行程表：群里发的那个链接",
-          "html": "行程表：群里发的那个链接"
+          "text": "行程表：群里发的那个链接"
         },
         {
           "character": "tail",
           "name": "尾巴",
           "time": "20:05",
-          "text": "收到，我们没问题。",
-          "html": "收到，我们没问题。"
+          "text": "收到，我们没问题。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">一件事两三句交代完</h3>\n<p>说清是什么事，在哪儿能看到，要对方做什么。几句话交代完，其他人自己挑时间去看细节。</p>\n<p>Virginia Shea 写的网络礼仪十条里，有一条就是尊重别人的时间和带宽。</p>\n</div>"
@@ -4762,29 +4318,25 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "08:00",
-          "text": "【求助】大佬们救命！！",
-          "html": "【求助】大佬们救命！！"
+          "text": "【求助】大佬们救命！！"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "08:05",
-          "text": "……什么方面的？",
-          "html": "……什么方面的？"
+          "text": "……什么方面的？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "08:06",
-          "text": "就那个毛病。",
-          "html": "就那个毛病。"
+          "text": "就那个毛病。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "08:10",
-          "text": "（没有点开）",
-          "html": "（没有点开）"
+          "text": "（没有点开）"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">大家先看标题</h3>\n<p>在群里、论坛里、二手群里，大家都是先扫一眼标题，再决定要不要花时间。「救命」只能看出你很急，看不出你遇到了什么事。</p>\n<p>后来有人遇到同样的问题想搜，也搜不到这一条。</p>\n</div>"
@@ -4796,15 +4348,13 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "08:00",
-          "text": "车打不着火，拧钥匙只咔一声，仪表盘灯是亮的",
-          "html": "车打不着火，拧钥匙只咔一声，仪表盘灯是亮的"
+          "text": "车打不着火，拧钥匙只咔一声，仪表盘灯是亮的"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "08:03",
-          "text": "这个我遇到过，先看电瓶桩头是不是松了。",
-          "html": "这个我遇到过，先看电瓶桩头是不是松了。"
+          "text": "这个我遇到过，先看电瓶桩头是不是松了。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">标题写全三样</h3>\n<p>什么车、什么动作、什么反应。三样都写上，懂的人看一眼就知道自己能不能帮。</p>\n<p>「紧急」「在线等」就别往标题里放了，看的人从里面读不出任何信息。</p>\n</div>"
@@ -4838,22 +4388,19 @@ const laws: Law[] = [
           "character": "domino",
           "name": "多米诺",
           "time": "14:22",
-          "text": "看不清，能贴文字吗？",
-          "html": "看不清，能贴文字吗？"
+          "text": "看不清，能贴文字吗？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "14:23",
-          "text": "文字太长了。",
-          "html": "文字太长了。"
+          "text": "文字太长了。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "14:40",
-          "text": "（没回）",
-          "html": "（没回）"
+          "text": "（没回）"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">谁来整理</h3>\n<p>翻拍的照片复制不了，搜不到，也没法引用。对方得先把图里的字一个个敲出来，才能开始想问题。</p>\n<p>你省掉的整理工夫，全落到了回答的人身上。</p>\n</div>"
@@ -4865,15 +4412,13 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "14:20",
-          "text": "屏幕原文：E3 门未关严\n怎么试的：按启动 → 两声响 → 显示 E3\n机型：XX 滚筒 8kg",
-          "html": "屏幕原文：E3 门未关严\n怎么试的：按启动 → 两声响 → 显示 E3\n机型：XX 滚筒 8kg"
+          "text": "屏幕原文：E3 门未关严\n怎么试的：按启动 → 两声响 → 显示 E3\n机型：XX 滚筒 8kg"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "14:23",
-          "text": "门锁那块有个小卡扣，按到底再启动。",
-          "html": "门锁那块有个小卡扣，按到底再启动。"
+          "text": "门锁那块有个小卡扣，按到底再启动。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">能复制，能搜，能复现</h3>\n<p>能贴文字就贴文字。截图留给界面长什么样，屏幕上的字直接抄下来。</p>\n<p>再写上怎么复现，对方就能自己试一遍，用不着猜。</p>\n</div>"
@@ -4900,29 +4445,25 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "16:10",
-          "text": "好了，解决了。",
-          "html": "好了，解决了。"
+          "text": "好了，解决了。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "16:12",
-          "text": "怎么解决的？",
-          "html": "怎么解决的？"
+          "text": "怎么解决的？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "16:30",
-          "text": "（没有再回）",
-          "html": "（没有再回）"
+          "text": "（没有再回）"
         },
         {
           "character": "bot327",
           "name": "群友",
           "time": "09:00",
-          "text": "（三个月后）有人知道这个毛病怎么弄吗？",
-          "html": "（三个月后）有人知道这个毛病怎么弄吗？"
+          "text": "（三个月后）有人知道这个毛病怎么弄吗？"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">答案没留下来</h3>\n<p>帮你的人不知道自己猜得对不对。下一个遇到同样问题的人来搜，只能看到一句「解决了」。</p>\n<p>一个问题没收尾，后面的人就得从头再踩一遍。</p>\n</div>"
@@ -4934,15 +4475,13 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "16:10",
-          "text": "解决了。是滤芯没拧紧，重新拧到位就不漏了。",
-          "html": "解决了。是滤芯没拧紧，重新拧到位就不漏了。"
+          "text": "解决了。是滤芯没拧紧，重新拧到位就不漏了。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "16:12",
-          "text": "好，我把它补进说明书那页。",
-          "html": "好，我把它补进说明书那页。"
+          "text": "好，我把它补进说明书那页。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">你一句话，后面的人少找半天</h3>\n<p>写一句「原因是 X，我是这么改的」就够了，用不着写感谢信，把答案留下来就行。</p>\n<p>在公开的地方提问，一半的用处在答案，另一半在后来的人能搜到它。</p>\n</div>"
@@ -4969,29 +4508,25 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "09:00",
-          "text": "（私聊）在吗，问个问题",
-          "html": "（私聊）在吗，问个问题"
+          "text": "（私聊）在吗，问个问题"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "09:01",
-          "text": "（详细回答了二十分钟）",
-          "html": "（详细回答了二十分钟）"
+          "text": "（详细回答了二十分钟）"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "09:25",
-          "text": "懂了，谢谢！",
-          "html": "懂了，谢谢！"
+          "text": "懂了，谢谢！"
         },
         {
           "character": "bot327",
           "name": "群友",
           "time": "09:00",
-          "text": "（一周后，在群里问同一个问题）",
-          "html": "（一周后，在群里问同一个问题）"
+          "text": "（一周后，在群里问同一个问题）"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">答案锁在私聊里</h3>\n<p>私聊没有错，有些问题确实不适合公开。问完以后，把结论贴回群里或者论坛，也就一句话的事。</p>\n<p>不贴的话，同一个问题会被十个人轮流问，每次都得有人再答一遍。</p>\n</div>"
@@ -5003,22 +4538,19 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "09:00",
-          "text": "（在群里）洗衣机报 E3，门按紧了还是报，有人遇到过吗？",
-          "html": "（在群里）洗衣机报 E3，门按紧了还是报，有人遇到过吗？"
+          "text": "（在群里）洗衣机报 E3，门按紧了还是报，有人遇到过吗？"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "09:03",
-          "text": "有，门锁那块卡扣松了，掰回来就行。",
-          "html": "有，门锁那块卡扣松了，掰回来就行。"
+          "text": "有，门锁那块卡扣松了，掰回来就行。"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "09:10",
-          "text": "已解决，按上面的办法弄好了。",
-          "html": "已解决，按上面的办法弄好了。"
+          "text": "已解决，按上面的办法弄好了。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">问在大家看得见的地方</h3>\n<p>在公开的地方问，别人能补充，后来的人能搜到，回答的人也不用一遍遍重复。</p>\n<p>非私聊不可，问完至少把去掉敏感信息的结论贴回公开的地方。</p>\n</div>"
@@ -5045,29 +4577,25 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "10:00",
-          "text": "你们这净水器有质量问题，出水越来越小。",
-          "html": "你们这净水器有质量问题，出水越来越小。"
+          "text": "你们这净水器有质量问题，出水越来越小。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "10:02",
-          "text": "滤芯装了多久了？",
-          "html": "滤芯装了多久了？"
+          "text": "滤芯装了多久了？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "10:03",
-          "text": "刚装的，肯定不是滤芯问题。",
-          "html": "刚装的，肯定不是滤芯问题。"
+          "text": "刚装的，肯定不是滤芯问题。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "10:04",
-          "text": "……你把滤芯外面的膜撕了吗？",
-          "html": "……你把滤芯外面的膜撕了吗？"
+          "text": "……你把滤芯外面的膜撕了吗？"
         }
       ],
       "explanationHtml": "<div>\n<p><strong>很多毛病最后都不是毛病</strong></p>\n<p>装法、顺序、水压、滤芯、有没有撕膜，按顺序一样样排除，再下结论。</p>\n<p>一句「肯定是你们的问题」说出口，你自己那一半就不会再去查了。上面那个出水小的问题，就是这么来的。</p>\n</div>"
@@ -5079,15 +4607,13 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "10:00",
-          "text": "净水器出水很小，装好第一天就这样。滤芯的膜撕了，管子也插到底了。是水压不够吗？",
-          "html": "净水器出水很小，装好第一天就这样。滤芯的膜撕了，管子也插到底了。是水压不够吗？"
+          "text": "净水器出水很小，装好第一天就这样。滤芯的膜撕了，管子也插到底了。是水压不够吗？"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "10:02",
-          "text": "对，这款要求水压稳，你看下说明书那页。",
-          "html": "对，这款要求水压稳，你看下说明书那页。"
+          "text": "对，这款要求水压稳，你看下说明书那页。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">把判断说成猜测</h3>\n<p>问一句「是不是水压不够」，对方能顺着去查。说「你们的东西有问题」，对方只会先替自己辩护。</p>\n<p>等确认真是东西的问题了，再说也来得及。</p>\n</div>"
@@ -5114,29 +4640,25 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "15:00",
-          "text": "我是小白，这个怎么弄？",
-          "html": "我是小白，这个怎么弄？"
+          "text": "我是小白，这个怎么弄？"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "15:01",
-          "text": "你试过什么？",
-          "html": "你试过什么？"
+          "text": "你试过什么？"
         },
         {
           "character": "cider",
           "name": "西打",
           "time": "15:02",
-          "text": "什么都没试，你先教我。",
-          "html": "什么都没试，你先教我。"
+          "text": "什么都没试，你先教我。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "15:05",
-          "text": "（发了一篇入门教程）",
-          "html": "（发了一篇入门教程）"
+          "text": "（发了一篇入门教程）"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">把活全推给了对方</h3>\n<p>「我什么都不懂」听着谦虚，可后面的活全落到了对方身上。他得先猜你缺什么，再从头给你讲一遍。</p>\n<p>上面那段，多米诺最后只能甩一篇入门教程，因为他连你卡在哪都不知道。</p>\n</div>"
@@ -5148,15 +4670,13 @@ const laws: Law[] = [
           "character": "cider",
           "name": "西打",
           "time": "15:00",
-          "text": "我按说明书装儿童座椅，卡在第二步，安全带穿不过去。试过反着穿也不行，图在这。",
-          "html": "我按说明书装儿童座椅，卡在第二步，安全带穿不过去。试过反着穿也不行，图在这。"
+          "text": "我按说明书装儿童座椅，卡在第二步，安全带穿不过去。试过反着穿也不行，图在这。"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "15:03",
-          "text": "那个卡扣要先按下去，再穿。",
-          "html": "那个卡扣要先按下去，再穿。"
+          "text": "那个卡扣要先按下去，再穿。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">说你卡在哪</h3>\n<p>说清你试了什么、卡在第几步，对方补上最后那一下就行，用不着从头带你走。</p>\n<p>没人要求新手什么都会，先自己走两步就够了。</p>\n</div>"

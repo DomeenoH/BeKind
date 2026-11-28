@@ -80,6 +80,20 @@ describe('BeKind content registry', () => {
     expect(reaction).toMatchObject({ isSystem: true, hasAvatar: false });
   });
 
+  it('escapes text-only messages and preserves explicit HTML overrides', () => {
+    const rendered = getChatLinePresentations([
+      { character: 'cider', name: '西打', text: '普通消息', html: undefined },
+      { character: 'domino', name: '多米诺', text: '加重文字', html: '<strong>加重文字</strong>' },
+    ]);
+
+    expect(rendered.map((row) => row.messageHtml)).toEqual(['普通消息', '<strong>加重文字</strong>']);
+    const plain = getChatLinePresentations([
+      { character: 'cider', name: '西打', text: '<不是真标签> & 文本' },
+    ])[0];
+    expect(plain?.messageHtml).toBe('&lt;不是真标签&gt; &amp; 文本');
+    expect(plain?.line.text).toBe('<不是真标签> & 文本');
+  });
+
   it('drops legacy row decoration from character messages', () => {
     const law = orderedLaws.find((entry) => entry.slug === 'yak-shaving');
     const lines = getChatLinePresentations(law?.bad?.lines ?? []);
@@ -87,6 +101,15 @@ describe('BeKind content registry', () => {
 
     expect(domino?.toneClass).toBeUndefined();
     expect(domino?.messageHtml).toBe('你不是说今天2点来接我吗？人呢？');
+  });
+
+  it('stores HTML only when presentation differs from plain text', () => {
+    const allLines = orderedLaws.flatMap((law) => [...(law.bad?.lines ?? []), ...(law.good?.lines ?? [])]);
+
+    allLines.forEach((line) => {
+      if (line.html === undefined) return;
+      expect(line.html).not.toBe(line.text);
+    });
   });
 
   it('keeps tones semantic: no inline styles, no tone on character bubbles', () => {
@@ -97,7 +120,7 @@ describe('BeKind content registry', () => {
       if (!line.tone) return;
       expect(line.character, line.text).toBeUndefined();
       expect(line.rawHtml, line.text).toBeUndefined();
-      expect(line.html.startsWith('&nbsp;'), line.text).toBe(false);
+      expect((line.html ?? line.text).startsWith('&nbsp;'), line.text).toBe(false);
     });
   });
 

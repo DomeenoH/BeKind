@@ -38,12 +38,21 @@
 
 ## 第四轮只读量化
 
-- 三份法则正文有 625 条 `ChatLine` 同时含 `text/html`；619 条完全相同，6 条有差异（3 条 HTML 渲染图片/强调标签，2 条 HTML 空值用于 rawHtml 图像/旁白，1 条用 `&nbsp;` 控制间距）。`text` 供搜索/Markdown/文风测试，`html` 供 ChatScene 与海报视觉文本。
-- 不删除其中任一字段，也不将 HTML 批量 strip 成 text；变更会破坏搜索/导出语义或消息中的图片/舞台说明。长期以结构化消息节点替代双手写字段属于内容模型决策，已列 BACKLOG。
+- 三份正文原有 625 条 `ChatLine` 同时存 `text/html`；619 条完全相同，6 条有差异。已设 `text` 为唯一必填规范字段，`html` 改可选 override，删除 619 个冗余字段，ChatScene/海报 fallback 到 text。
+- 6 个差异保留：3 行 HTML 用于图片占位/强调展示，2 行空 HTML 搭配 rawHtml 的图片/旁白行，1 行 `&nbsp;` 排版差异。`text` 仍用于搜索、导出、文风检查；不将 HTML 去标签反向生成 text。
+- 长期以结构化消息节点自动派生多个视图属于内容模型决策，另列 BACKLOG。
 
-## 第二批待决策
+## 第五轮：ChatLine 重复内容收敛
 
-1. `ChatLine.text/html` 是否归一：需量化 HTML 标签差异，保留纯检索/导出契约。
+- [x] 批量删除 619 条与 `text` 完全相同的 `html` 冗余字段（原 625 对字段中共 6 个展示 override 保留）。
+- [x] `ChatLine.html` 改为可选 override；ChatScene 对纯文本 fallback 做 HTML escape，海报 fallback 只做 whitespace normalization；新增原则测试：存在 HTML 时必须与 text 不同。
+- [x] 输出兼容验证：对比基线 `/tmp/bekind-final.PokWC4/site` 与新构建 `/tmp/bekind-chatline.ebAEl7/site` 全部 `.html/.md/.xml` 文件，仅归一入口 JS 内容 hash 后文本输出差异为 0；83 页成功。
+- [x] 验证：Vitest 105 tests、Astro check 0 errors/0 warnings/4 hints、架构守卫全通过；83 页构建成功；与基线相比全部 .html/.md/.xml 输出一致。
+- [x] 修复 fallback 的文本解析边界：纯文本里的 `<`, `>`, `&` 在 ChatScene 转义并在 poster fallback 中不剥标签/不解 HTML entity；rawHtml 与显式 html override 保持原样。
+
+## 后续待决策
+
+1. `ChatLine` 是否进化为结构化富内容节点，自动派生 text/HTML/图像占位；需先定义作者编辑的唯一输入面。
 2. 多个 slug 元数据索引是否内嵌 `Law`：先做覆盖/孤儿/选填校验，不贸然扩张核心对象。
 3. 三份法则文件是否重整：以真实编辑/Agent ownership Git 冲突证据决定，不凭长度合并。
 4. 历史抽取脚本已删除：旧源文件不在 tracked files，且脚本会覆盖现有正文与 CSS；若未来需要恢复导入能力，应另建只读、显式输出的迁移工具。
@@ -51,4 +60,4 @@
 
 ## 提交状态
 
-第一轮治理提交 `b4ed153`；第二轮交互/脚本修复提交 `5929c0e`；第三轮 slug 注册表守卫提交 `59778b2`。原主工作树干净，未发布/推送。
+治理提交：`b4ed153`（类型契约/单源/门禁）、`5929c0e`（搜索筛选修复/历史脚本清理）、`59778b2`（slug 守卫）、`d9774dc`（测试断言精简）。ChatLine 重复字段改造待独立复审和构建兼容对比完成后单独提交。原主工作树干净，未发布/推送。
