@@ -447,7 +447,7 @@ const uid = law.slug;
 
     const render = async (target: PosterFormat) => {
       const token = ++renderToken;
-      const hadPreview = state === 'ready' && Boolean(preview.src);
+      const hadPreview = state === 'ready' && Boolean(preview.src) && cache.has(target);
       startedAt = performance.now();
       alert.textContent = '';
       if (!hadPreview) setState('loading');
