@@ -12,6 +12,11 @@ describe('检索别名表', () => {
     }
   });
 
+  it('每个 slug 只登记一次', () => {
+    const slugs = lawAliases.map((alias) => alias.slug);
+    expect(new Set(slugs).size).toBe(slugs.length);
+  });
+
   it('每条法则至少有一个说法', () => {
     const covered = new Set(lawAliases.map((alias) => alias.slug));
     const missing = orderedLaws.filter((law) => !covered.has(law.slug)).map((law) => law.slug);

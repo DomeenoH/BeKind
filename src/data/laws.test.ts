@@ -170,6 +170,11 @@ describe('BeKind content registry', () => {
     });
   });
 
+  it('only attaches references to existing laws', () => {
+    const lawSlugs = new Set(orderedLaws.map((law) => law.slug));
+    Object.keys(lawReferences).forEach((slug) => expect(lawSlugs.has(slug), slug).toBe(true));
+  });
+
   it('keeps every reference label and https url', () => {
     Object.entries(lawReferences).forEach(([slug, references]) => {
       expect(references.length, slug).toBeGreaterThan(0);
