@@ -60,6 +60,7 @@
 - [x] 提交 `ad3bb1c`；旧导出接口/数组形状保持兼容。验证：Vitest 107 tests、Astro check 0 errors/0 warnings/4 hints、架构守卫通过；静态 HTML/MD/XML 输出对比为 0 差异。
 - [x] 分享卡竞态修复提交 `e74e9ce`：切换到未缓存比例时进入 loading，防止保存/分享对旧 ready 状态静默 no-op；缓存命中、旧 token 和错误重试保持原行为。验证：107 tests、check 0 errors、arch guard pass、83 页构建成功。
 - [x] 文档漂移修正：README 的主标题动效数量改为五条，明确保留 QQ 头像与访问统计脚本；`LOGO_IMPLEMENTATION.md` 标记为 2026-11-02 历史记录，移除过期运行/部署状态。`scripts/generate-icons.js` 的 sharp 依赖策略继续留在 backlog。
+- [x] 清理 `ShareActions.astro` 中未读取的 `errorKind` 状态变量；保留 `ErrorKind` 分类参数。验证：107 tests、Astro check 0 errors、3 个既有 hints、架构守卫通过。
 
 ## 后续待决策
 

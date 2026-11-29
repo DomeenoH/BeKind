@@ -28,6 +28,7 @@
 - [ ] 评估更多 slug registry 精确性守卫（相关表交叉语义、重复目标等）；当前别名/图标/代价是全覆盖，场合 62/81 且按产品规则稀疏，来源 21/81 且有意选填。别名 row 重复与引用孤儿已自动拦截。
 - [x] 修复分享卡比例切换竞态（`e74e9ce`）：未缓存格式不再沿用 ready 状态，进入 loading 并禁用保存/分享动作；缓存命中和 error retry 行为保持不变。
 - [ ] 降低 share UI 的内联脚本复杂度，建立可单测状态机契约（当前用户可见流程跨 Clipboard / Download / Web Share / dialog / localStorage）。本轮审计确认把 capability/action 映射单独搬成 helper 只会形成浅层转发，暂不抽；复制 fallback 的失败反馈与 warmup rejection 仍需浏览器兼容决策后再改。
+- [x] 删除 `ShareActions.astro` 中只赋值、不读取的 `errorKind` 死状态；保留错误分类参数和现有 UI 分支。
 
 ## 待决策（暂不合并/迁移）
 

@@ -216,7 +216,6 @@ const uid = law.slug;
     let format: PosterFormat = readRatio();
     let state: State = 'idle';
     let renderToken = 0;
-    let errorKind: ErrorKind = 'render';
     let scrollY = 0;
     let skeletonTimer = 0;
     let slowTimer = 0;
@@ -407,7 +406,6 @@ const uid = law.slug;
     };
 
     const showError = (kind: ErrorKind) => {
-      errorKind = kind;
       setState('error');
       const copy: Record<ErrorKind, [string, string]> = {
         stale: ['页面更新过了', '刷新一下就能重新生成'],
