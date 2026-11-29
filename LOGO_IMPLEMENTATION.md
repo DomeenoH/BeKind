@@ -1,5 +1,7 @@
 # BeKind Logo/Icon/Favicon 技术实现文档
 
+> 本文是 2026-11-02 的实现记录。文中的构建页数、运行状态和部署状态均属于当时快照；当前项目状态以仓库源码、`npm run build` 和 `.workbuddy/architecture/PROGRESS.md` 为准。
+
 ## 设计规范实现
 
 ### 核心图形
@@ -73,9 +75,9 @@
 ```
 ✅ 副标题 `<span>` 在 <640px 隐藏（已有规则，无需改动）
 
-## 构建验证
+## 历史构建验证（2026-11-02）
 
-### 命令执行
+### 当时执行的命令
 ```bash
 # 生成 PNG 图标
 node scripts/generate-icons.js
@@ -86,7 +88,7 @@ node scripts/generate-icons.js
 # Astro 构建
 npm run build
 # ✓ Completed in 13.87s
-# 68 page(s) built
+# 68 page(s) built（当时快照）
 ```
 
 ### 验证结果
@@ -110,25 +112,23 @@ npm run build
 - **ARIA 隐藏**：header 内 SVG 标记 `aria-hidden="true"`（文字已提供信息）
 
 ### 3. 可维护性
-- **自动化脚本**：`scripts/generate-icons.js` 基于 sharp，未来改 icon.svg 后重新运行即可
+- **手动生成脚本**：`scripts/generate-icons.js` 基于 sharp，改动 icon.svg 后可手动重新运行；脚本尚未接入 package script/CI，依赖治理见架构任务池。
 - **令牌化尺寸**：CSS 变量 `--icon-badge: 34px` (计划中，当前直接值)
 - **单一真实来源**：icon.svg 为源文件，PNG 由脚本生成
 
-## 部署状态
+## 记录结论
 
 - ✅ 文件产出完成
 - ✅ 代码集成完成
-- ✅ 构建验证通过
-- 🔄 开发服务器运行中 (http://localhost:4321/)
-- ⏭️ 待用户确认视觉效果后可部署
+- ✅ 2026-11-02 构建验证通过
+- 当前没有开发服务器运行或待部署状态；需要重新确认时，直接运行 `npm run build` 并按当前发布流程检查。
 
-## 下一步建议
+## 后续复核清单
 
 1. **视觉确认**：在浏览器中检查 logo 与现有设计的协调性
 2. **跨浏览器测试**：Safari/Chrome/Firefox 检查 favicon 显示
 3. **移动端测试**：iOS Safari 添加到主屏幕，检查 apple-touch-icon
 4. **PWA 安装测试**：Chrome 提示"安装应用"，检查 icon-512.png
-5. **Git 提交**：确认无误后提交 public/ 新文件和代码更新
 
 ---
 

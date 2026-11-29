@@ -19,6 +19,8 @@
 - [x] 部署前 CI 执行集成验证（`npm run validate`）；本地串行链路测试/类型/边界守卫全过，构建请走新的 `--outDir` 避开本机旧 dist 清理守卫。
 - [x] 处理旧内容抽取脚本：无 npm script/调用方，依赖的旧输入不在仓库且会覆盖现行源码，已删除；未来若需要应另建只读显式输出迁移工具。
 - [x] 纠正过时计数/文档（skill 路由注释、Markdown 导出注释、poster 注释、laws-extra 注释、README 维护规约）；测试锁定语义而非当前条目数。
+- [x] 修正 README 的主标题动效数量与第三方统计脚本描述；将 `LOGO_IMPLEMENTATION.md` 标为 2026-11-02 历史实现记录，移除过期开发服务器/待部署状态。
+- [ ] 明确 `scripts/generate-icons.js` 的维护策略：若继续保留，补 `sharp` devDependency 和 npm script；若不再维护 PNG，删除脚本及文档入口。
 - [x] 修复 query + 场合过滤后 Enter 导航到隐藏条目的缺陷；测试锁定同一候选集合。
 - [x] 删除无调用方、旧输入缺失且会覆写现行源码的 `extract-original-content.mjs`。
 - [x] 别名 slug 禁止重复行；来源引用 slug 必须对应实际法则。
