@@ -27,7 +27,9 @@
 - [ ] 按模块梳理导出范围和高耦合入口；优先从首页交互逻辑抽出纯函数（若能缩小依赖且保持单一检索实现）。
 - [ ] 评估更多 slug registry 精确性守卫（相关表交叉语义、重复目标等）；当前别名/图标/代价是全覆盖，场合 62/81 且按产品规则稀疏，来源 21/81 且有意选填。别名 row 重复与引用孤儿已自动拦截。
 - [x] 修复分享卡比例切换竞态（`e74e9ce`）：未缓存格式不再沿用 ready 状态，进入 loading 并禁用保存/分享动作；缓存命中和 error retry 行为保持不变。
-- [ ] 降低 share UI 的内联脚本复杂度，建立可单测状态机契约（当前用户可见流程跨 Clipboard / Download / Web Share / dialog / localStorage）。本轮审计确认把 capability/action 映射单独搬成 helper 只会形成浅层转发，暂不抽；复制 fallback 的失败反馈与 warmup rejection 仍需浏览器兼容决策后再改。
+- [ ] 降低 share UI 的内联脚本复杂度，建立可单测状态机契约（当前用户可见流程跨 Clipboard / Download / Web Share / dialog / localStorage）。本轮审计确认把 capability/action 映射单独搬成 helper 只会形成浅层转发，暂不抽。
+- [x] 修复前端操作边界：搜索结果同步重排 DOM，保证视觉、键盘和读屏顺序一致；搜索/筛选清除旧分类锚点；复制链接 fallback 校验真实返回值并提供失败反馈；分享预热拒绝被吸收，旧格式异步结果不会覆盖当前缓存。
+- [x] 收口样式与动效边界：触屏不再残留 hover；减少动态效果时取消按压缩放；three-strikes 的最终提示等待计数动画完成；保留现有 focus-visible 和 reduced-motion 静止终态。
 - [x] 删除 `ShareActions.astro` 中只赋值、不读取的 `errorKind` 死状态；保留错误分类参数和现有 UI 分支。
 - [x] 为场合输出顺序、别名最终匹配键和 related target 唯一性补契约测试：`lawSituationsOf` 始终按 registry 顺序输出，标点归一化后的 phrase key 不得跨法则冲突，同一条法则不重复推荐同一目标。
 

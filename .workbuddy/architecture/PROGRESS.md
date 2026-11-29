@@ -62,6 +62,7 @@
 - [x] 文档漂移修正：README 的主标题动效数量改为五条，明确保留 QQ 头像与访问统计脚本；`LOGO_IMPLEMENTATION.md` 标记为 2026-11-02 历史记录，移除过期运行/部署状态。`scripts/generate-icons.js` 的 sharp 依赖策略继续留在 backlog。
 - [x] 清理 `ShareActions.astro` 中未读取的 `errorKind` 状态变量；保留 `ErrorKind` 分类参数。验证：107 tests、Astro check 0 errors、3 个既有 hints、架构守卫通过。
 - [x] 为 `lawSituationsOf` 的 registry 顺序、别名最终匹配键和 related target 唯一性补回归测试；验证：109 tests、Astro check 0 errors、3 个既有 hints、架构守卫通过。
+- [x] 前端交互与分享边界优化：搜索结果重排真实 DOM，筛选清除分类锚点；Clipboard fallback 返回真实结果并覆盖失败反馈；warmup rejection 和旧格式渲染竞态收口；删除 poster 渲染器未使用的宽度测量；触屏 hover、减少动态效果下的按压反馈和 three-strikes 结尾时序修正。验证：113 tests、Astro check 0 errors、2 个既有 deprecation hints、架构守卫通过、83 页构建成功。
 
 ## 后续待决策
 

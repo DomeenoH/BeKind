@@ -167,7 +167,6 @@ const jsonLd = [
 
     const inputNode = document.querySelector<HTMLInputElement>('[data-law-search]');
     const boxNode = document.querySelector<HTMLElement>('[data-search-box]');
-    const cards = [...document.querySelectorAll<HTMLElement>('[data-law-card]')];
     const sections = [...document.querySelectorAll<HTMLElement>('[data-law-section]')];
     const countNode = document.querySelector<HTMLElement>('[data-result-count]');
     const liveEl = document.querySelector<HTMLElement>('[data-result-live]');
@@ -177,6 +176,10 @@ const jsonLd = [
     const statusEl = document.querySelector<HTMLElement>('.search-status');
     const chips = [...document.querySelectorAll<HTMLButtonElement>('[data-situation]')];
     const lawsEl = document.getElementById('laws');
+    const cardsBySection = sections.map((section) => ({
+      grid: section.querySelector<HTMLElement>('.card-grid'),
+      cards: [...section.querySelectorAll<HTMLElement>('[data-law-card]')],
+    }));
 
     if (!inputNode || !boxNode || !countNode || !resetNode || !clearNode || !emptyNode) {
       throw new Error('Missing required law search controls');
@@ -205,8 +208,8 @@ const jsonLd = [
       else url.searchParams.delete('q');
       if (activeSituation) url.searchParams.set('s', activeSituation);
       else url.searchParams.delete('s');
-      // 换搜索要清掉旧锚点，否则刷新后锚点会把筛选条件顶回去
-      if (url.hash.startsWith('#law-')) url.hash = '';
+      // 搜索/筛选要清掉旧锚点，否则刷新后分类锚点会把筛选结果顶出视口。
+      url.hash = '';
       history.replaceState(null, '', url);
     }
 
@@ -219,11 +222,21 @@ const jsonLd = [
 
       const rank = new Map(latest.map((item, index) => [item.doc.slug, index]));
 
-      cards.forEach((card) => {
-        const position = rank.get(card.dataset.slug ?? '');
-        card.hidden = filtering && position === undefined;
-        // 组内按相关度排；清空时把 order 交还给 DOM 顺序
-        card.style.order = query && position !== undefined ? String(position) : '';
+      cardsBySection.forEach(({ grid, cards: originalCards }) => {
+        if (!grid) return;
+        const orderedCards = filtering
+          ? [...originalCards].sort((a, b) => {
+              const aPosition = rank.get(a.dataset.slug ?? '') ?? Number.POSITIVE_INFINITY;
+              const bPosition = rank.get(b.dataset.slug ?? '') ?? Number.POSITIVE_INFINITY;
+              return aPosition - bPosition;
+            })
+          : originalCards;
+
+        orderedCards.forEach((card) => {
+          const position = rank.get(card.dataset.slug ?? '');
+          card.hidden = filtering && position === undefined;
+          grid.append(card);
+        });
       });
 
       let visible = 0;
@@ -325,6 +338,7 @@ const jsonLd = [
     if (isSituationId(initialSituation)) {
       activeSituation = initialSituation;
     }
-    applyFilters({ silent: !initialQuery && !activeSituation });
+    applyFilters({ silent: true });
+    if (initialQuery || activeSituation) writeUrl(input.value.trim());
   </script>
 </BaseLayout>

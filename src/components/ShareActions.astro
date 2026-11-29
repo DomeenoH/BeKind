@@ -135,6 +135,7 @@ const uid = law.slug;
 <script>
   import type { PosterFormat } from '../lib/poster-layout';
   import type { PosterContent } from '../lib/share-poster';
+  import { copyWithExecCommand } from '../lib/share-runtime';
 
   type ErrorKind = 'stale' | 'offline' | 'render';
   type State = 'idle' | 'loading' | 'ready' | 'error';
@@ -299,29 +300,58 @@ const uid = law.slug;
       window.setTimeout(() => button.classList.remove('is-success'), 2000);
     };
 
-    const fallbackCopy = (text: string) => {
-      const area = document.createElement('textarea');
-      area.value = text;
-      area.style.position = 'fixed';
-      area.style.opacity = '0';
-      document.body.appendChild(area);
-      area.select();
-      document.execCommand('copy');
-      area.remove();
+    const fallbackCopy = (text: string) => copyWithExecCommand(
+      text,
+      () => {
+        const area = document.createElement('textarea');
+        area.style.position = 'fixed';
+        area.style.opacity = '0';
+        document.body.appendChild(area);
+        return area;
+      },
+      (command) => document.execCommand(command),
+    );
+
+    const showCopyFailure = () => {
+      const message = '复制失败，请手动复制链接';
+      if (dialog.open) {
+        status.textContent = message;
+        hint.hidden = false;
+        hint.textContent = message;
+        window.setTimeout(() => {
+          if (hint.textContent === message) hint.hidden = true;
+        }, 4000);
+        return;
+      }
+      feedback.textContent = message;
+      feedback.classList.add('is-error');
+      window.setTimeout(() => {
+        if (feedback.textContent === message) {
+          feedback.textContent = '';
+          feedback.classList.remove('is-error');
+        }
+      }, 4000);
     };
 
     const copyLink = async (button?: HTMLButtonElement, labelEl?: HTMLElement | null) => {
+      let copied = false;
       try {
         await navigator.clipboard.writeText(shareText);
+        copied = true;
       } catch {
-        fallbackCopy(shareText);
+        copied = fallbackCopy(shareText);
       }
-      if (button && labelEl) flash(button, labelEl, '已复制');
-      else {
-        feedback.textContent = '已复制';
-        window.setTimeout(() => {
-          if (feedback.textContent === '已复制') feedback.textContent = '';
-        }, 1800);
+      if (copied) {
+        feedback.classList.remove('is-error');
+        if (button && labelEl) flash(button, labelEl, '已复制');
+        else {
+          feedback.textContent = '已复制';
+          window.setTimeout(() => {
+            if (feedback.textContent === '已复制') feedback.textContent = '';
+          }, 1800);
+        }
+      } else {
+        showCopyFailure();
       }
     };
 
@@ -489,6 +519,8 @@ const uid = law.slug;
     const ensure = (target: PosterFormat) => {
       const cached = cache.get(target);
       if (cached) {
+        // 让正在生成的另一种比例失效，避免它稍后失败时覆盖当前已缓存预览。
+        renderToken += 1;
         applyEntry(cached);
         return;
       }
@@ -513,7 +545,9 @@ const uid = law.slug;
 
     // 桌面端 hover/focus 时先把渲染器拉下来；真正点击时通常已经在缓存里。
     const warmup = () => {
-      void import('../lib/poster-render');
+      void import('../lib/poster-render').catch(() => {
+        // 预热失败不应制造 unhandled rejection；正式点击时仍会走 render 错误态。
+      });
     };
     generateButton.addEventListener('pointerenter', warmup, { once: true });
     generateButton.addEventListener('focus', warmup, { once: true });

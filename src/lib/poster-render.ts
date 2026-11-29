@@ -321,7 +321,6 @@ export async function renderPoster(
   );
 
   const english = content.englishTitle.toLocaleUpperCase('en-US');
-  const englishWidth = measureTracked(ctx, english, 11, 700, 0.15);
   const englishMax = metrics.contentRight - 78 - categoryWidth - 20;
   drawTracked(
     ctx,

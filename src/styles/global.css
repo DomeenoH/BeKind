@@ -1350,7 +1350,7 @@ summary {
   border: 1px solid var(--ink);
   border-radius: 999px;
   opacity: 0;
-  animation: strikes-call 2.6s var(--ease) both;
+  animation: strikes-call 2.6s var(--ease) 1.7s both;
 }
 
 @keyframes strikes-dot {
@@ -2514,8 +2514,14 @@ summary {
     color 0.18s var(--ease), transform 0.1s var(--ease);
 }
 
-.share-button:hover {
-  border-color: var(--ink);
+@media (hover: hover) and (pointer: fine) {
+  .share-button:hover {
+    border-color: var(--ink);
+  }
+
+  .share-button.primary:hover {
+    background: #000;
+  }
 }
 
 .share-button:active {
@@ -2526,10 +2532,6 @@ summary {
   color: #fff;
   background: var(--ink);
   border-color: var(--ink);
-}
-
-.share-button.primary:hover {
-  background: #000;
 }
 
 .share-button.is-success {
@@ -2690,9 +2692,11 @@ summary {
     transform var(--dur-press) var(--ease-out);
 }
 
-.icon-button:hover {
-  color: var(--ink);
-  background: var(--paper-2);
+@media (hover: hover) and (pointer: fine) {
+  .icon-button:hover {
+    color: var(--ink);
+    background: var(--paper-2);
+  }
 }
 
 .icon-button:active {
@@ -2757,9 +2761,11 @@ summary {
     border-color var(--dur-fast) var(--ease), transform var(--dur-press) var(--ease-out);
 }
 
-.share-ratio-option:hover span {
-  color: var(--ink-2);
-  border-color: var(--line);
+@media (hover: hover) and (pointer: fine) {
+  .share-ratio-option:hover span {
+    color: var(--ink-2);
+    border-color: var(--line);
+  }
 }
 
 .share-ratio-option:active span {
@@ -3451,7 +3457,10 @@ html.share-open body {
     transform: none;
   }
 
-  .situation-chip:active {
+  .situation-chip:active,
+  .share-button:active,
+  .icon-button:active,
+  .share-ratio-option:active span {
     transform: none;
   }
 
