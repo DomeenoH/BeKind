@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { orderedLaws } from './laws';
 import { situations } from './law-types';
-import { lawSituations } from './law-situations';
+import { lawSituations, lawSituationsOf } from './law-situations';
 
 const slugs = new Set(orderedLaws.map((law) => law.slug));
 const situationIds = situations.map((item) => item.id);
@@ -25,6 +25,15 @@ describe('场合标注', () => {
       for (const id of list) {
         expect(ids.has(id), `${slug} 用了没登记的场合：${id}`).toBe(true);
       }
+    }
+  });
+
+  it('输出按 registry 顺序稳定排列', () => {
+    const order = new Map(situations.map((item, index) => [item.id, index]));
+
+    for (const slug of Object.keys(lawSituations)) {
+      const list = lawSituationsOf(slug);
+      expect(list).toEqual([...list].sort((a, b) => order.get(a)! - order.get(b)!));
     }
   });
 

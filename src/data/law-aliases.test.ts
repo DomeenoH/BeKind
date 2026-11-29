@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { lawAliases } from './law-aliases';
 import { orderedLaws } from './laws';
-import { lawSearchText, normalizeText } from '../lib/law-search';
+import { buildPhraseIndex, lawSearchText, normalizeText } from '../lib/law-search';
 
 const bySlug = new Map(orderedLaws.map((law) => [law.slug, law]));
 
@@ -51,6 +51,19 @@ describe('检索别名表', () => {
         seen.set(key, alias.slug);
       }
     }
+    expect(conflicts, conflicts.join('\n')).toEqual([]);
+  });
+
+  it('最终匹配键不能跨法则冲突', () => {
+    const owners = new Map<string, string>();
+    const conflicts: string[] = [];
+
+    for (const entry of buildPhraseIndex(lawAliases)) {
+      const owner = owners.get(entry.phrase);
+      if (owner && owner !== entry.slug) conflicts.push(`${entry.phrase}: ${owner} / ${entry.slug}`);
+      owners.set(entry.phrase, entry.slug);
+    }
+
     expect(conflicts, conflicts.join('\n')).toEqual([]);
   });
 

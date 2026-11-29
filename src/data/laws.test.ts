@@ -187,6 +187,7 @@ describe('BeKind content registry', () => {
     Object.entries(relatedLaws).forEach(([slug, targets]) => {
       expect(slugs.has(slug), slug).toBe(true);
       expect(targets.length, slug).toBeGreaterThan(0);
+      expect(new Set(targets).size, `${slug} 的 related target 重复`).toBe(targets.length);
       targets.forEach((target) => {
         expect(slugs.has(target), `${slug} → ${target}`).toBe(true);
         expect(target, `${slug} → ${target}`).not.toBe(slug);
