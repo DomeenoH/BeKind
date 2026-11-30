@@ -58,19 +58,20 @@ describe('BeKind content registry', () => {
     expect(xyProblem.good?.explanationHtml).toContain('我之所以想做 <strong>Y</strong>');
   });
 
-  it('defines first principles and demonstrates derivation rather than analogy', () => {
+  it('defines first principles with a simple practical derivation', () => {
     const law = orderedLaws.find((entry) => entry.slug === 'first-principles');
     const explanation = law?.good?.explanationHtml ?? '';
     const badExplanation = law?.bad?.explanationHtml ?? '';
 
-    expect(law?.summary).toBe('从基本命题出发，以逻辑推演重建认知。');
-    expect(explanation).toContain('最基本、不可再简化的命题');
+    expect(law?.summary).toBe('从基本命题出发，用逻辑推演重建认知。');
+    expect(explanation).toContain('从最基本、不可再简化的命题出发');
     expect(explanation).toContain('通过逻辑推演重建认知');
     expect(explanation).toContain('回归事物本质而非依赖经验或类比');
-    expect(explanation).toContain('匀速时合力为零');
-    expect(explanation).toContain('平均机械功率约980瓦');
-    expect(badExplanation).toContain('相似经历不能替代推导');
+    expect(explanation).toContain('热量到中心的距离更短');
+    expect(explanation).toContain('筷子能轻松穿过就熟了');
+    expect(badExplanation).toContain('照搬时间没解释为什么');
     expect(explanation).not.toContain('租房');
+    expect(explanation).not.toContain('机械功率');
   });
 
   it('uses HTTPS for every extracted QQ avatar and excludes rewritten AI copy', () => {

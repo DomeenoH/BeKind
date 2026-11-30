@@ -350,39 +350,38 @@ export const expandLaws: Law[] = [
     category: 'thinking',
     title: '第一性原理',
     englishTitle: 'First Principles',
-    summary: '从基本命题出发，以逻辑推演重建认知。',
+    summary: '从基本命题出发，用逻辑推演重建认知。',
     layout: 'comparison',
     hero: {
       titleHtml: '第一性原理',
       subtitleHtml: 'First Principles',
-      leadHtml: '从不可再简化的命题出发，<br>\n                    通过逻辑推演重建认知。',
+      leadHtml: '先找最基本的命题，<br>\n                    再从那里推导答案。',
     },
     bad: {
-      titleHtml: '❌ 拿相似案例套答案',
+      titleHtml: '❌ 死记一个时间',
       lines: [
-        { character: 'cider', name: '西打', time: '20:10', text: '100公斤货物计划10秒升高10米，估算吊机功率。' },
-        { character: 'domino', name: '多米诺', time: '20:11', text: '隔壁仓库用5千瓦吊机，我们也买同款。' },
-        { character: 'cider', name: '西打', time: '20:12', text: '只知道他们也搬货，没算过这边需要多少。' },
+        { character: 'cider', name: '西打', time: '20:10', text: '土豆炖汤，大块总是外软里硬。' },
+        { character: 'domino', name: '多米诺', time: '20:11', text: '菜谱说煮20分钟，照着做就行。' },
+        { character: 'cider', name: '西打', time: '20:12', text: '可今天小块都煮烂了，大块芯还硬。' },
       ],
       explanationHtml:
-        '<div>\n<h3 style="margin-top:0">相似经历不能替代推导</h3>\n<p>隔壁仓库的货重、提升高度、速度和设备条件都未必相同。拿一个看起来相似的案例当结论，省掉了推理，也没有证明这台设备适合当前任务。</p>\n</div>',
+        '<div>\n<h3 style="margin-top:0">照搬时间没解释为什么</h3>\n<p>同样煮20分钟，土豆块大小不同，中心受热的速度也不同。把一次经验当成固定答案，遇到条件变化就不灵了。</p>\n</div>',
     },
     good: {
-      titleHtml: '✅ 从基本命题重新推导',
+      titleHtml: '✅ 从加热原理推做法',
       lines: [
-        { character: 'cider', name: '西打', time: '20:10', text: '100公斤货物计划10秒匀速升高10米，估算功率。' },
-        { character: 'domino', name: '多米诺', time: '20:11', text: '匀速时合力为零，提升力要平衡重力mg。' },
-        { character: 'cider', name: '西打', time: '20:12', text: '近地面g约9.8，提升力就是980牛。' },
-        { character: 'domino', name: '多米诺', time: '20:13', text: '提升做功约为力乘距离，等于9800焦耳。' },
-        { character: 'cider', name: '西打', time: '20:14', text: '10秒完成，平均功率就是980瓦。' },
-        { character: 'domino', name: '多米诺', time: '20:15', text: '这是理想值，电机还得算效率和启动峰值。' },
+        { character: 'cider', name: '西打', time: '20:10', text: '大块土豆外面熟了，中心还是硬的。' },
+        { character: 'domino', name: '多米诺', time: '20:11', text: '热量从热水往土豆里传，中心最晚热透。' },
+        { character: 'cider', name: '西打', time: '20:12', text: '那切小块，热量到中心的路更短。' },
+        { character: 'domino', name: '多米诺', time: '20:13', text: '对，再戳最厚那块，筷子轻松穿过就熟。' },
+        { character: 'cider', name: '西打', time: '20:14', text: '这样不用死守菜谱上的20分钟了。' },
       ],
       explanationHtml:
-        '<div>\n<h3 style="margin-top:0">从基本命题一步步推出</h3>\n<p>第一性原理是一种从最基本、不可再简化的命题出发，通过逻辑推演重建认知的方法，旨在回归事物本质而非依赖经验或类比。</p>\n<p>先写清模型和条件：采用近地面重力模型，忽略阻力，货物匀速提升。匀速时合力为零，所以提升力等于重力mg，约980牛。提升10米所做的功为力乘距离，约9800焦耳。功率是单位时间做功，10秒完成，传给货物的平均机械功率约980瓦。这是理想值，电机输入还要计入效率，选型还要考虑启动峰值。</p>\n<p>这里的「不可再简化」指当前问题采用的基础命题和模型，不代表它们脱离条件也绝对成立。先明确前提，再逐步推出结论。经验可校验计算，类比本身不能代替推导。</p>\n</div>',
+        '<div>\n<h3 style="margin-top:0">从最基本的事实推出做法</h3>\n<p>第一性原理是一种从最基本、不可再简化的命题出发，通过逻辑推演重建认知的方法，旨在回归事物本质而非依赖经验或类比。</p>\n<p>热量从热水传进更冷的土豆，中心最晚受热。块切小后，热量到中心的距离更短，所以通常熟得更快。由这个加热原理，就能推出一个做法：想快点熟，就切小块。</p>\n<p>实际下锅后，戳一下最厚的那块，筷子能轻松穿过就熟了。锅具和火力会影响时间，但不改变判断方法：先找原因，再从原因推出做法。</p>\n</div>',
     },
     footerHtml: footer(
-      '有人希望你从货物、提升高度和时间算出所需功率，再选设备。',
-      '论证是否成立，要看前提、测量值和模型是否适用。经验可以校验结论，类比代替不了推演。'
+      '有人希望你不用死记分钟数，知道怎么判断土豆熟没熟。',
+      '经验能给你一个大概时间，但土豆大小、锅具和火力都会改变结果。看清加热原理，再检查最厚的一块，更稳。'
     ),
   },
   {
