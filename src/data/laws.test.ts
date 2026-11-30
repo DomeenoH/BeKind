@@ -58,6 +58,17 @@ describe('BeKind content registry', () => {
     expect(xyProblem.good?.explanationHtml).toContain('我之所以想做 <strong>Y</strong>');
   });
 
+  it('explains first-principles reasoning from basic facts and inference', () => {
+    const law = orderedLaws.find((entry) => entry.slug === 'first-principles');
+    const explanation = law?.good?.explanationHtml ?? '';
+
+    expect(law?.summary).toBe('检验前提，从基础事实推导结论。');
+    expect(explanation).toContain('最基本、不可再简化的事实或命题');
+    expect(explanation).toContain('经逻辑推演');
+    expect(explanation).toContain('是西打自己的取舍');
+    expect(explanation).toContain('经验可以提供线索和证据');
+  });
+
   it('uses HTTPS for every extracted QQ avatar and excludes rewritten AI copy', () => {
     const content = JSON.stringify(orderedLaws);
     expect(content).not.toContain('http://q1.qlogo.cn');
