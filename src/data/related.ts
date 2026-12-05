@@ -11,7 +11,7 @@ export const relatedLaws: Record<string, string[]> = {
   'follow-up-after-solved': ['denver-coder-9', 'ask-in-public'],
   'ask-in-public': ['denver-coder-9', 'follow-up-after-solved'],
 
-  'no-pointless-politeness': ['one-message', 'respect-bandwidth'],
+  'no-pointless-politeness': ['can-i-ask', 'one-message', 'respect-bandwidth'],
   'one-message': ['no-pointless-politeness', 'respect-bandwidth'],
   'respect-bandwidth': ['one-message', 'no-pointless-politeness', 'make-it-easy-to-reply'],
   'make-it-easy-to-reply': ['respect-bandwidth', 'one-message'],
@@ -25,7 +25,7 @@ export const relatedLaws: Record<string, string[]> = {
   'principle-of-charity': ['hanlons-razor', 'steelmanning'],
   'fundamental-attribution-error': ['hanlons-razor', 'principle-of-charity'],
 
-  'dont-ask-to-ask': ['it-didnt-work', 'dont-cry-bug'],
+  'dont-ask-to-ask': ['can-i-ask', 'it-didnt-work', 'dont-cry-bug'],
   'it-didnt-work': ['dont-ask-to-ask', 'dont-cry-bug'],
   'dont-cry-bug': ['it-didnt-work', 'dont-ask-to-ask'],
 
@@ -58,7 +58,7 @@ export const relatedLaws: Record<string, string[]> = {
   'ask-before-introducing': ['assume-public', 'dont-doxx', 'heard-vs-verified'],
   // 补齐 2026-11 之前一直没挂关联的 37 条。按主题成组，互相指。
   // 提问与求助
-  'no-hello': ['xy-problem', 'dont-ask-to-ask', 'one-message'],
+  'no-hello': ['can-i-ask', 'xy-problem', 'dont-ask-to-ask', 'one-message'],
   'xy-problem': ['no-hello', 'smart-questions', 'meaningful-title', 'first-principles'],
   'meaningful-title': ['xy-problem', 'it-didnt-work', 'dont-cry-bug'],
 
@@ -112,4 +112,7 @@ export const relatedLaws: Record<string, string[]> = {
   'first-principles': ['xy-problem', 'occams-razor', 'chestertons-fence'],
   // 2026-11 第四批：别跟烂人烂事纠缠。
   'happy-yield': ['dont-feed-the-trolls', 'online-disinhibition', 'hanlons-razor'],
+
+  // 2026-12：先给问题，再要同意。
+  'can-i-ask': ['dont-ask-to-ask', 'no-hello', 'no-pointless-politeness'],
 };

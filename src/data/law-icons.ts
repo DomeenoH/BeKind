@@ -85,6 +85,7 @@ export const lawIconNames = {
   'let-them-finish-the-good-news': 'PartyPopper',
   'first-principles': 'Blocks',
   'happy-yield': 'Heart',
+  'can-i-ask': 'MessageCircle',
 } as const;
 
 export type LawIconName = (typeof lawIconNames)[keyof typeof lawIconNames];

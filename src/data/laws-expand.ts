@@ -1,7 +1,7 @@
 import type { Law } from './law-types';
 
 /**
- * 2026-11 第二批增补的 10 条（order 72–81）。
+ * 2026-11 第二批增补的 10 条（order 72–81），加 2026-12 新增的一条（order 82）。
  *
  * 前一批在 laws-extra.ts。这里单独开一个文件，理由一样：
  * 别每次加条目都去动五千行的 laws.ts。
@@ -428,6 +428,45 @@ export const expandLaws: Law[] = [
     footerHtml: footer(
       '有人希望你别为一句气话，把今天要紧的事搭进去。',
       '「幸福者退让」在网上流传很广，常被归到罗翔名下，原视频我没找到。意思相近的还有大卫·波莱《垃圾车法则》里的「命贵者退」。这一条按经验总结处理。',
+    ),
+  },
+  {
+    slug: 'can-i-ask',
+    order: 82,
+    category: 'clarity',
+    title: '别问能不能问',
+    englishTitle: 'Just Ask the Question',
+    summary: '把问题一起说出来，别先要一句同意。',
+    layout: 'comparison',
+    hero: {
+      titleHtml: '别问能不能问',
+      subtitleHtml: 'Just Ask the Question',
+      leadHtml: '「有个问题，能问吗？」<br>对方连问题是什么都不知道，就得先表态。',
+    },
+    bad: {
+      titleHtml: '❌ 先要一句同意',
+      lines: [
+        { character: 'cider', name: '西打', time: '21:22', text: '我有一个问题挺好奇的，不知道可不可以问一下？' },
+        { character: 'domino', name: '多米诺', time: '21:23', text: '有问题就直接问。你问能不能问，我怎么答？' },
+        { character: 'domino', name: '多米诺', time: '21:23', text: '我说不能吧，你不乐意。我说能吧，问题还没看见。' },
+        { name: '（两分钟后）', time: '21:25', text: '问题还在输入框里。', tone: 'aside' },
+      ],
+      explanationHtml:
+        '<div>\n<h3 style="margin-top:0">先要答案，再给问题</h3>\n<p>「能不能问」把决定推给了对方。他还没看见问题，就要先决定让不让你问。说不能，像是不肯帮忙。说能，等于答应回答一个还没听过的问题。</p>\n<p>两个来回花掉，问题还停在原地。你想的是先试探一下，他收到的是一道没有答案的选择题。</p>\n</div>',
+    },
+    good: {
+      titleHtml: '✅ 问题放进第一句',
+      lines: [
+        { character: 'cider', name: '西打', time: '21:22', text: '多米诺，问个事：群里那个打卡机器人怎么关？' },
+        { character: 'domino', name: '多米诺', time: '21:23', text: '在设置里关，我截个图给你。' },
+        { character: 'cider', name: '西打', time: '21:23', text: '看到了，谢啦。' },
+      ],
+      explanationHtml:
+        '<div>\n<h3 style="margin-top:0">第一句就把问题带上</h3>\n<p>问题写在开头，对方扫一眼就知道自己能不能答，也知道要不要先查东西。能答的直接回，在忙的会说一句晚点回。</p>\n<p>怕太突然，加个称呼就够了。「多米诺，问个事」，后面直接跟上问题。客气不用单独占一条消息。</p>\n</div>',
+    },
+    footerHtml: footer(
+      '有人希望你把问题放进第一句，别先要一句同意。',
+      '出处不明。英文社区常说 ask to ask，指先问「有人会吗」再问具体问题，dontasktoask.com 专门讲过这件事。中文里那句「可以问个问题吗」是同一类开场，只是包了一层礼貌。这一条按经验总结处理。',
     ),
   },
 ];

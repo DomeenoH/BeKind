@@ -77,6 +77,7 @@ export const lawSituations: Record<string, SituationId[]> = {
   'let-them-finish-the-good-news': ['dm', 'group'],
   'first-principles': ['dm'],
   'happy-yield': ['dm'],
+  'can-i-ask': ['dm'],
 };
 
 // 输出统一按 situations 表的顺序排。数据里怎么写都行，别让 DOM 上出现
