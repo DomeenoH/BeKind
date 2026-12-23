@@ -1,7 +1,7 @@
 import type { Law } from './law-types';
 
 /**
- * 2026-11 第二批增补的 10 条（order 72–81），加 2026-12 新增的一条（order 82）。
+ * 2026-11 第二批增补的 10 条（order 72–81），加 2026-12 新增的 6 条（order 82–87）。
  *
  * 前一批在 laws-extra.ts。这里单独开一个文件，理由一样：
  * 别每次加条目都去动五千行的 laws.ts。
@@ -350,38 +350,38 @@ export const expandLaws: Law[] = [
     category: 'thinking',
     title: '第一性原理',
     englishTitle: 'First Principles',
-    summary: '从基本命题出发，用逻辑推演重建认知。',
+    summary: '拆掉默认前提，从基本事实推导。',
     layout: 'comparison',
     hero: {
       titleHtml: '第一性原理',
       subtitleHtml: 'First Principles',
-      leadHtml: '先找最基本的命题，<br>\n                    再从那里推导答案。',
+      leadHtml: '先把「理所当然」摆上桌面，<br>\n                    拆到最基本的事实再推。',
     },
     bad: {
-      titleHtml: '❌ 死记一个时间',
+      titleHtml: '❌ 拿惯例当铁律',
       lines: [
-        { character: 'cider', name: '西打', time: '20:10', text: '土豆炖汤，大块总是外软里硬。' },
-        { character: 'domino', name: '多米诺', time: '20:11', text: '菜谱说煮20分钟，照着做就行。' },
-        { character: 'cider', name: '西打', time: '20:12', text: '可今天小块都煮烂了，大块芯还硬。' },
+        { character: 'cider', name: '西打', time: '14:10', text: '咱们的周会最近老超一小时，大家都不爱听。' },
+        { character: 'bot327', name: '群友', time: '14:11', text: '把每人汇报限在三分钟吧，大厂都这么开。' },
+        { character: 'domino', name: '多米诺', time: '14:12', text: '可上次限了时间，大家念得更快，卡住的事还是没解决。' },
       ],
       explanationHtml:
-        '<div>\n<h3 style="margin-top:0">照搬时间没解释为什么</h3>\n<p>同样煮20分钟，土豆块大小不同，中心受热的速度也不同。把一次经验当成固定答案，遇到条件变化就不灵了。</p>\n</div>',
+        '<div>\n<h3 style="margin-top:0">把习惯当成了前提</h3>\n<p>「每周必须开会」「每人都要轮流汇报」只是大家沿用下来的习惯，从来没人验证过它是不是必要条件。不拆前提，只在旧框框里压时间，开得再快也还是浪费时间。</p>\n</div>',
     },
     good: {
-      titleHtml: '✅ 从加热原理推做法',
+      titleHtml: '✅ 拆前提，小步试',
       lines: [
-        { character: 'cider', name: '西打', time: '20:10', text: '大块土豆外面熟了，中心还是硬的。' },
-        { character: 'domino', name: '多米诺', time: '20:11', text: '热量从热水往土豆里传，中心最晚热透。' },
-        { character: 'cider', name: '西打', time: '20:12', text: '那切小块，热量到中心的路更短。' },
-        { character: 'domino', name: '多米诺', time: '20:13', text: '对，再戳最厚那块，筷子轻松穿过就熟。' },
-        { character: 'cider', name: '西打', time: '20:14', text: '这样不用死守菜谱上的20分钟了。' },
+        { character: 'cider', name: '西打', time: '14:10', text: '咱们的周会最近老超一小时，大家都不爱听。' },
+        { character: 'domino', name: '多米诺', time: '14:11', text: '先列一下默认前提：开会是为了同步进度，还是解决卡点？' },
+        { character: 'cider', name: '西打', time: '14:12', text: '同步进度写文档就行，真正需要碰头的只有跨人卡点。' },
+        { character: 'domino', name: '多米诺', time: '14:13', text: '那下周先试一次：进度发群里，只约有卡点的人开十五分钟。' },
+        { character: 'tail', name: '尾巴', time: '14:14', text: '行，先试一周看效果，不行再调。' },
       ],
       explanationHtml:
-        '<div>\n<h3 style="margin-top:0">从最基本的事实推出做法</h3>\n<p>第一性原理是一种从最基本、不可再简化的命题出发，通过逻辑推演重建认知的方法，旨在回归事物本质而非依赖经验或类比。</p>\n<p>热量从热水传进更冷的土豆，中心最晚受热。块切小后，热量到中心的距离更短，所以通常熟得更快。由这个加热原理，就能推出一个做法：想快点熟，就切小块。</p>\n<p>实际下锅后，戳一下最厚的那块，筷子能轻松穿过就熟了。锅具和火力会影响时间，但不改变判断方法：先找原因，再从原因推出做法。</p>\n</div>',
+        '<div>\n<h3 style="margin-top:0">拆到基本事实，再小规模验证</h3>\n<p>先把「理所当然」的默认前提逐条写出来审视。很多被当成定律的东西，其实只是顺手沿用的习惯。</p>\n<p>拆到最基本的事实再推导。日常小事借类比省力就行，真遇到反复卡壳的大事，就回到基本事实重算一遍。</p>\n<p>拆完别光在群里讲道理，用小规模试一次验证。试一周看结果，比空聊十套方案都准。</p>\n</div>',
     },
     footerHtml: footer(
-      '有人希望你不用死记分钟数，知道怎么判断土豆熟没熟。',
-      '经验能给你一个大概时间，但土豆大小、锅具和火力都会改变结果。看清加热原理，再检查最厚的一块，更稳。'
+      '有人希望你别拿「大家一直这么干」当理由，先拆开默认前提看看。',
+      '亚里士多德在《形而上学》里把第一性原理定义为认识事物的第一基础，后来常被工程和决策领域用来指代「拆掉类比、回到基本事实」。放到沟通里，就是把隐含假设摆到明面上一起核对。',
     ),
   },
   {
@@ -467,6 +467,206 @@ export const expandLaws: Law[] = [
     footerHtml: footer(
       '有人希望你把问题放进第一句，别先要一句同意。',
       '出处不明。英文社区常说 ask to ask，指先问「有人会吗」再问具体问题，dontasktoask.com 专门讲过这件事。中文里那句「可以问个问题吗」是同一类开场，只是包了一层礼貌。这一条按经验总结处理。',
+    ),
+  },
+  {
+    slug: 'second-order-thinking',
+    order: 83,
+    category: 'thinking',
+    title: '二阶思维',
+    englishTitle: 'Second-Order Thinking',
+    summary: '发之前连问两次「然后呢」，想想后面怎么发酵。',
+    layout: 'comparison',
+    hero: {
+      titleHtml: '二阶思维',
+      subtitleHtml: 'Second-Order Thinking',
+      leadHtml: '一句话发出去爽两秒，<br>\n                    后面要收拾两天。',
+    },
+    bad: {
+      titleHtml: '❌ 只想这一句爽不爽',
+      lines: [
+        { character: 'cider', name: '西打', time: '21:10', text: '@群友 你昨天改的那版文案，把核心卖点全删了，到底看没看需求？' },
+        { character: 'bot327', name: '群友', time: '21:12', text: '我按老板上周说的精简的，你当时也没在群里提啊。' },
+        { character: 'cider', name: '西打', time: '21:13', text: '需求文档一直在群文件里，自己不看怪谁？' },
+        { name: '（二十分钟后）', time: '21:33', text: '大群鸦雀无声，没人再敢接这个活。', tone: 'aside' },
+      ],
+      explanationHtml:
+        '<div>\n<h3 style="margin-top:0">一阶效果是出气，二阶效果是冷场</h3>\n<p>一阶思维只看当下：我在群里指出错误，痛快了。没往后多想一步：对方当众下不来台，第一反应肯定是甩锅自保，旁观的人也会顺手学会「多做多错」。</p>\n<p>一句话把问题从「改文案」推成了「保面子」，后面要花三倍力气才能把人拉回正事。</p>\n</div>',
+    },
+    good: {
+      titleHtml: '✅ 连问两次「然后呢」',
+      lines: [
+        { character: 'cider', name: '西打', time: '21:10', text: '这版文案少了一段核心卖点，我刚和群友私聊对了一下，是上周口径有出入。' },
+        { character: 'cider', name: '西打', time: '21:11', text: '我们把两版合了一下，新链接放这了，大家看下有没有漏的。' },
+        { character: 'bot327', name: '群友', time: '21:12', text: '我看完了，这版没问题，谢谢补上。' },
+        { character: 'domino', name: '多米诺', time: '21:13', text: '清楚了，就按这版发。' },
+      ],
+      explanationHtml:
+        '<div>\n<h3 style="margin-top:0">发之前多算两步</h3>\n<p>点发送前，先连问自己两次「然后呢」。第一次问：对方看到这句会怎么接？第二次问：群里其他人看到，这事会往哪边发酵？</p>\n<p>如果你想要的下一幕是把事改好，就别发一句只能把对方逼进墙角的质问。把台阶留好，后面省下的全是你自己的时间。</p>\n</div>',
+    },
+    footerHtml: footer(
+      '有人希望你点发送前，多往后想两步。',
+      '霍华德·马克斯在《投资最重要的事》里把「一阶思维」和「二阶思维」讲得很透，意思是别只看眼前那一步的直接结果，要看结果引发的连锁反应。',
+    ),
+  },
+  {
+    slug: 'inversion',
+    order: 84,
+    category: 'thinking',
+    title: '逆向思维',
+    englishTitle: 'Inversion',
+    summary: '先想这话怎么说必然聊死，再逐项避开。',
+    layout: 'comparison',
+    hero: {
+      titleHtml: '逆向思维',
+      subtitleHtml: 'Inversion',
+      leadHtml: '不知道怎么把天聊好，<br>\n                    先列怎么聊一定会聊死。',
+    },
+    bad: {
+      titleHtml: '❌ 正着硬凑好听话',
+      lines: [
+        { character: 'domino', name: '多米诺', time: '16:05', text: '西打，我想跟群友提一下他海报配色太乱，怎么说显得情商高？' },
+        { character: 'cider', name: '西打', time: '16:06', text: '你就夸他创意好，再委婉提一嘴？' },
+        { character: 'domino', name: '多米诺', time: '16:08', text: '我发了「创意很棒，就是整体感觉稍微有点不够高级」，他回了个「哦」。' },
+        { character: 'tail', name: '尾巴', time: '16:09', text: '「不够高级」四个字，比直接说不好看还扎人。' },
+      ],
+      explanationHtml:
+        '<div>\n<h3 style="margin-top:0">正着想「高情商」，容易踩进模糊雷区</h3>\n<p>一直想着「怎么说才显得厉害、委婉」，很容易憋出一句空泛的评价。对方听完既不知道怎么改，又觉得你在拐弯抹角嫌弃他。</p>\n</div>',
+    },
+    good: {
+      titleHtml: '✅ 先排除必死选项',
+      lines: [
+        { character: 'domino', name: '多米诺', time: '16:05', text: '我想跟群友说海报配色太乱，先想想怎么说肯定会聊死。' },
+        { character: 'cider', name: '西打', time: '16:06', text: '当众点名、说「不好看」「不高级」、不给修改方向，占一条就崩。' },
+        { character: 'domino', name: '多米诺', time: '16:07', text: '明白。那我私聊发：主标题和背景色太接近，远看字不太清，把底色压暗一档试试？' },
+        { character: 'tail', name: '尾巴', time: '16:08', text: '全避开了，他一看就知道改哪儿。' },
+      ],
+      explanationHtml:
+        '<div>\n<h3 style="margin-top:0">避开必然翻车的坑，话就已经及格了</h3>\n<p>很多时候你很难一口说出「满分回复」，但你一眼就能认出哪些话发出去必然聊死：当众羞辱、翻旧账、贴标签、只否定不给方向。</p>\n<p>先列三件绝对不能干的事，逐项避开，剩下的那句话多半已经足够体面。</p>\n</div>',
+    },
+    footerHtml: footer(
+      '有人希望你先避开肯定会聊死的说法，再开口。',
+      '数学家卡尔·雅可比的名言「Invert, always invert」，后来被查理·芒格反复引用。比起绞尽脑汁找最优解，先避开必然失败的做法往往更稳。',
+    ),
+  },
+  {
+    slug: 'bayesian-updating',
+    order: 85,
+    category: 'thinking',
+    title: '贝叶斯更新',
+    englishTitle: 'Bayesian Updating',
+    summary: '随新证据慢慢修判断，别一次定性也别死不改口。',
+    layout: 'comparison',
+    hero: {
+      titleHtml: '贝叶斯更新',
+      subtitleHtml: 'Bayesian Updating',
+      leadHtml: '看人别一锤定音，<br>\n                    新证据来了就调一格。',
+    },
+    bad: {
+      titleHtml: '❌ 一次定性，永不翻案',
+      lines: [
+        { character: 'bot327', name: '群友', time: '11:20', text: '上次约多米诺拍片他迟到半小时，这人就是不靠谱。' },
+        { character: 'cider', name: '西打', time: '11:21', text: '后来那三次活动他都提前二十分钟到的，设备也帮着架好了。' },
+        { character: 'bot327', name: '群友', time: '11:22', text: '那是装的，本性改不了，反正我以后不信他。' },
+      ],
+      explanationHtml:
+        '<div>\n<h3 style="margin-top:0">把一次样本焊死成终身标签</h3>\n<p>只凭一件事就给一个人盖棺定论，后面不管对方拿出多少新表现，都当成「例外」过滤掉。另一种极端是刚听一句新风声就彻底反转，这两种都没把证据按分量算。</p>\n</div>',
+    },
+    good: {
+      titleHtml: '✅ 有新证据就微调',
+      lines: [
+        { character: 'bot327', name: '群友', time: '11:20', text: '上次多米诺迟到半小时，我当时还挺担心这次活动也会拖。' },
+        { character: 'cider', name: '西打', time: '11:21', text: '他后面三次都提前到了，还把清单提前一天发群里。' },
+        { character: 'bot327', name: '群友', time: '11:22', text: '嗯，那看来上次真是赶上修路。这次交给他我放心多了。' },
+        { character: 'tail', name: '尾巴', time: '11:23', text: '按最近的表现更新判断，对人对己都省心。' },
+      ],
+      explanationHtml:
+        '<div>\n<h3 style="margin-top:0">判断是动态刻度，不是开关</h3>\n<p>贝叶斯更新讲的是很朴素的一件事：你心里本来对某人或某事有个初步判断，每出现一条靠谱的新证据，就把判断往新方向挪一格。</p>\n<p>别因为一次失误就把人一棍子打死，也别因为面子死不改口。承认「我之前看走眼了，现在觉得他挺稳」，反而显得你清醒。</p>\n</div>',
+    },
+    footerHtml: footer(
+      '有人希望你按新证据慢慢修判断，别一直拿老黄历看人。',
+      '源于托马斯·贝叶斯的条件概率定理：先验判断结合新证据，得出更新后的后验判断。用在日常沟通里，就是让看法跟着事实走。',
+    ),
+  },
+  {
+    slug: 'opportunity-cost',
+    order: 86,
+    category: 'systems',
+    title: '机会成本',
+    englishTitle: 'Opportunity Cost',
+    summary: '吵赢这一架挤掉的是什么，注意力花在哪关系就长在哪。',
+    layout: 'comparison',
+    hero: {
+      titleHtml: '机会成本',
+      subtitleHtml: 'Opportunity Cost',
+      leadHtml: '你花两小时吵赢一个陌生人，<br>\n                    那两小时本来能陪谁？',
+    },
+    bad: {
+      titleHtml: '❌ 为了赢一架搭掉一整晚',
+      lines: [
+        { character: 'cider', name: '西打', time: '22:40', text: '晚饭凉了，你还在回那个评论区？' },
+        { character: 'domino', name: '多米诺', time: '22:41', text: '那人曲解我意思，我必须把截图一条条贴出来锤死他！' },
+        { character: 'cider', name: '西打', time: '22:42', text: '你已经写了八百字了，咱们说好今晚看电影的。' },
+        { character: 'domino', name: '多米诺', time: '22:43', text: '等我发完这条，不能让他占上风。' },
+        { name: '（凌晨一点）', time: '01:00', text: '对方拉黑跑路，电影没看成，两人都憋了一肚子气。', tone: 'aside' },
+      ],
+      explanationHtml:
+        '<div>\n<h3 style="margin-top:0">只算输赢，没算挤掉了什么</h3>\n<p>人的时间和情绪总量是固定的。你把一整晚的精力都喂给一个素不相识的杠精，真正被挤掉的，是身边人的晚饭、早睡和好心情。</p>\n<p>就算最后真的吵赢了，账算下来也是血亏。</p>\n</div>',
+    },
+    good: {
+      titleHtml: '✅ 把注意力留给值得的人',
+      lines: [
+        { character: 'cider', name: '西打', time: '22:40', text: '评论区那个人又在杠你，要回吗？' },
+        { character: 'domino', name: '多米诺', time: '22:41', text: '刚想打字，算了下扯皮至少半小时，还得气一宿。' },
+        { character: 'domino', name: '多米诺', time: '22:42', text: '拉黑了，走，开投影看电影。' },
+        { character: 'tail', name: '尾巴', time: '22:43', text: '这笔账算得划算。' },
+      ],
+      explanationHtml:
+        '<div>\n<h3 style="margin-top:0">注意力花在哪，关系就长在哪</h3>\n<p>经济学里的机会成本，指的是你选了这件事，就自动放弃了排在后面的最好选项。沟通里也一样：回一句无关紧要的挑衅，可能就少回了一句朋友的关心。</p>\n<p>下次想下场对线前，先问一句：赢了这局，我今天晚上打算拿什么来换？</p>\n</div>',
+    },
+    footerHtml: footer(
+      '有人希望你算算这架值不值得吵，别把好时间喂给无关的人。',
+      '经济学基础概念，由弗里德里希·冯·维塞尔在 1914 年系统提出。任何选择都有隐藏标价，就是你因此放弃的另一件事。',
+    ),
+  },
+  {
+    slug: 'compounding',
+    order: 87,
+    category: 'systems',
+    title: '复利',
+    englishTitle: 'Compounding',
+    summary: '信誉和好感是复利的，每次靠谱在存钱，翻一次大车清零。',
+    layout: 'comparison',
+    hero: {
+      titleHtml: '复利',
+      subtitleHtml: 'Compounding',
+      leadHtml: '每次守时和兜底都在攒信用，<br>\n                    糊弄一次就能把本金清空。',
+    },
+    bad: {
+      titleHtml: '❌ 觉得这一次糊弄没事',
+      lines: [
+        { character: 'bot327', name: '群友', time: '17:50', text: '多米诺，说好今天五点给的物料呢？活动明早开始。' },
+        { character: 'domino', name: '多米诺', time: '17:55', text: '哎呀我忘做了，随便拿去年旧图改改顶一下吧，没人看那么细。' },
+        { character: 'bot327', name: '群友', time: '17:56', text: '旧图上日期和地址都是错的，我怎么发？' },
+        { name: '（下个月）', time: '10:00', text: '群里再有重要合作，大家下意识绕开了多米诺。', tone: 'aside' },
+      ],
+      explanationHtml:
+        '<div>\n<h3 style="margin-top:0">一次大翻车，前面攒的信用一起清零</h3>\n<p>复利最狠的地方在于乘法。你前面靠谱十次，每次都在给自己的信用加权重。可只要关键时刻糊弄一次、甩锅一次，乘上个零，整张信任账户就归零了。</p>\n<p>别人不会当面骂你，只是以后重要机会不再叫你。</p>\n</div>',
+    },
+    good: {
+      titleHtml: '✅ 每次小事都稳稳落地',
+      lines: [
+        { character: 'domino', name: '多米诺', time: '14:30', text: '明早活动的物料提前弄好了，日期和地址都核过两遍，放群文件了。' },
+        { character: 'bot327', name: '群友', time: '14:32', text: '这么快，连备用尺寸都配齐了，省大心了。' },
+        { character: 'cider', name: '西打', time: '14:35', text: '下个月大场活动也找多米诺吧，交给他不用盯着。' },
+        { character: 'tail', name: '尾巴', time: '14:36', text: '靠谱攒久了，好机会自己会找上门。' },
+      ],
+      explanationHtml:
+        '<div>\n<h3 style="margin-top:0">信誉和好感都是滚雪球</h3>\n<p>按时回复、答应的事有回音、出岔子提前说，单看每一件都很小。但放在一两年的周期里，它们会滚成极高的信任复利：你开口别人就信，你求助大家愿意搭把手。</p>\n<p>守住底线不翻大车，剩下的交给时间就行。</p>\n</div>',
+    },
+    footerHtml: footer(
+      '有人希望你珍惜攒出来的信用，别为图省事翻一次大车。',
+      '复利原本是金融概念，查理·芒格和纳瓦尔都常拿它比喻长期声誉与人际信任：积累很慢，但一旦越过临界点，回报会指数级放大，同时最怕中途归零。',
     ),
   },
 ];

@@ -82,6 +82,11 @@ import {
   UserPlus,
   Blocks,
   Heart,
+  GitBranch,
+  Undo2,
+  RefreshCw,
+  Coins,
+  TrendingUp,
 } from 'lucide-astro';
 
 import type { LawIconName } from '../data/law-icons';
@@ -177,6 +182,11 @@ const icons = {
   UserPlus,
   Blocks,
   Heart,
+  GitBranch,
+  Undo2,
+  RefreshCw,
+  Coins,
+  TrendingUp,
 } as const satisfies Record<LawIconName, typeof Hand>;
 
 const Icon = icons[name];

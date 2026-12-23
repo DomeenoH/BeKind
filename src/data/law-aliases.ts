@@ -539,8 +539,8 @@ export const lawAliases: LawAlias[] = [
   // 80 第一性原理
   {
     slug: 'first-principles',
-    phrases: ['第一性原理', 'first principles', '从根本出发', '拆到最底层', '检验前提', '从基础事实推导', '最基本的事实', '逻辑推演', '从根本原理出发', '从基本命题出发', '不可再简化'],
-    terms: ['第一性原理', '基本命题'],
+    phrases: ['第一性原理', 'first principles', '从根本出发', '拆到最底层', '检验前提', '从基础事实推导', '最基本的事实', '默认前提', '拆前提', '小规模验证'],
+    terms: ['第一性原理', '基本事实'],
   },
   // 81 幸福者退让
   {
@@ -553,5 +553,35 @@ export const lawAliases: LawAlias[] = [
     slug: 'can-i-ask',
     phrases: ['能不能问', '可以问个问题吗', '能问个问题吗', '不知道能不能问', '先问能不能问', '可以问一下吗', '问个问题可以吗'],
     terms: ['能不能问', '直接问'],
+  },
+  // 83 二阶思维
+  {
+    slug: 'second-order-thinking',
+    phrases: ['二阶思维', 'second order thinking', '然后呢', '多想一步', '连锁反应', '后果怎么发酵', '发之前想后果'],
+    terms: ['二阶思维', '然后呢'],
+  },
+  // 84 逆向思维
+  {
+    slug: 'inversion',
+    phrases: ['逆向思维', 'inversion', '反过来想', '怎么说会聊死', '避免翻车', '排除法', '避坑'],
+    terms: ['逆向思维', '聊死'],
+  },
+  // 85 贝叶斯更新
+  {
+    slug: 'bayesian-updating',
+    phrases: ['贝叶斯更新', 'bayesian updating', '动态看人', '一次定性', '刻板印象', '随证据调整', '改口'],
+    terms: ['贝叶斯更新', '新证据'],
+  },
+  // 86 机会成本
+  {
+    slug: 'opportunity-cost',
+    phrases: ['机会成本', 'opportunity cost', '吵赢没意义', '值不值得吵', '注意力花在哪', '跟杠精吵架'],
+    terms: ['机会成本', '注意力'],
+  },
+  // 87 复利
+  {
+    slug: 'compounding',
+    phrases: ['复利', 'compounding', '信誉复利', '靠谱攒信用', '翻车清零', '长期主义', '信任账户'],
+    terms: ['复利', '清零'],
   },
 ];

@@ -1836,7 +1836,7 @@ const laws: Law[] = [
           "text": "好了，谢谢…"
         }
       ],
-      "explanationHtml": "<div>\n<p><strong>平时怎么用</strong></p>\n<ul>\n<li><strong>查毛病</strong>，先看最常见的，插头、开关、重启。</li>\n<li><strong>等回复</strong>，对方没回，多半只是在忙。</li>\n<li><strong>看病</strong>，医学院有句老话，听到马蹄声先想马，别想斑马。</li>\n</ul>\n</div>"
+      "explanationHtml": "<div>\n<p><strong>平时怎么用</strong></p>\n<ul>\n<li><strong>查毛病</strong>，先看最常见的，插头、开关、重启。</li>\n<li><strong>等回复</strong>，对方没回，多半只是在忙。</li>\n<li><strong>看病</strong>，医学院有句老话，听到马蹄声先想马，别想斑马。</li>\n<li><strong>做方案</strong>，每多一个环节就多一处故障，警惕用术语包装空洞。</li>\n<li><strong>抓尺度</strong>，简单不等于简陋，恰好够用就行。</li>\n</ul>\n</div>"
     },
     "footerHtml": "<p>这事不大，别跟发链接给你的人<a href=\"https://www.bilibili.com/video/BV1t4411V7m2/\">生气</a>。</p>\n            <p>如果你看到这个链接，说明对方希望你<strong>先从最简单的可能查起</strong>。</p>\n            <p>概念提出者：William of Ockham，约1287–1347</p>\n            <p><a href=\"https://github.com/DomeenoH/BeKind\" target=\"_blank\">GitHub</a> · <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\">CC BY 4.0</a> · © {{YEAR}}</p>"
   },

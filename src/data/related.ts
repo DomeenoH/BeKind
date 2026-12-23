@@ -115,4 +115,11 @@ export const relatedLaws: Record<string, string[]> = {
 
   // 2026-12：先给问题，再要同意。
   'can-i-ask': ['dont-ask-to-ask', 'no-hello', 'no-pointless-politeness'],
+
+  // 2026-12：多想两步、逆向避坑、动态更新、算清成本、长期复利。
+  'second-order-thinking': ['inversion', 'chestertons-fence', 'correct-in-private'],
+  inversion: ['second-order-thinking', 'first-principles', 'observation-not-judgment'],
+  'bayesian-updating': ['confirmation-bias', 'fundamental-attribution-error', 'hanlons-razor'],
+  'opportunity-cost': ['sunk-cost', 'happy-yield', 'dont-feed-the-trolls'],
+  compounding: ['follow-up-after-solved', 'respect-bandwidth', 'bayesian-updating'],
 };

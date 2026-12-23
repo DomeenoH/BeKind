@@ -86,6 +86,11 @@ export const lawIconNames = {
   'first-principles': 'Blocks',
   'happy-yield': 'Heart',
   'can-i-ask': 'MessageCircle',
+  'second-order-thinking': 'GitBranch',
+  inversion: 'Undo2',
+  'bayesian-updating': 'RefreshCw',
+  'opportunity-cost': 'Coins',
+  compounding: 'TrendingUp',
 } as const;
 
 export type LawIconName = (typeof lawIconNames)[keyof typeof lawIconNames];

@@ -58,20 +58,18 @@ describe('BeKind content registry', () => {
     expect(xyProblem.good?.explanationHtml).toContain('我之所以想做 <strong>Y</strong>');
   });
 
-  it('defines first principles with a simple practical derivation', () => {
+  it('defines first principles with a communication-focused derivation', () => {
     const law = orderedLaws.find((entry) => entry.slug === 'first-principles');
     const explanation = law?.good?.explanationHtml ?? '';
     const badExplanation = law?.bad?.explanationHtml ?? '';
 
-    expect(law?.summary).toBe('从基本命题出发，用逻辑推演重建认知。');
-    expect(explanation).toContain('从最基本、不可再简化的命题出发');
-    expect(explanation).toContain('通过逻辑推演重建认知');
-    expect(explanation).toContain('回归事物本质而非依赖经验或类比');
-    expect(explanation).toContain('热量到中心的距离更短');
-    expect(explanation).toContain('筷子能轻松穿过就熟了');
-    expect(badExplanation).toContain('照搬时间没解释为什么');
-    expect(explanation).not.toContain('租房');
-    expect(explanation).not.toContain('机械功率');
+    expect(law?.summary).toBe('拆掉默认前提，从基本事实推导。');
+    expect(explanation).toContain('默认前提逐条写出来审视');
+    expect(explanation).toContain('拆到最基本的事实再推导');
+    expect(explanation).toContain('小事借类比省力');
+    expect(explanation).toContain('用小规模试一次验证');
+    expect(badExplanation).toContain('把习惯当成了前提');
+    expect(explanation).not.toContain('土豆');
   });
 
   it('uses HTTPS for every extracted QQ avatar and excludes rewritten AI copy', () => {
