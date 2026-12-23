@@ -1,6 +1,6 @@
 # BeKind · 互联网沟通指北
 
-87 条网上沟通法则。每条配一段群聊演示：坏例子 vs 好回复。两分钟一条，看完就能用。
+90 条网上沟通法则。每条配一段群聊演示：坏例子 vs 好回复。两分钟一条，看完就能用。
 
 线上地址：[bk.0x0.cat](https://bk.0x0.cat)
 
@@ -26,7 +26,7 @@ src/
 ├── data/
 │   ├── laws.ts             # 66 条早期法则；与 laws-extra / laws-expand 汇总
 │   ├── laws-extra.ts       # 2026-11 第一批增补（order 67–71）
-│   ├── laws-expand.ts      # 2026-11 第二批 10 条 + 2026-12 增补（order 72–87）
+│   ├── laws-expand.ts      # 2026-11 第二批 10 条 + 2026-12 增补（order 72–90）
 │   ├── related.ts          # slug → 相关条目（详情页底部渲染）
 │   ├── references.ts       # slug → 一手来源（与页脚「延伸阅读」分开）
 │   ├── law-caveats.ts      # slug → 代价 / 例外（详情页底部两块）
@@ -58,7 +58,7 @@ npm run validate # 类型检查、测试、架构守卫和构建
 - 每条法则需要 `title`、`englishTitle`、`summary`、`category`，以及 `bad` / `good` 两段场景（`layout: "statement"` 的例外，用 `specialHtml`）。
 - 新增法则后需补齐：连续 `order`、`data/law-icons.ts` 图标名、`data/related.ts` 相关条目、`data/law-aliases.ts` 别名、`data/law-caveats.ts` 代价与例外、`data/law-situations.ts` 场合（这条允许留空，但不要因偷懒留空）。图标组件映射由 `npm run check` 编译期验证；`npm run validate` 会跑类型检查、测试、模块边界守卫与构建。
 - 标题控制在 9 个字以内。分享卡的标题是单行、不换行，452px 上限在 40px 字号下只放得下 11 个字，再长会被 `poster-layout.test.ts` 拦下来。
-- 首页卡片显示的是**分类内序号**，详情页显示的是全站序号（`06 / 87`）；两者不要混。
+- 首页卡片显示的是**分类内序号**，详情页显示的是全站序号（`06 / 90`）；两者不要混。
 - 四个分类按「读者要做什么」切，不按「条目是什么」切：`clarity` 管怎么把信息说清，`relation` 管怎么不把关系弄僵，`thinking` 管推理站不站得住，`systems` 管群体怎么放大坏习惯。加新条目时先问「读者在什么处境下会需要它」，再决定挂哪一组。
 - `communication` 在 2026-11 拆成了 `clarity` 和 `relation`。原来那一组吃了 40 条，占一半，因为把「信息组织」和「关系维护」混在一起了。别再把这两类合并回去。
 - 测试会拦住：路由数量与顺序、分类是否重复、图标映射是否存在、相关条目是否指向存在的 slug、参考链接是否为 https、站点文案里是否混入 emoji。
@@ -169,7 +169,7 @@ npm run validate # 类型检查、测试、架构守卫和构建
 
 | 路径 | 内容 | 大小 |
 | --- | --- | --- |
-| `/skill.md` | 使用规则 + 87 条索引表（含常被这样问的说法） | ~15 KB |
+| `/skill.md` | 使用规则 + 90 条索引表（含常被这样问的说法） | ~15 KB |
 | `/laws.md` | 全文：场景对话、解释、代价、例外 | ~122 KB |
 
 线上：`https://bk.0x0.cat/skill.md`、`https://bk.0x0.cat/laws.md`。

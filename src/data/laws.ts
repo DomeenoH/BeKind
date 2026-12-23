@@ -151,10 +151,10 @@ const laws: Law[] = [
   {
     "slug": "dont-ask-to-ask",
     "order": 3,
-    "category": "relation",
+    "category": "clarity",
     "title": "拒绝谜语人",
     "englishTitle": "Don't Ask to Ask",
-    "summary": "直接问，别先问能不能问。",
+    "summary": "直接问问题，别先问「有人懂吗」。",
     "layout": "comparison",
     "hero": {
       "titleHtml": "拒绝谜语人",
@@ -320,7 +320,7 @@ const laws: Law[] = [
       "leadHtml": "问之前，<br>先把你自己走到哪一步说清楚。"
     },
     "bad": {
-      "titleHtml": "❌ 只喊急",
+      "titleHtml": "❌ 只喊急，不给线索",
       "lines": [
         {
           "character": "cider",
@@ -331,29 +331,47 @@ const laws: Law[] = [
         {
           "character": "domino",
           "name": "多米诺",
+          "time": "10:02",
+          "text": "什么型号？用了多久？电池健康多少？"
+        },
+        {
+          "character": "cider",
+          "name": "西打",
           "time": "10:05",
-          "text": "（看了一眼，没回）"
+          "text": "不知道啊，反正掉得很快，有没有人知道怎么办？"
         }
       ],
-      "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">问之前</h3>\n<p>找人帮忙之前，自己先走几步。</p>\n<ul style=\"list-style: none; padding-left: 10px;\">\n<li>搜过没有？</li>\n<li>说明书翻过了吗？</li>\n<li>重启过、换过充电线吗？</li>\n</ul>\n</div>"
+      "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">把排查成本全甩给对方</h3>\n<p>只喊一句「掉电快」「急急急」，帮你想办法的人连从哪儿查起都不知道。他得先像做笔录一样连问五六个问题，才能碰到真正的毛病。</p>\n<p>问之前自己先走几步：搜过没有，说明书翻过了吗，重启和换线试过吗。你省掉的那三分钟，最后都会变成别人要多花的三十分钟。</p>\n</div>"
     },
     "good": {
-      "titleHtml": "✅ 带着信息问",
+      "titleHtml": "✅ 带着线索和试过的结果来问",
       "lines": [
         {
           "character": "cider",
           "name": "西打",
           "time": "10:00",
-          "text": "我的手机（用了两年，电池健康 78%）最近掉电很快，早上满电到中午就剩 20%，重启和关后台都试过。是电池该换了吗？"
+          "text": "我的手机用了两年，电池健康 78%，早上满电到中午就剩 20%。"
+        },
+        {
+          "character": "cider",
+          "name": "西打",
+          "time": "10:00",
+          "text": "重启和关后台都试过了，还是掉得快，是电池该换了吗？"
         },
         {
           "character": "domino",
           "name": "多米诺",
-          "time": "10:05",
-          "text": "78% 确实该换了。先换个电池，别急着换手机。"
+          "time": "10:02",
+          "text": "78% 确实到换电池的线了，直接去换块电池就行，别急着换手机。"
+        },
+        {
+          "character": "cider",
+          "name": "西打",
+          "time": "10:03",
+          "text": "好嘞，省了一大笔，谢啦。"
         }
       ],
-      "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">好问题里带着这些</h3>\n<ul style=\"list-style: none; padding-left: 10px;\">\n<li>用的什么，型号、用了多久。</li>\n<li>出了什么事，做了哪一步，看到什么。</li>\n<li>试过什么，每样试完是什么反应。</li>\n</ul>\n</div>"
+      "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">好问题里带着三样东西</h3>\n<p>好问题不用长，把三件事交代清就够：用的什么环境或型号、具体出了什么现象、自己已经试过哪些办法以及结果是什么。</p>\n<p>对方一眼就能排除你试过的死胡同，直接给到下一步。大家愿意回你，是因为你先把能自己做的那一半做完了。</p>\n</div>"
     },
     "footerHtml": "<p>\n            这事不大，别跟发链接给你的人\n            <a href=\"https://www.bilibili.com/video/BV1t4411V7m2/\">生气</a>。\n        </p>\n        <p>\n            如果你看到这个链接，说明你这样问，回答的人有点<strong>摸不着头脑</strong>。花几分钟读读这份指南，答案会来得快一些。\n        </p>\n        <p>Based on <a href=\"https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way\">Eric S. Raymond's\n                Guide</a></p>\n        <p>\n            <a href=\"https://github.com/DomeenoH/BeKind\" target=\"_blank\">GitHub</a> · 编排与译文采用 <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\">CC BY 4.0</a> · © {{YEAR}}\n        </p>"
   },
@@ -935,7 +953,7 @@ const laws: Law[] = [
   {
     "slug": "three-strikes",
     "order": 14,
-    "category": "relation",
+    "category": "clarity",
     "title": "三振出局",
     "englishTitle": "Three Strikes",
     "summary": "来回三条还没说清，就打个电话。",
@@ -1150,32 +1168,20 @@ const laws: Law[] = [
         {
           "character": "cider",
           "name": "西打",
-          "time": "10:00 上午",
-          "text": "这篇说咖啡对身体好，要多喝"
+          "time": "10:00",
+          "text": "刚刷到一篇说咖啡伤心脏，下面两百个赞，吓得我不敢喝了。"
+        },
+        {
+          "character": "bot327",
+          "name": "群友",
+          "time": "10:02",
+          "text": "我前天还看到一篇说每天三杯能延寿，评论区也在吵。"
         },
         {
           "character": "cider",
           "name": "西打",
-          "time": "10:30 上午",
-          "text": "这篇说咖啡伤心脏，要少喝"
-        },
-        {
-          "character": "cider",
-          "name": "西打",
-          "time": "11:00 上午",
-          "text": "这条评论说第一篇对，100 个赞"
-        },
-        {
-          "character": "cider",
-          "name": "西打",
-          "time": "11:30 上午",
-          "text": "那条评论说第二篇对，200 个赞"
-        },
-        {
-          "character": "cider",
-          "name": "西打",
-          "time": "12:00 中午",
-          "text": "所以我到底还能不能喝咖啡？"
+          "time": "10:03",
+          "text": "那我到底还能不能喝？我再搜十篇看看谁说得对。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">谁都能发，就什么都有</h3>\n<p>网上谁都能说话，<strong>没用的远比有用的多</strong>。</p>\n<ul>\n<li><strong>谁都能发</strong>。懂行的和瞎说的，摆在同一个页面上。</li>\n<li><strong>越极端越火</strong>。吓人的说法比平实的说法传得快。</li>\n<li><strong>为了点击</strong>。标题能写多夸张就写多夸张。</li>\n</ul>\n<p>每一条都认真看，人会被淹掉。</p>\n</div>"
@@ -1186,26 +1192,20 @@ const laws: Law[] = [
         {
           "character": "cider",
           "name": "西打",
-          "time": "10:00 上午",
-          "text": "又一篇「震惊！XXX 竟然…」"
+          "time": "10:00",
+          "text": "刚刷到一篇「震惊！喝咖啡伤心脏」，群里有人看过吗？"
+        },
+        {
+          "character": "domino",
+          "name": "多米诺",
+          "time": "10:01",
+          "text": "先看作者是谁、引了原始研究没有。没来源的标题党直接划走就行。"
         },
         {
           "character": "cider",
           "name": "西打",
-          "time": "10:01 上午",
-          "text": "等下，谁写的？引了原始研究没有？"
-        },
-        {
-          "character": "cider",
-          "name": "西打",
-          "time": "10:02 上午",
-          "text": "没来源，划走。"
-        },
-        {
-          "name": "心态",
-          "time": "平和",
-          "text": "省了半小时，心情没变",
-          "tone": "good"
+          "time": "10:02",
+          "text": "看了下果然是营销号拼的，省得白焦虑半小时。"
         }
       ],
       "explanationHtml": "<div>\n<h3 style=\"margin-top:0\">斯特金定律</h3>\n<p>科幻作家西奥多·斯特金 1957 年说的。</p>\n<blockquote style=\"border-left: 4px solid var(--primary); padding-left: 1rem; color: var(--foreground); font-style: italic;\">Ninety percent of everything is crud.<br><strong>什么东西都有九成是垃圾。</strong></blockquote>\n<p><strong>怎么挑</strong></p>\n<ul>\n<li><strong>看是谁说的</strong>。他懂这个吗？</li>\n<li><strong>找原始出处</strong>。有没有能查到的研究或数据？</li>\n<li><strong>等等再信</strong>。好几个互不相干的来源都这么说了吗？</li>\n<li><strong>敢不看</strong>。大部分东西不值得你花时间。</li>\n</ul>\n</div>"
@@ -1953,19 +1953,25 @@ const laws: Law[] = [
       "explanationHtml": "<div>\n<p><strong>坡定律</strong>是 Nathan Poe 2005 年在一个论坛里提出来的。</p>\n<p>打字聊天时，<strong>反讽和真心话很难分清</strong>。</p>\n<ul>\n<li>没有语气和表情，读的人看不出你的意思。</li>\n<li>网上真有人信那些离谱说法。</li>\n<li>你当玩笑说的，别人可能当真。</li>\n</ul>\n</div>"
     },
     "good": {
-      "titleHtml": "✅ 加个标记",
+      "titleHtml": "✅ 给反讽留个标记",
       "lines": [
         {
           "character": "cider",
           "name": "西打",
           "time": "21:00",
-          "text": "喝热水治百病 /s"
+          "text": "明天台风天照常去公园野餐吧，风大正好吹干衣服（开玩笑的）"
         },
         {
           "character": "domino",
           "name": "多米诺",
           "time": "21:01",
-          "text": "哈哈哈，差点被你骗了"
+          "text": "还好你加了括号，我差点以为你真要去。"
+        },
+        {
+          "character": "bot327",
+          "name": "群友",
+          "time": "21:02",
+          "text": "哈哈，那明天改室内聚吧。"
         }
       ],
       "explanationHtml": "<div>\n<p><strong>怎么避免</strong></p>\n<ul>\n<li>加个表情，让人看出语气。</li>\n<li>反讽结尾加个 <code>/s</code>。</li>\n<li>加个狗头。</li>\n<li>拿不准别人什么意思，就先问。</li>\n</ul>\n</div>"
@@ -2094,7 +2100,7 @@ const laws: Law[] = [
   {
     "slug": "denver-coder-9",
     "order": 29,
-    "category": "relation",
+    "category": "systems",
     "title": "解决了就把办法写出来",
     "englishTitle": "Who is DenverCoder9?",
     "summary": "问题解决了，把怎么解决的也写上。",
@@ -2151,7 +2157,7 @@ const laws: Law[] = [
   {
     "slug": "no-urgent",
     "order": 30,
-    "category": "relation",
+    "category": "clarity",
     "title": "别喊「紧急」",
     "englishTitle": "No \"Urgent\"",
     "summary": "标题写「救命」，没人会更快来救你。",

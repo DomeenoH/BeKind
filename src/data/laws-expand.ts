@@ -1,7 +1,7 @@
 import type { Law } from './law-types';
 
 /**
- * 2026-11 第二批增补的 10 条（order 72–81），加 2026-12 新增的 6 条（order 82–87）。
+ * 2026-11 第二批增补的 10 条（order 72–81），加 2026-12 新增的 9 条（order 82–90）。
  *
  * 前一批在 laws-extra.ts。这里单独开一个文件，理由一样：
  * 别每次加条目都去动五千行的 laws.ts。
@@ -266,7 +266,7 @@ export const expandLaws: Law[] = [
   {
     slug: 'ask-before-introducing',
     order: 78,
-    category: 'systems',
+    category: 'relation',
     title: '拉群之前先问一声',
     englishTitle: 'Ask Before Introducing',
     summary: '替别人开门之前，先问一句。',
@@ -667,6 +667,122 @@ export const expandLaws: Law[] = [
     footerHtml: footer(
       '有人希望你珍惜攒出来的信用，别为图省事翻一次大车。',
       '复利原本是金融概念，查理·芒格和纳瓦尔都常拿它比喻长期声誉与人际信任：积累很慢，但一旦越过临界点，回报会指数级放大，同时最怕中途归零。',
+    ),
+  },
+  {
+    slug: 'own-the-apology',
+    order: 88,
+    category: 'relation',
+    title: '只认错，不甩锅',
+    englishTitle: 'Own the Apology',
+    summary: '道歉就认错和给补救，别带「如果」和「但是」。',
+    layout: 'comparison',
+    hero: {
+      titleHtml: '只认错，不甩锅',
+      subtitleHtml: 'Own the Apology',
+      leadHtml: '「如果让你不舒服了，我道歉」<br>\n                    听起来像在怪对方玻璃心。',
+    },
+    bad: {
+      titleHtml: '❌ 边道歉边找台阶',
+      lines: [
+        { character: 'cider', name: '西打', time: '15:10', text: '你刚才把活动日期发错了，好几个人买错票了。' },
+        { character: 'domino', name: '多米诺', time: '15:12', text: '抱歉啊，如果大家觉得添麻烦了我说声对不起，但我也是临时赶工太忙了。' },
+        { character: 'cider', name: '西打', time: '15:13', text: '现在不是听你诉苦的时候，票怎么处理？' },
+      ],
+      explanationHtml:
+        '<div>\n<h3 style="margin-top:0">「但是」一出口，前面的道歉就作废了</h3>\n<p>「如果让你不舒服」把责任推给了对方的感受，「但我也很忙」把道歉变成了求安慰。对方本来只需要你认个错、一起善后，结果还得反过来安抚你。</p>\n</div>',
+    },
+    good: {
+      titleHtml: '✅ 认错，说补救，不加但是',
+      lines: [
+        { character: 'cider', name: '西打', time: '15:10', text: '你刚才把活动日期发错了，好几个人买错票了。' },
+        { character: 'domino', name: '多米诺', time: '15:11', text: '我的错，发之前没核对日期，给大家添大麻烦了。' },
+        { character: 'domino', name: '多米诺', time: '15:12', text: '我马上在群里发更正公告，已经买错票的退改手续费我来出。' },
+        { character: 'cider', name: '西打', time: '15:13', text: '行，公告发出来我帮你置顶。' },
+      ],
+      explanationHtml:
+        '<div>\n<h3 style="margin-top:0">干脆认错，最省时间</h3>\n<p>一份像样的道歉只要三部分：说清自己错在哪、承认给对方带来了什么麻烦、马上怎么补救。客观原因如果真需要复盘，等事情收拾完了再提，别塞在道歉那一句里。</p>\n</div>',
+    },
+    footerHtml: footer(
+      '有人希望你道歉时干脆点，别顺手把锅甩回来。',
+      '非道歉（non-apology apology）在沟通研究里很常见，典型句式是「如果冒犯到你，我道歉」。把「如果」和「但是」拿掉，诚意立刻多一半。这一条按经验总结处理。',
+    ),
+  },
+  {
+    slug: 'gentle-follow-up',
+    order: 89,
+    category: 'clarity',
+    title: '催进度不查岗',
+    englishTitle: 'Gentle Follow-Up',
+    summary: '带上下文、给截止时间、留个台阶，比问「好了吗」快。',
+    layout: 'comparison',
+    hero: {
+      titleHtml: '催进度不查岗',
+      subtitleHtml: 'Gentle Follow-Up',
+      leadHtml: '只发一句「好了吗」，<br>\n                    对方先紧张，再拖延。',
+    },
+    bad: {
+      titleHtml: '❌ 审讯式催单',
+      lines: [
+        { character: 'cider', name: '西打', time: '17:20', text: '那个图好了吗？' },
+        { character: 'bot327', name: '群友', time: '17:25', text: '哪个图？' },
+        { character: 'cider', name: '西打', time: '17:26', text: '周二说的那个啊，到底什么时候能给？' },
+        { name: '（半小时后）', time: '17:56', text: '群友装死没回。', tone: 'aside' },
+      ],
+      explanationHtml:
+        '<div>\n<h3 style="margin-top:0">没上下文又带压迫感，最容易让人装死</h3>\n<p>「那个图」逼对方去翻聊天记录，「到底什么时候」带着指责味。对方如果正好卡住了，面对审讯第一反应往往是逃避不回。</p>\n</div>',
+    },
+    good: {
+      titleHtml: '✅ 带上下文、给节点、问卡点',
+      lines: [
+        { character: 'cider', name: '西打', time: '17:20', text: '顺手问下周二那张活动海报的进度，我们明早十点要发推送。' },
+        { character: 'cider', name: '西打', time: '17:20', text: '如果今天来不及或者缺文案素材，跟我说一声，我先顶一版。' },
+        { character: 'bot327', name: '群友', time: '17:22', text: '刚改完最后一版，晚上八点前发你，差点忘了明早发，谢提醒。' },
+      ],
+      explanationHtml:
+        '<div>\n<h3 style="margin-top:0">把催进度变成帮对方对齐节点</h3>\n<p>催人的时候带上三样：具体哪件事、为什么现在要（截止时间）、如果卡住了怎么配合。对方不用翻记录，也不用怕挨骂，回复速度会快得多。</p>\n</div>',
+    },
+    footerHtml: footer(
+      '有人希望你催进度时带上上下文和截止时间，别只发「好了吗」。',
+      '职场和协作里的跟进技巧：把「你为什么还没交」换成「我们几点要用、需不需要搭把手」，能大幅降低对方的防御心理。这一条按经验总结处理。',
+    ),
+  },
+  {
+    slug: 'context-on-forward',
+    order: 90,
+    category: 'clarity',
+    title: '转发先给前情',
+    englishTitle: 'Context on Forward',
+    summary: '甩链接、转记录、拉人进群，先用一句话说清前情和要他干嘛。',
+    layout: 'comparison',
+    hero: {
+      titleHtml: '转发先给前情',
+      subtitleHtml: 'Context on Forward',
+      leadHtml: '只甩一条链接或二十条聊天记录，<br>\n                    没人知道你想让他看哪句。',
+    },
+    bad: {
+      titleHtml: '❌ 光甩材料不说话',
+      lines: [
+        { character: 'cider', name: '西打', time: '13:40', text: '【聊天记录：24 条消息】' },
+        { character: 'cider', name: '西打', time: '13:40', text: '你看一下。' },
+        { character: 'domino', name: '多米诺', time: '13:45', text: '翻了半天没看懂，你想让我确认价格，还是改时间？' },
+      ],
+      explanationHtml:
+        '<div>\n<h3 style="margin-top:0">你省了十秒，对方翻五分钟</h3>\n<p>直接甩一串合并转发、一个长链接，或者把人拉进一个已经聊了两百条的群，对方根本不知道自己要拍板、要知情，还是只需要点个赞。</p>\n</div>',
+    },
+    good: {
+      titleHtml: '✅ 一句话交代前情和动作',
+      lines: [
+        { character: 'cider', name: '西打', time: '13:40', text: '【聊天记录：24 条消息】' },
+        { character: 'cider', name: '西打', time: '13:40', text: '前情：场地房东说周六下午要涨价 300。想请你确认下咱们接受加价，还是换备选场地？' },
+        { character: 'domino', name: '多米诺', time: '13:41', text: '换备选吧，我这就联系另一家。' },
+      ],
+      explanationHtml:
+        '<div>\n<h3 style="margin-top:0">转发配一句「前情 + 要你干嘛」</h3>\n<p>不管转发记录、甩文档还是拉人进群，顺手补两句：前面聊到了哪一步，现在需要你做什么决定。材料留着当依据，别拿材料代替说话。</p>\n</div>',
+    },
+    footerHtml: footer(
+      '有人希望你转发记录或拉群时，顺手给一句前情提要。',
+      '远程协作里的常见约定：转发信息时由发送方先做摘要，把阅读成本留在自己这边，而不是转嫁给接收方。这一条按经验总结处理。',
     ),
   },
 ];

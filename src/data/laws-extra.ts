@@ -78,7 +78,7 @@ export const extraLaws: Law[] = [
   {
     slug: 'left-on-read',
     order: 69,
-    category: 'clarity',
+    category: 'relation',
     title: '已读不回',
     englishTitle: 'Left on Read',
     summary: '显示已读，只说明他看到了，没答应你马上回。',

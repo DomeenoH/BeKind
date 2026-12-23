@@ -122,4 +122,7 @@ export const relatedLaws: Record<string, string[]> = {
   'bayesian-updating': ['confirmation-bias', 'fundamental-attribution-error', 'hanlons-razor'],
   'opportunity-cost': ['sunk-cost', 'happy-yield', 'dont-feed-the-trolls'],
   compounding: ['follow-up-after-solved', 'respect-bandwidth', 'bayesian-updating'],
+  'own-the-apology': ['observation-not-judgment', 'correct-in-private', 'compounding'],
+  'gentle-follow-up': ['left-on-read', 'no-urgent', 'make-it-easy-to-reply'],
+  'context-on-forward': ['make-it-easy-to-reply', 'tldr', 'ask-before-introducing'],
 };

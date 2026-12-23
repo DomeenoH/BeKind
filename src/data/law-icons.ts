@@ -91,6 +91,9 @@ export const lawIconNames = {
   'bayesian-updating': 'RefreshCw',
   'opportunity-cost': 'Coins',
   compounding: 'TrendingUp',
+  'own-the-apology': 'RotateCcw',
+  'gentle-follow-up': 'BellRing',
+  'context-on-forward': 'Forward',
 } as const;
 
 export type LawIconName = (typeof lawIconNames)[keyof typeof lawIconNames];

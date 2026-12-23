@@ -87,6 +87,9 @@ import {
   RefreshCw,
   Coins,
   TrendingUp,
+  RotateCcw,
+  BellRing,
+  Forward,
 } from 'lucide-astro';
 
 import type { LawIconName } from '../data/law-icons';
@@ -187,6 +190,9 @@ const icons = {
   RefreshCw,
   Coins,
   TrendingUp,
+  RotateCcw,
+  BellRing,
+  Forward,
 } as const satisfies Record<LawIconName, typeof Hand>;
 
 const Icon = icons[name];
